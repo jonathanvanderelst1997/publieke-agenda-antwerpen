@@ -84,3 +84,28 @@ test("minder gemelde treffers dan unieke gelezen rijen is een bronconflict", asy
   assert.equal(r.coverage.complete, false);
   assert.equal(r.rows.length, 2);
 });
+
+// Issue #280 (28-11-2026): eBesluit geeft hoogstens 50 rijen per pagina, ook als we er 500 vragen. Een venster met meer
+// treffers dan 20 pagina's van 50 houdt dan meteen op na de eerste pagina, in plaats van 20 pagina's te bladeren.
+test("een serverpagina van 50 rijen bij een vraag om 500: een te groot venster stopt na de eerste pagina", async () => {
+  const vijftig = (page) => Array.from({ length: 50 }, (_, i) => page * 50 + i + 1);
+  const seen = [];
+  const fetchImpl = async (url) => {
+    const u = new URL(String(url));
+    seen.push(`${u.searchParams.get("meetingDateStart")}|${u.searchParams.get("page")}`);
+    // Elk venster meldt 1.298 treffers: te veel voor 20 pagina's van 50.
+    return new Response(html(1298, vijftig(Number(u.searchParams.get("page")))), { status: 200, headers: { "Content-Type": "text/html" } });
+  };
+  const { searchWindowVoorToets } = await import("../lib/ebesluit-discovery.mjs").then((m) => ({ searchWindowVoorToets: m.zoekVensterVoorToets }));
+  const uit = await searchWindowVoorToets(fetchImpl, "markt", "2026-01-01", "2026-03-31");
+  assert.equal(uit.complete, false);
+  assert.equal(uit.pages, 1, "één pagina, niet twintig");
+  assert.equal(seen.length, 1);
+});
+
+test("een serverpagina van 50 zonder teller is geen laatste pagina: er wordt verder gebladerd", async () => {
+  const r = await search((page) => page === 0 ? html(null, Array.from({ length: 50 }, (_, i) => i + 1)) : html(null, [51, 52]));
+  assert.equal(r.rows.length, 52);
+  assert.equal(r.coverage.complete, true);
+  assert.deepEqual(r.seen.slice(0, 2), [0, 1]);
+});
