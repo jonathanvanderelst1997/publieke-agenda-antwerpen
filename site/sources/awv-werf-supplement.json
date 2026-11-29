@@ -14,7 +14,7 @@
   ],
   "officialPublic": true,
   "method": "AWV WFS Werf_Innames en Werf_Lokale_omleidingen: bevestigde innames met GIPOD-id die de districtsgrens raken en vandaag nog lopen of komen; vaste velden, tekst alleen via een woordenlijst",
-  "retrievedAt": "2026-11-28T00:33:08.382Z",
+  "retrievedAt": "2026-11-29T02:56:46.887Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": "2026-11-27",
@@ -3527,7 +3527,7 @@
       "omleidingVoor": [],
       "lokaleOmleidingen": 0,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-23",
+      "gewijzigd": "2026-11-26",
       "innames": 1
     },
     {
@@ -3555,7 +3555,7 @@
       "omleidingVoor": [],
       "lokaleOmleidingen": 0,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-23",
+      "gewijzigd": "2026-11-26",
       "innames": 1
     },
     {

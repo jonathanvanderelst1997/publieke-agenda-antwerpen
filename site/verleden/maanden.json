@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sinds": "2026-08-13",
-  "bijgewerkt": "2026-11-28",
-  "aantal": 1226,
+  "bijgewerkt": "2026-11-29",
+  "aantal": 1233,
   "maanden": [
     {
       "maand": "2026-06",
@@ -51,13 +51,13 @@
     },
     {
       "maand": "2027-04",
-      "aantal": 122,
-      "digest": "41e16dfba983e8a4bcfff87c25cbe96a65e87a926fed20a96ab513aabce72470"
+      "aantal": 123,
+      "digest": "90f0ed239f058677aed45c6ec3e168c2ca071e7064c0deb5e75b7fa48484666f"
     },
     {
       "maand": "2027-05",
-      "aantal": 110,
-      "digest": "66f5c5ea1f7ff69144c26407b9a6a04e5c644ef824162cc015a1186a46249b34"
+      "aantal": 113,
+      "digest": "e342146bf769a0ad94ae8e01b2597f7b42a6c76c362188456bff67f9aaaa9328"
     },
     {
       "maand": "2027-06",
@@ -66,8 +66,8 @@
     },
     {
       "maand": "2027-07",
-      "aantal": 1,
-      "digest": "7a94f90d40cd5b2f4a36f86e4a68f53a5c6646e3ce6a5a9217f55b7a1a2eef63"
+      "aantal": 2,
+      "digest": "46b305b4f8bb7eec960cff83f961e5e72d6e0ceb445fa365e61e52c31a828944"
     },
     {
       "maand": "2027-08",
@@ -81,8 +81,8 @@
     },
     {
       "maand": "2027-10",
-      "aantal": 4,
-      "digest": "9e3d3a2847da9e7110da1a47309ab9330d3513f2722f0be5009b84f2454971ae"
+      "aantal": 5,
+      "digest": "62438240792505f9d130cb1916b692da3f82c47ba05b72696cbdc72345bf5654"
     },
     {
       "maand": "2027-11",
@@ -91,8 +91,8 @@
     },
     {
       "maand": "2027-12",
-      "aantal": 1,
-      "digest": "caaa1502b192777cf90676a958fa789378117e9a8676e0db12e939f6d189505b"
+      "aantal": 2,
+      "digest": "5c56ff58f936f50d82e9eb6bb6fb86bd635d18bd72bc36d0ef7fe2bd76d84d9d"
     },
     {
       "maand": "2028-03",
