@@ -25,6 +25,16 @@
    "postcode": "2060",
    "checkedOn": "2026-11-24"
   },
+  "arenaplein 2100 deurne": {
+   "point": [
+    4.45902,
+    51.20676
+   ],
+   "precision": "straat",
+   "street": "Arenaplein",
+   "postcode": "2100",
+   "checkedOn": "2026-11-30"
+  },
   "argentinielaan belfaststraat bostonstraat en 24 andere straten": {
    "point": [
     4.42611,
@@ -74,16 +84,6 @@
    "street": "Bervoetstraat",
    "postcode": "2000",
    "checkedOn": "2026-11-07"
-  },
-  "beukenlaan eglantierlaan floralienlaan en 6 andere straten": {
-   "point": [
-    4.409,
-    51.18085
-   ],
-   "precision": "straat",
-   "street": "Beukenlaan",
-   "postcode": "2020",
-   "checkedOn": "2026-10-12"
   },
   "beukenlaan en acacialaan": {
    "point": [
@@ -917,12 +917,10 @@
   }
  },
  "misses": {
-  "2000 en 2018 antwerpen": "2026-11-21",
   "a bib merksem parkweg 1": "2026-11-18",
-  "arenaplein 2100 deurne": "2026-11-16",
-  "botermarkt 2040 berendrecht zandvliet lillo": "2026-11-16",
-  "district borgerhout locatie via de officiele bron": "2026-11-16",
-  "district wilrijk locatie via de officiele bron": "2026-11-16",
+  "botermarkt 2040 berendrecht zandvliet lillo": "2026-11-30",
+  "district borgerhout locatie via de officiele bron": "2026-11-30",
+  "district wilrijk locatie via de officiele bron": "2026-11-30",
   "kastanjedreef 2050 antwerpen": "2026-11-27",
   "korte scholierstraat antwerpen": "2026-11-21",
   "lange elzenstraat van de beuckerstraat tot het kruispunt met de balansstraat 2018 antwerpen": "2026-11-21",
@@ -934,7 +932,7 @@
   "seefhoek 2060 antwerpen": "2026-11-27",
   "sint jansplein van de wervestraat tot aan cassiersstraat 2060 antwerpen": "2026-11-21",
   "tampicopark luchtbal 2030 antwerpen": "2026-11-26",
-  "toeristisch centrum antwerpen": "2026-11-16",
+  "toeristisch centrum antwerpen": "2026-11-30",
   "van maerlantstraat vondelstraat 2060 antwerpen": "2026-11-21",
   "wekelijkse openbare veiling 2000 antwerpen": "2026-11-20",
   "wolf food market te godefriduskaai 30 2000 antwerpen": "2026-11-24"

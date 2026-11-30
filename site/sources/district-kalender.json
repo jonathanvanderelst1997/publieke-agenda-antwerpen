@@ -13,10 +13,10 @@
   ],
   "officialPublic": true,
   "method": "antwerpen.be page-content-by-uuid (publieke portaal-API)",
-  "retrievedAt": "2026-11-29T02:47:49.574Z",
+  "retrievedAt": "2026-11-30T04:20:06.224Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
-  "contentVersion": "brain|2026-11-29",
+  "contentVersion": "brain|2026-11-30",
   "items": [
     {
       "id": "district-kal-60388d09c17659b257fb49df-2026-12-13",
@@ -36,7 +36,7 @@
       "infoUrl": "https://oudebadhuis.antwerpen.be/winter-plein-plezier-26",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-11-29T02:47:49.574Z",
+      "retrievedAt": "2026-11-30T04:20:06.224Z",
       "reviewRequired": false
     },
     {
@@ -56,7 +56,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-11-29T02:47:49.574Z",
+      "retrievedAt": "2026-11-30T04:20:06.224Z",
       "reviewRequired": false
     },
     {
@@ -76,7 +76,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-11-29T02:47:49.574Z",
+      "retrievedAt": "2026-11-30T04:20:06.224Z",
       "reviewRequired": false
     },
     {
@@ -97,7 +97,7 @@
       "infoUrl": "https://nova.antwerpen.be/de-mantel",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-11-29T02:47:49.574Z",
+      "retrievedAt": "2026-11-30T04:20:06.224Z",
       "reviewRequired": false
     }
   ]
