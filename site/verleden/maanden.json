@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sinds": "2026-08-13",
-  "bijgewerkt": "2026-11-29",
-  "aantal": 1233,
+  "bijgewerkt": "2026-11-30",
+  "aantal": 1235,
   "maanden": [
     {
       "maand": "2026-06",
@@ -56,8 +56,8 @@
     },
     {
       "maand": "2027-05",
-      "aantal": 113,
-      "digest": "e342146bf769a0ad94ae8e01b2597f7b42a6c76c362188456bff67f9aaaa9328"
+      "aantal": 115,
+      "digest": "e0e79959766bcc9fec45ab960392ee1561d31303171c6f4dc6b540d31b2006b8"
     },
     {
       "maand": "2027-06",

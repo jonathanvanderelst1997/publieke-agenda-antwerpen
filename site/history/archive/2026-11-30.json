@@ -1,0 +1,3705 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "events": [
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026005136|CONSTRUCTION|iodet_277239",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026005136|CONSTRUCTION|iodet_277239",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026005136",
+        "detail": "Fase Opbouw",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026005279|EVENT|iodet_273690",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026005279|EVENT|iodet_273690",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026005279",
+        "detail": "Fase Evenement",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026005499|CONSTRUCTION|iodet_275823",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026005499|CONSTRUCTION|iodet_275823",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026005499",
+        "detail": "Fase Opbouw",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026005499|DEMOLITION|iodet_275826",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026005499|DEMOLITION|iodet_275826",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026005499",
+        "detail": "Fase Afbraak",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026005499|EVENT|iodet_275825",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026005499|EVENT|iodet_275825",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026005499",
+        "detail": "Fase Evenement",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026005499|EVENT|iodet_275877",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026005499|EVENT|iodet_275877",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Parcours",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026005499",
+        "detail": "Fase Evenement",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026006111|CONSTRUCTION|iodet_281867",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026006111|CONSTRUCTION|iodet_281867",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026006111",
+        "detail": "Fase Opbouw",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026006111|DEMOLITION|iodet_281869",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026006111|DEMOLITION|iodet_281869",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026006111",
+        "detail": "Fase Afbraak",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026006111|EVENT|iodet_281868",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026006111|EVENT|iodet_281868",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Inname",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026006111",
+        "detail": "Fase Evenement",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026006240|FILM_PERIOD_1|iodet_283201",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026006240|FILM_PERIOD_1|iodet_283201",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Parkeerverbod in Straat",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026006240",
+        "detail": "Fase Opname periode 1",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026006240|FILM_PERIOD_1|iodet_283202",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026006240|FILM_PERIOD_1|iodet_283202",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Parkeerverbod in Straat",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026006240",
+        "detail": "Fase Opname periode 1",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "iod:ET2026006240|FILM_PERIOD_1|iodet_283203",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "iod:ET2026006240|FILM_PERIOD_1|iodet_283203",
+        "kind": "iod",
+        "kindLabel": "Inname openbaar domein",
+        "title": "Parkeerverbod in Straat",
+        "location": "",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "aanvraag_goedgekeurd",
+        "reference": "ET2026006240",
+        "detail": "Fase Opname periode 1",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-057418|1188253",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-057418|1188253",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Amerikalei 51, 2000 Antwerpen",
+        "start": "2026-09-09T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-057418",
+        "detail": "",
+        "streets": [
+          {
+            "id": "186",
+            "name": "Amerikalei",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-057866|1188906",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-057866|1188906",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Tweelingenstraat 18–24, 2018 Antwerpen",
+        "start": "2026-09-28T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-057866",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2875",
+            "name": "Tweelingenstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-059537|1191613",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-059537|1191613",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Van Schoonhovenstraat 50–54, 2060 Antwerpen",
+        "start": "2026-09-11T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-059537",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2980",
+            "name": "Van Schoonhovenstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-070261|1210464",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-070261|1210464",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Napoleonkaai, 2000 Antwerpen",
+        "start": "2026-11-03T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-070261",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2096",
+            "name": "Napoleonkaai",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-070275|1210492",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-070275|1210492",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "De Bosschaertstraat 223–225, 2020 Antwerpen",
+        "start": "2026-11-27T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-070275",
+        "detail": "",
+        "streets": [
+          {
+            "id": "598",
+            "name": "De Bosschaertstraat",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-070294|1210528",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-070294|1210528",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Pacificatiestraat 60–64, 2000 Antwerpen",
+        "start": "2026-10-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-070294",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2226",
+            "name": "Pacificatiestraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-071728|1212661",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-071728|1212661",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Mechelsesteenweg 219–225, 2018 Antwerpen",
+        "start": "2026-11-28T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-071728",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1977",
+            "name": "Mechelsesteenweg",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-071956|1213000",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-071956|1213000",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Veldstraat 118–122, 2060 Antwerpen",
+        "start": "2026-11-13T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-071956",
+        "detail": "",
+        "streets": [
+          {
+            "id": "3005",
+            "name": "Veldstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-072042|1213133",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-072042|1213133",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Sint-Jacobsmarkt, 2000 Antwerpen",
+        "start": "2026-11-06T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-072042",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2624",
+            "name": "Sint-Jacobsmarkt",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-072147|1213340",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-072147|1213340",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Grotebeerstraat 70–72, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-072147",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1069",
+            "name": "Grotebeerstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-072827|1214295",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-072827|1214295",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Italiëlei, 2000 Antwerpen",
+        "start": "2026-11-09T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-072827",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1270",
+            "name": "Italiëlei",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-073196|1214768",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-073196|1214768",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Balansstraat 6–23A, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-073196",
+        "detail": "",
+        "streets": [
+          {
+            "id": "258",
+            "name": "Balansstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-073197|1214769",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-073197|1214769",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Balansstraat 22–26, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-073197",
+        "detail": "",
+        "streets": [
+          {
+            "id": "258",
+            "name": "Balansstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-073198|1214770",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-073198|1214770",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Balansstraat 23A–25, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-073198",
+        "detail": "",
+        "streets": [
+          {
+            "id": "258",
+            "name": "Balansstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-074860|1217310",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-074860|1217310",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Violetstraat 34–38, 2060 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-074860",
+        "detail": "",
+        "streets": [
+          {
+            "id": "3066",
+            "name": "Violetstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-074879|1217330",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-074879|1217330",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Samberstraat 6–8, 2060 Antwerpen",
+        "start": "2026-11-27T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-074879",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2511",
+            "name": "Samberstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-074935|1217398",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-074935|1217398",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Harmoniestraat 108, 2018 Antwerpen",
+        "start": "2026-11-23T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-074935",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1119",
+            "name": "Harmoniestraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-075279|1217931",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-075279|1217931",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Frankrijklei 92–96, 2000 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-075279",
+        "detail": "",
+        "streets": [
+          {
+            "id": "879",
+            "name": "Frankrijklei",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-075626|1218366",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-075626|1218366",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Pierenbergstraat 38–40, 2020 Antwerpen",
+        "start": "2026-11-23T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-075626",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2297",
+            "name": "Pierenbergstraat",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-075677|1218442",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-075677|1218442",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Dambruggestraat 80–86, 2060 Antwerpen",
+        "start": "2026-11-28T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-075677",
+        "detail": "",
+        "streets": [
+          {
+            "id": "583",
+            "name": "Dambruggestraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-075738|1218519",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-075738|1218519",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Aalmoezenierstraat 81, 2000 Antwerpen",
+        "start": "2026-11-23T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-075738",
+        "detail": "",
+        "streets": [
+          {
+            "id": "123",
+            "name": "Aalmoezenierstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-076352|1219462",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-076352|1219462",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Brialmontlei 34–40, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-076352",
+        "detail": "",
+        "streets": [
+          {
+            "id": "465",
+            "name": "Brialmontlei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-076393|1219511",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-076393|1219511",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Begijnenvest 98–102, 2000 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-076393",
+        "detail": "",
+        "streets": [
+          {
+            "id": "287",
+            "name": "Begijnenvest",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-076426|1219547",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-076426|1219547",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Lange zavelstraat 55–59, 2060 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-076426",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1762",
+            "name": "Lange Zavelstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-076776|1220010",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-076776|1220010",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Lange Van Ruusbroecstraat 53–55, 2018 Antwerpen",
+        "start": "2026-11-28T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-076776",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1756",
+            "name": "Lange Van Ruusbroecstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-076802|1220044",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-076802|1220044",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Beerschotstraat 26, 2020 Antwerpen",
+        "start": "2026-11-23T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-076802",
+        "detail": "",
+        "streets": [
+          {
+            "id": "284",
+            "name": "Beerschotstraat",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-076886|1220159",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-076886|1220159",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Oever 2, 2000 Antwerpen",
+        "start": "2026-11-26T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "In effect",
+        "reference": "2026-076886",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2143",
+            "name": "Oever",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077296|1220731",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077296|1220731",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Jan Van Rijswijcklaan 186–192, 2020 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077296",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1323",
+            "name": "Jan Van Rijswijcklaan",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077334|1220781",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077334|1220781",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Camille Huysmanslaan 58–60, 2020 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077334",
+        "detail": "",
+        "streets": [
+          {
+            "id": "500",
+            "name": "Camille Huysmanslaan",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077391|1220978",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077391|1220978",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Mechelsesteenweg 28–34, 2018 Antwerpen",
+        "start": "2026-11-27T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077391",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1977",
+            "name": "Mechelsesteenweg",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077404|1220991",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077404|1220991",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Frankrijklei 40–42, 2000 Antwerpen",
+        "start": "2026-11-28T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077404",
+        "detail": "",
+        "streets": [
+          {
+            "id": "879",
+            "name": "Frankrijklei",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077599|1221211",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077599|1221211",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Baron Joostensstraat 5–7, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077599",
+        "detail": "",
+        "streets": [
+          {
+            "id": "267",
+            "name": "Baron Joostensstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077714|1221368",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077714|1221368",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Sint-Laureisstraat 75–89, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077714",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2638",
+            "name": "Sint-Laureisstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077772|1221445",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077772|1221445",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Rubenslei 31, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077772",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2490",
+            "name": "Rubenslei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-077807|1221496",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-077807|1221496",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Coebergerstraat 45–47, 2018 Antwerpen",
+        "start": "2026-11-27T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-077807",
+        "detail": "",
+        "streets": [
+          {
+            "id": "533",
+            "name": "Coebergerstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-078079|1221915",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-078079|1221915",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Pelikaanstraat 12, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-078079",
+        "detail": "",
+        "streets": [
+          {
+            "id": "2280",
+            "name": "Pelikaanstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "parking:2026-078773|1223137",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "parking:2026-078773|1223137",
+        "kind": "parking",
+        "kindLabel": "Parkeerverbod",
+        "title": "Parkeerverbod",
+        "location": "Mechelsesteenweg 191–193, 2018 Antwerpen",
+        "start": "2026-11-29T00:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z",
+        "status": "Goedgekeurd",
+        "reference": "2026-078773",
+        "detail": "",
+        "streets": [
+          {
+            "id": "1977",
+            "name": "Mechelsesteenweg",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 0
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-001038|38931",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-001038|38931",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-09-11T05:00:00.000Z",
+        "end": "2026-11-29T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-001038",
+        "detail": "Fase 38931",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-002957|41712",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-002957|41712",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-11-09T06:00:00.000Z",
+        "end": "2026-11-29T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-002957",
+        "detail": "Fase 41712",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006205|40906",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-006205|40906",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-11-22T23:00:00.000Z",
+        "end": "2026-11-29T22:59:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006205",
+        "detail": "Fase 40906",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006473|41520",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-006473|41520",
+        "kind": "sgw",
+        "kindLabel": "Omleiding",
+        "title": "Omleiding",
+        "location": "",
+        "start": "2026-11-28T22:00:00.000Z",
+        "end": "2026-11-29T05:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006473",
+        "detail": "Fase 41520",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:17190864",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2027-03-13T16:00:00Z",
+        "start": "2026-11-30T06:00:00Z"
+      },
+      "after": {
+        "end": "2027-03-14T16:00:00Z",
+        "start": "2026-12-01T06:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:17985259",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2027-03-04T16:00:00Z",
+        "start": "2026-11-30T06:00:00Z"
+      },
+      "after": {
+        "end": "2027-03-05T16:00:00Z",
+        "start": "2026-12-01T06:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:17987254",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-08T16:00:00Z",
+        "start": "2026-11-30T06:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-09T16:00:00Z",
+        "start": "2026-12-01T06:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:18179049",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2027-05-31T04:00:00Z",
+        "start": "2026-11-27T20:00:00Z"
+      },
+      "after": {
+        "end": "2027-06-02T04:00:00Z",
+        "start": "2026-11-29T20:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:18179051",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2027-05-31T04:00:00Z",
+        "start": "2026-11-27T20:00:00Z"
+      },
+      "after": {
+        "end": "2027-06-02T04:00:00Z",
+        "start": "2026-11-29T20:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:18718733",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2028-05-30T15:00:00Z",
+        "start": "2026-11-30T06:00:00Z"
+      },
+      "after": {
+        "end": "2028-05-31T15:00:00Z",
+        "start": "2026-12-01T06:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:19587810",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:19587810",
+        "gipodId": 19587810,
+        "title": "Werk in openbaar domein",
+        "status": "In uitvoering",
+        "start": "2026-03-19T06:00:00Z",
+        "end": "2026-11-29T16:00:00Z",
+        "owner": "Stad Antwerpen - Stadsontwikkeling",
+        "ownerGroup": "Stad Antwerpen",
+        "boundaryConfidence": "exact_snapshot",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Andere"
+        ],
+        "streets": [
+          {
+            "id": "2980",
+            "name": "Van Schoonhovenstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 3,
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-09-11T05:00:00Z",
+          "end": "2026-11-29T16:00:00Z"
+        }
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:19949850",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20025258",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-04T21:00:00Z",
+        "start": "2026-11-29T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-06T21:00:00Z",
+        "start": "2026-12-01T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20293516",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20293516",
+        "gipodId": 20293516,
+        "title": "2020 Antwerpen - (Antwerpen) - Kielsbroek - 4 - werken aan nutsleiding - 3m.",
+        "status": "Concreet gepland",
+        "start": "2026-11-28T06:00:00Z",
+        "end": "2026-11-28T16:00:00Z",
+        "owner": "Wyre",
+        "ownerGroup": "Telecom / kabel",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "distributienet"
+        ],
+        "occupancyTypes": [
+          "Telecom"
+        ],
+        "streets": [
+          {
+            "id": "1526",
+            "name": "Kielsbroek",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 177,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20359309",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20359309",
+        "gipodId": 20359309,
+        "title": "N1800002 - Renovatie Havenwegen N180 - Nextgen - Antwerpen",
+        "status": "In uitvoering",
+        "start": "2026-09-01T10:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Agentschap Wegen en Verkeer - Afdeling Wegen en Verkeer Antwerpen",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "exact_snapshot",
+        "workTypes": [
+          "toplaag;(her)aanleg"
+        ],
+        "occupancyTypes": [
+          "Wegeniswerken;Andere;Elektriciteit;Riolering"
+        ],
+        "streets": [
+          {
+            "id": "2123",
+            "name": "Noorderlaan",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20472044",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20591638",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-04T21:00:00Z",
+        "start": "2026-11-28T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-06T21:00:00Z",
+        "start": "2026-12-01T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20591679",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-04T21:00:00Z",
+        "start": "2026-11-28T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-06T21:00:00Z",
+        "start": "2026-12-01T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20748118",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20860202",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20875159",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20886483",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20892424",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20914909",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-11-28T06:00:00Z",
+          "end": "2026-12-05T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-12-01T06:00:00Z",
+          "end": "2026-12-05T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20917911",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20933208",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20933357",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20933844",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20951621",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20951621",
+        "gipodId": 20951621,
+        "title": "Nutswerken met een hoogtewerker – Falconplein 41",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "835",
+            "name": "Falconplein",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 7,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20964305",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20964305",
+        "gipodId": 20964305,
+        "title": "Nutswerken met een hoogtewerker – Sint-Katelijnevest 17",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "2635",
+            "name": "Sint-Katelijnevest",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20988184",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20994839",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20995724",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:20995934",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010574",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010574",
+        "gipodId": 21010574,
+        "title": "Nutswerken met een hoogtewerker – Markgravelei 129",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "1951",
+            "name": "Markgravelei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010710",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010710",
+        "gipodId": 21010710,
+        "title": "Nutswerken met een hoogtewerker – Sint-Antoniusstraat 74",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "2611",
+            "name": "Sint-Antoniusstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 5,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010711",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010711",
+        "gipodId": 21010711,
+        "title": "Nutswerken met een hoogtewerker – Frankrijklei 160",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "879",
+            "name": "Frankrijklei",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 8,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010714",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010714",
+        "gipodId": 21010714,
+        "title": "Nutswerken met een hoogtewerker – Haantjeslei 205",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "1086",
+            "name": "Haantjeslei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 5,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010720",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010720",
+        "gipodId": 21010720,
+        "title": "Nutswerken met een hoogtewerker – De Bosschaertstraat 255",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "598",
+            "name": "De Bosschaertstraat",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 7,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010756",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010756",
+        "gipodId": 21010756,
+        "title": "Nutswerken met een hoogtewerker – De Waghemakerestraat 2",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "639",
+            "name": "De Waghemakerestraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 13,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010760",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010760",
+        "gipodId": 21010760,
+        "title": "Nutswerken met een hoogtewerker – Anselmostraat 71",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "197",
+            "name": "Anselmostraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010771",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010771",
+        "gipodId": 21010771,
+        "title": "Nutswerken met een hoogtewerker – Verbondstraat 18",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "3016",
+            "name": "Verbondstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 10,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010777",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010777",
+        "gipodId": 21010777,
+        "title": "Nutswerken met een hoogtewerker – Desguinlei 166",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "665",
+            "name": "Desguinlei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 11,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010780",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010780",
+        "gipodId": 21010780,
+        "title": "Nutswerken met een hoogtewerker – Blauwmoezelstraat 5",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "365",
+            "name": "Blauwmoezelstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 4,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010781",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010781",
+        "gipodId": 21010781,
+        "title": "Nutswerken met een hoogtewerker – Sint-Antoniusstraat 12",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "2611",
+            "name": "Sint-Antoniusstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010787",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010787",
+        "gipodId": 21010787,
+        "title": "Nutswerken met een hoogtewerker – De Marbaixstraat 41",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "621",
+            "name": "De Marbaixstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010792",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010792",
+        "gipodId": 21010792,
+        "title": "Nutswerken met een hoogtewerker – Bresstraat 8",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "462",
+            "name": "Bresstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 9,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010794",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010794",
+        "gipodId": 21010794,
+        "title": "Nutswerken met een hoogtewerker – Goudbloemstraat 22",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "1015",
+            "name": "Goudbloemstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 7,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010796",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010796",
+        "gipodId": 21010796,
+        "title": "Nutswerken met een hoogtewerker – Pieter van Hobokenstraat 18",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "2310",
+            "name": "Pieter van Hobokenstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 4,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010800",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010800",
+        "gipodId": 21010800,
+        "title": "Nutswerken met een hoogtewerker – Violetstraat 15",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "3066",
+            "name": "Violetstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 4,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010801",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010801",
+        "gipodId": 21010801,
+        "title": "Nutswerken met een hoogtewerker – Oranjestraat 31",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "2174",
+            "name": "Oranjestraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010808",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010808",
+        "gipodId": 21010808,
+        "title": "Nutswerken met een hoogtewerker – Desguinlei 224",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "665",
+            "name": "Desguinlei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 9,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010818",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010818",
+        "gipodId": 21010818,
+        "title": "Nutswerken met een hoogtewerker – Van Maerlantstraat 17",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "2962",
+            "name": "Van Maerlantstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 9,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21010828",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21010828",
+        "gipodId": 21010828,
+        "title": "Nutswerken met een hoogtewerker – Kleinebeerstraat 22",
+        "status": "In uitvoering",
+        "start": "2026-11-22T23:00:00Z",
+        "end": "2026-11-29T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "1560",
+            "name": "Kleinebeerstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21020664",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038421",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038421",
+        "gipodId": 21038421,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "In uitvoering",
+        "start": "2026-11-28T22:00:00Z",
+        "end": "2026-11-29T05:15:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": 165,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038482",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038482",
+        "gipodId": 21038482,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "In uitvoering",
+        "start": "2026-11-28T22:00:00Z",
+        "end": "2026-11-29T05:15:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": 170,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038572",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038572",
+        "gipodId": 21038572,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T05:15:00Z",
+        "end": "2026-11-29T09:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [
+          {
+            "id": "3298",
+            "name": "Zoomse Weg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038622",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038622",
+        "gipodId": 21038622,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T05:15:00Z",
+        "end": "2026-11-29T09:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [
+          {
+            "id": "3298",
+            "name": "Zoomse Weg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038624",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038624",
+        "gipodId": 21038624,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T05:15:00Z",
+        "end": "2026-11-29T09:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [
+          {
+            "id": "3298",
+            "name": "Zoomse Weg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038804",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038804",
+        "gipodId": 21038804,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T05:15:00Z",
+        "end": "2026-11-29T09:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": 170,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038806",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038806",
+        "gipodId": 21038806,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T05:15:00Z",
+        "end": "2026-11-29T09:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": 165,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038922",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038922",
+        "gipodId": 21038922,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T09:00:00Z",
+        "end": "2026-11-29T14:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [
+          {
+            "id": "3298",
+            "name": "Zoomse Weg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038924",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038924",
+        "gipodId": 21038924,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T09:00:00Z",
+        "end": "2026-11-29T14:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [
+          {
+            "id": "3298",
+            "name": "Zoomse Weg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038926",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038926",
+        "gipodId": 21038926,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T09:00:00Z",
+        "end": "2026-11-29T14:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [
+          {
+            "id": "3298",
+            "name": "Zoomse Weg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21038930",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21038930",
+        "gipodId": 21038930,
+        "title": "R1 - OWR - R1 bypass Noord - Antwerpen",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T09:00:00Z",
+        "end": "2026-11-29T14:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Nutswerken;Wegeniswerken;Andere"
+        ],
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": 173,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047376",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047411",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047420",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047449",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047454",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047457",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047472",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047508",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047523",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047526",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047527",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047528",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047531",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047532",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047533",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047534",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047536",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047541",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21047541",
+        "gipodId": 21047541,
+        "title": "Nutswerken met een hoogtewerker – VIIde-Olympiadelaan 161",
+        "status": "Concreet gepland",
+        "start": "2026-11-29T23:00:00Z",
+        "end": "2026-12-06T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Hoogtewerker;Nutswerken"
+        ],
+        "streets": [
+          {
+            "id": "3051",
+            "name": "VIIde-Olympiadelaan",
+            "postcode": "2020"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 7,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047542",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047545",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047552",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047556",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047557",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047561",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047565",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047570",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047573",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047574",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047575",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047576",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047577",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047579",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21047582",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21048882",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21048882",
+        "gipodId": 21048882,
+        "title": "2060 Antwerpen Lange Lobroekstraat werken distributieleiding) – Lange Lobroekstraat 7–11",
+        "status": "In uitvoering",
+        "start": "2026-11-26T10:00:00Z",
+        "end": "2026-11-28T16:00:00Z",
+        "owner": "Water-link",
+        "ownerGroup": "water-link",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Water"
+        ],
+        "streets": [
+          {
+            "id": "1743",
+            "name": "Lange Lobroekstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 16,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21051486",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21069785",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "work:21069785",
+        "gipodId": 21069785,
+        "title": "Telecomwerken (kabels of glasvezel) – Godefriduskaai 2",
+        "status": "In uitvoering",
+        "start": "2026-11-28T23:00:00Z",
+        "end": "2026-12-05T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Telecom"
+        ],
+        "streets": [
+          {
+            "id": "1004",
+            "name": "Godefriduskaai",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 8,
+        "hindrance": null
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21069789",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "work:21069789",
+        "gipodId": 21069789,
+        "title": "Werken aan gas en elektriciteit – Mechelsesteenweg 32",
+        "status": "In uitvoering",
+        "start": "2026-11-29T01:00:00Z",
+        "end": "2026-12-07T21:00:00Z",
+        "owner": "Fluvius",
+        "ownerGroup": "Fluvius",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "distributienet"
+        ],
+        "occupancyTypes": [
+          "Elektriciteit;Olie, gas, chemicaliën"
+        ],
+        "streets": [
+          {
+            "id": "1977",
+            "name": "Mechelsesteenweg",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 10,
+        "hindrance": null
+      }
+    },
+    {
+      "observedAt": "2026-11-30T04:30:09.245Z",
+      "layer": "works",
+      "id": "work:21069815",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "work:21069815",
+        "gipodId": 21069815,
+        "title": "Werken aan gas en elektriciteit – Wetstraat 35",
+        "status": "In uitvoering",
+        "start": "2026-11-29T01:00:00Z",
+        "end": "2026-12-07T21:00:00Z",
+        "owner": "Fluvius",
+        "ownerGroup": "Fluvius",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "distributienet"
+        ],
+        "occupancyTypes": [
+          "Elektriciteit;Olie, gas, chemicaliën"
+        ],
+        "streets": [
+          {
+            "id": "3180",
+            "name": "Wetstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 15,
+        "hindrance": null
+      }
+    }
+  ]
+}
