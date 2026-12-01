@@ -1,10 +1,10 @@
 {
   "schema": "public-agenda-event-contract-report/v1",
   "counts": {
-    "events": 948,
+    "events": 953,
     "errors": 0,
-    "warnings": 123,
-    "unconfirmedStart": 123
+    "warnings": 124,
+    "unconfirmedStart": 124
   },
   "errors": [],
   "warnings": [
@@ -570,57 +570,62 @@
     },
     {
       "code": "unconfirmed_start",
-      "index": 581,
+      "index": 546,
+      "id": "district-kal-f77653bdc54fcd2ccd84e092-2027-02-19"
+    },
+    {
+      "code": "unconfirmed_start",
+      "index": 583,
       "id": "project-69d4e01eff0ca8b3330b381c-fase-0-2027-03-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 582,
+      "index": 584,
       "id": "project-69d4e01eff0ca8b3330b381c-fase-4-2027-03-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 681,
+      "index": 683,
       "id": "ebesluit-2026-dcan-00733-2027-03-27-7bacf75e"
     },
     {
       "code": "unconfirmed_start",
-      "index": 696,
+      "index": 698,
       "id": "project-5ebcee18901c1f55f320daf0-fase-6c-2027-04-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 697,
+      "index": 699,
       "id": "project-65af88d5bcb6dfe17b56eb18-fase-4-2027-04-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 919,
+      "index": 921,
       "id": "ebesluit-ev-2026-dcan-00656-2027-05-30"
     },
     {
       "code": "unconfirmed_start",
-      "index": 929,
+      "index": 934,
       "id": "project-608fe3749dc6b9660910da8b-fase-4-2027-06-21"
     },
     {
       "code": "unconfirmed_start",
-      "index": 930,
+      "index": 935,
       "id": "ebesluit-2026-dcan-00733-2027-07-10-ec0cc771"
     },
     {
       "code": "unconfirmed_start",
-      "index": 931,
+      "index": 936,
       "id": "ebesluit-ev-2026-dcan-00727-2027-08-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 935,
+      "index": 940,
       "id": "ebesluit-2026-dcan-00733-2027-10-02-59b15f79"
     },
     {
       "code": "unconfirmed_start",
-      "index": 942,
+      "index": 947,
       "id": "ebesluit-2026-dcan-00733-2027-11-20-8e738419"
     }
   ]

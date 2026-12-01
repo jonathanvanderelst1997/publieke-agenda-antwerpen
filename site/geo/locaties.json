@@ -115,6 +115,26 @@
    "postcode": "2030",
    "checkedOn": "2026-11-26"
   },
+  "bloementuin grasveld tegenover bib elsschot willem elsschotstraat 5 2050 antwerpen": {
+   "point": [
+    4.3799,
+    51.22543
+   ],
+   "precision": "adres",
+   "street": "Willem Elsschotstraat",
+   "postcode": "2050",
+   "checkedOn": "2026-12-01"
+  },
+  "buurt schipperskwartier rondom het stadsmagazijn keistraat 5 2000 antwerpen": {
+   "point": [
+    4.40209,
+    51.22536
+   ],
+   "precision": "adres",
+   "street": "Keistraat",
+   "postcode": "2000",
+   "checkedOn": "2026-12-01"
+  },
   "co nova schijfstraat 105 2020 antwerpen": {
    "point": [
     4.37308,
@@ -305,7 +325,7 @@
    "postcode": "2610",
    "checkedOn": "2026-11-18"
   },
-  "groenplaats adriaan brouwerstraat bataviastraat en 49 andere straten": {
+  "groenplaats adriaan brouwerstraat bataviastraat en 56 andere straten": {
    "point": [
     4.4013,
     51.21873
@@ -313,7 +333,7 @@
    "precision": "straat",
    "street": "Groenplaats",
    "postcode": "2000",
-   "checkedOn": "2026-11-26"
+   "checkedOn": "2026-12-01"
   },
   "grote goddaard appelmansstraat blauwmoezelstraat en 17 andere straten": {
    "point": [
@@ -804,6 +824,16 @@
    "street": "Steenplein",
    "postcode": "2000",
    "checkedOn": "2026-11-28"
+  },
+  "teniersplaats appelmansstraat breydelstraat en 6 andere straten": {
+   "point": [
+    4.41508,
+    51.21806
+   ],
+   "precision": "straat",
+   "street": "Teniersplaats",
+   "postcode": "2000",
+   "checkedOn": "2026-12-01"
   },
   "thonetlaan august vermeylenlaan esmoreitlaan en 7 andere straten": {
    "point": [
