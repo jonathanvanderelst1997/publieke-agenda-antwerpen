@@ -13,10 +13,10 @@
   ],
   "officialPublic": true,
   "method": "eBesluit Antwerpen: goedgekeurde besluiten over evenementen, muziekactiviteiten en het Districtsfonds met een plaats in district Antwerpen, gelezen met vaste zinpatronen",
-  "retrievedAt": "2026-11-30T04:29:54.335Z",
+  "retrievedAt": "2026-12-01T02:54:49.292Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
-  "contentVersion": "ebesluit-evenementen-v3|2026-10-01|30|16",
+  "contentVersion": "ebesluit-evenementen-v3|2026-10-02|33|17",
   "items": [
     {
       "id": "ebesluit-ev-2026-dcan-00656-2026-11-08",
@@ -35,7 +35,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 12 oktober). Organisatie: Futsal Project Seefhoek vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.1984.8754/agendapunten/26.1001.9208.0507",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -57,7 +57,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 16 november). Organisatie: 99 PERFORMANCE VZW.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0482.4469/agendapunten/26.1102.7798.0797",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -78,7 +78,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 9 november). Organisatie: Monty vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.7945.8773/agendapunten/26.1028.4570.7466",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -99,7 +99,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 2 november). Organisatie: MAJESTIC VZW.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0246.4565/agendapunten/26.1028.4364.6933",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -120,7 +120,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 23 november). Organisatie: SAAMO Antwerpen vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0848.6954/agendapunten/26.1116.2667.0849",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -141,7 +141,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 20 november). Organisatie: Wolf Food Market nv.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4547.0463/agendapunten/26.1106.9754.3643",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -162,7 +162,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 6 november). Organisatie: Renners In Aantocht vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.2599.1753/agendapunten/26.1027.0199.0037",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -183,7 +183,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 16 november). Organisatie: Follie vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0482.4469/agendapunten/26.1102.2794.3302",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -204,7 +204,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 24 augustus). Organisatie: Parole vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.4086.9111/agendapunten/26.0817.0256.1639",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -225,7 +225,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 6 november). Organisatie: Soul bv.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.2599.1753/agendapunten/26.1027.4878.2099",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -246,7 +246,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 6 november). Organisatie: Stad Antwerpen.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.2599.1753/agendapunten/26.1020.5647.2045",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -267,7 +267,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 20 november). Organisatie: Wolf Food Market nv.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4547.0463/agendapunten/26.1106.1381.3717",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -288,7 +288,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 20 november). Organisatie: Archipel vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4547.0463/agendapunten/26.1106.9239.0733",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -309,7 +309,28 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 20 november). Organisatie: Avonduur vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4547.0463/agendapunten/26.1109.9834.1015",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
+      "reviewRequired": false,
+      "inDistrict": true
+    },
+    {
+      "id": "ebesluit-ev-2026-cbs-08272-2027-01-23",
+      "externalId": "2026_CBS_08272",
+      "title": "Schatzi",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2027-01-23",
+      "endDate": null,
+      "timeSlot": "13:00",
+      "timeText": "13.00 tot 22.00 uur",
+      "location": "Huidevetterstraat 58, 2000 Antwerpen",
+      "postcodes": [
+        "2000"
+      ],
+      "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 27 november). Organisatie: Matterhorn bv.",
+      "kind": "activity",
+      "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1116.5558.2834",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -330,7 +351,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 12 oktober). Organisatie: Futsal Project Seefhoek vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.1984.8754/agendapunten/26.1001.9208.0507",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     },
@@ -352,7 +373,7 @@
       "info": "Gesteund door het Districtsfonds: beleef je buurt! (besluit van het districtscollege van district Antwerpen van 16 november). Organisatie: 99 PERFORMANCE VZW.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0482.4469/agendapunten/26.1102.7798.0797",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "reviewRequired": false,
       "inDistrict": true
     }

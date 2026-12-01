@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sinds": "2026-08-13",
-  "bijgewerkt": "2026-11-30",
-  "aantal": 1235,
+  "bijgewerkt": "2026-12-01",
+  "aantal": 1247,
   "maanden": [
     {
       "maand": "2026-06",
@@ -31,18 +31,18 @@
     },
     {
       "maand": "2026-12",
-      "aantal": 172,
-      "digest": "fcbd3b1eef81d1aca85a57822002beac62e447422f8e29dac31f7a07bdf258a9"
+      "aantal": 173,
+      "digest": "52c13ae879ddb4f5e85e99501ebc6f0ef4b7a33eac205c1a79d407dff1dacf82"
     },
     {
       "maand": "2027-01",
-      "aantal": 142,
-      "digest": "075081857158bd3292aa5b314d1421d5d2669353f9a0e9f9fd8d4668a8a35a5e"
+      "aantal": 145,
+      "digest": "f19d700894691b2c4eaa73d838ea1cd139ac4e2c403aeabeaee074def13be06f"
     },
     {
       "maand": "2027-02",
-      "aantal": 109,
-      "digest": "113f67e8601e577a61c3b94cdc285b19633ce22d5a080dab2d220d70f92e51f0"
+      "aantal": 110,
+      "digest": "d3c2b9a6dec83f6d78d809e4edcaff1e67703c0f20908ea2c431abcb95b0dc98"
     },
     {
       "maand": "2027-03",
@@ -61,8 +61,8 @@
     },
     {
       "maand": "2027-06",
-      "aantal": 22,
-      "digest": "1e51cd02bffe849d56c5d1430097d55be614119ab866944572ede593bcdb105a"
+      "aantal": 25,
+      "digest": "3b5168e7039c55c395236eedd5fbc968514d310790945ce58f3444d601e7f136"
     },
     {
       "maand": "2027-07",
@@ -91,8 +91,8 @@
     },
     {
       "maand": "2027-12",
-      "aantal": 2,
-      "digest": "5c56ff58f936f50d82e9eb6bb6fb86bd635d18bd72bc36d0ef7fe2bd76d84d9d"
+      "aantal": 6,
+      "digest": "06a2b54d279a8dcecc6e2088e1685e1d405ea81d158825da06d3d7493ce6e2f4"
     },
     {
       "maand": "2028-03",
@@ -100,7 +100,7 @@
       "digest": "87d36dea13edc1cbd48076139a038d76806c49f93cd32666baa706ec740a4ae0"
     }
   ],
-  "parkeerAantal": 9125,
+  "parkeerAantal": 9282,
   "parkeerverboden": [
     {
       "maand": "2026-10",
@@ -109,23 +109,23 @@
     },
     {
       "maand": "2026-11",
-      "aantal": 2948,
-      "digest": "ee30973b465e4ffe0f9c7e2c99fd15eb10842ddc41476a52cd836df82c7ecc8b"
+      "aantal": 2940,
+      "digest": "5c2e07a36b903aa05c205c9f0be58104b334b81932f87e7c0d75e916b089b6ff"
     },
     {
       "maand": "2026-12",
-      "aantal": 1639,
-      "digest": "af7aabc86dd9e0b7b71e1d73b7bd9765f969bc4f620a781fd34613859208c851"
+      "aantal": 1768,
+      "digest": "62449dcf29592e79230cc1a722ff88cb9b081ad7f46b2c3277acf0e52056a7e6"
     },
     {
       "maand": "2027-01",
-      "aantal": 279,
-      "digest": "e0a590c3e08f32d5998de47048d4ceb701de825ac405e6e713393583b7454f2a"
+      "aantal": 306,
+      "digest": "684541c76864c6a9e1dc7cb30829c28de6616147d03fe1aa1fa4d1c404d00cac"
     },
     {
       "maand": "2027-02",
-      "aantal": 116,
-      "digest": "6428d3a9554dd16c5ff3d2a1c2792d4cf5e151d1d3f68bdd969ac1c6cec53fd4"
+      "aantal": 124,
+      "digest": "e92151b731515afeee807ee0b507c7a1c6c8e34b54c35ab7b3ad957f894c5d78"
     },
     {
       "maand": "2027-03",
@@ -169,8 +169,8 @@
     },
     {
       "maand": "2027-12",
-      "aantal": 17,
-      "digest": "4fc8dbb968855d51baea109eb86fca3ac6eefc0e2e69228971e14b1e83dc78fb"
+      "aantal": 18,
+      "digest": "c2cd7eee203d53e2e8deef0b565fbdad45e3b0b5e18be06d14cbfd7618ce61bf"
     },
     {
       "maand": "2028-02",

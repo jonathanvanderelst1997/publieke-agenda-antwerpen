@@ -13,9 +13,31 @@
   ],
   "officialPublic": true,
   "method": "eBesluit Antwerpen: goedgekeurde collegebesluiten over evenementen en muziekactiviteiten met een plaats in een ander district van de stad, gelezen met vaste zinpatronen",
-  "retrievedAt": "2026-11-30T04:29:54.335Z",
+  "retrievedAt": "2026-12-01T02:54:49.292Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
-  "contentVersion": "ebesluit-evenementen-v3|2026-10-01|30|0",
-  "items": []
+  "contentVersion": "ebesluit-evenementen-v3|2026-10-02|33|1",
+  "items": [
+    {
+      "id": "stad-ebesluit-ev-2026-cbs-08274-2026-12-10",
+      "externalId": "2026_CBS_08274",
+      "title": "Warm Winters Wijkfeest",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2026-12-10",
+      "endDate": null,
+      "timeSlot": "20:30",
+      "timeText": "20.30 tot 22.00 uur",
+      "location": "Kerkstraat, 2140 Borgerhout",
+      "postcodes": [
+        "2140"
+      ],
+      "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 27 november). Organisatie: Wijkcomité Willibrordus vzw.",
+      "kind": "activity",
+      "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1116.7863.4727",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
+      "reviewRequired": false,
+      "inDistrict": false
+    }
+  ]
 }
