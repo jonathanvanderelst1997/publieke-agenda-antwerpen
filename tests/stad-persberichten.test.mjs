@@ -218,6 +218,38 @@ test("een beleidspersbericht, een zitting of politiek geeft geen activiteit", ()
   assert.deepEqual(kandidaten.map((k) => [k.item.title, k.item.location, k.item.postcodes, k.item.inDistrict]), [["Buurtfeest in het park", "Parkzaal Proef, Proefdreef 4, 2060 Antwerpen", ["2060"], true]]);
 });
 
+test("tentoonstellingen (bouwrij 59): plaats en hele periode, ook als ze al loopt; één punt, nooit sport", () => {
+  // Vooraf aangekondigd, met openingsuren: één punt met de hele periode en het uur.
+  const vooraf = persbericht("Nieuwe tentoonstelling over de haven in Museum Proef", `<p>Het museum opent een nieuwe tentoonstelling.</p>${praktisch("Van 5 december 2026 tot en met 28 februari 2027", "Museum Proef, Verzonnenstraat 9, 2000 Antwerpen", "Dinsdag tot zondag van 10 tot 17 uur")}`);
+  const a = persberichtLezen(vooraf, bericht("Nieuwe tentoonstelling over de haven in Museum Proef", "expo-haven"));
+  assert.deepEqual(a.kandidaten.map((k) => [k.item.date, k.item.endDate, k.item.location, k.item.timeText, k.item.theme, k.item.inDistrict]),
+    [["2026-12-05", "2027-02-28", "Museum Proef, Verzonnenstraat 9, 2000 Antwerpen", "van 10 tot 17 uur", "Activiteit", true]]);
+
+  // Al aan de gang op de dag van het persbericht ("loopt nog"): telt tot het einde, en "loopt" maakt er geen sport van.
+  const lopend = persbericht("Expo over stadsgroen loopt nog in Huis Bedacht", `<p>De expo loopt nog tot eind januari.</p>${praktisch("Van 1 november 2026 tot en met 31 januari 2027", "Huis Bedacht, Proefstraat 38, 2000 Antwerpen")}`);
+  const b = persberichtLezen(lopend, bericht("Expo over stadsgroen loopt nog in Huis Bedacht", "expo-groen"));
+  assert.deepEqual(b.kandidaten.map((k) => [k.item.date, k.item.endDate, k.item.theme]), [["2026-11-01", "2027-01-31", "Activiteit"]]);
+
+  // "Nog tot …": van de dag van het persbericht tot dan; een label vooraan hoort niet bij de datum.
+  assert.deepEqual(leesDatumregel("Nog tot 10 januari 2027", TODAY, { expo: true }), { date: TODAY, endDate: "2027-01-10", tijd: null });
+  assert.deepEqual(leesDatumregel("Periode: van 5 december tot en met 28 februari", TODAY, { expo: true }), { date: "2026-12-05", endDate: "2027-02-28", tijd: null });
+  assert.equal(leesDatumregel("Nog tot 10 november", TODAY, { expo: true }).reden, "datum_voorbij");
+
+  // Een vernissage naast de periode is geen twijfel en komt er niet apart op.
+  const opening = persbericht("Expositie over de Schelde in Zaal Proef", `<p>Een nieuwe expositie.</p>${praktisch("Vernissage: donderdag 3 december om 19 uur", "Expo: van 4 december 2026 tot en met 31 januari 2027", "Zaal Proef, Bedachtstraat 12, 2000 Antwerpen")}`);
+  const c = persberichtLezen(opening, bericht("Expositie over de Schelde in Zaal Proef", "expo-schelde"));
+  assert.deepEqual(c.kandidaten.map((k) => [k.item.date, k.item.endDate]), [["2026-12-04", "2027-01-31"]]);
+
+  // Zonder tentoonstelling blijft alles zoals het was: een periode die al begon, is een verslag; "nog tot" is twijfel.
+  assert.equal(leesDatumregel("Van 1 november 2026 tot en met 31 januari 2027", TODAY).reden, "datum_voorbij");
+  assert.equal(leesDatumregel("Nog tot 10 januari 2027", TODAY).reden, "datum_onleesbaar");
+  const markt = persbericht("Wintermarkt in het park", `<p>De markt loopt al.</p>${praktisch("Van 1 november 2026 tot en met 31 januari 2027", "Parkzaal Proef, Proefdreef 4, 2060 Antwerpen")}`);
+  assert.deepEqual(persberichtLezen(markt, bericht("Wintermarkt in het park", "wintermarkt")), { kandidaten: [], redenen: { datum_voorbij: 1 } });
+  // Een vernissage zonder tentoonstelling, of een tweede dag die niets met een opening te maken heeft, blijft twijfel.
+  const twee = persbericht("Expo over de Schelde in Zaal Proef", `<p>Een expo.</p>${praktisch("Inschrijven voor de rondleiding: zaterdag 28 november", "Van 4 december 2026 tot en met 31 januari 2027", "Zaal Proef, Bedachtstraat 12, 2000 Antwerpen")}`);
+  assert.deepEqual(persberichtLezen(twee, bericht("Expo over de Schelde in Zaal Proef", "expo-twee")).kandidaten, []);
+});
+
 test("de provincie: alleen met link en inschrijving; volzet komt er niet op", () => {
   const prov = (lijf) => persberichtLezen(persbericht("Winterwandeling in het provinciaal domein", lijf), bericht("Winterwandeling in het provinciaal domein", "winterwandeling"));
   const link = `<li><a href="https://www.provincieantwerpen.be/winterwandeling">meer info</a></li>`;
