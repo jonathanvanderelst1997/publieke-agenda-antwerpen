@@ -15,10 +15,28 @@ SOURCE;VALUE=URI:https://mijn-publieke-agenda-voor-district.onrender.com/ka
  lender/stoet-en-processie.ics
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Brussels
+X-LIC-LOCATION:Europe/Brussels
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:asign-ev-et2026001197-2026-11-14@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T025505Z
+DTSTAMP:20261201T044041Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Vermoedelijk een stoet in de Hofstraat
@@ -45,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025003100-2026-11-21@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T025505Z
+DTSTAMP:20261201T044041Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Optocht van de Nobele Orde van de Papegay (50 jaar)
@@ -71,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006685-2026-12-09@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T025505Z
+DTSTAMP:20261201T044041Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Vermoedelijk een stoet op het De Coninckplein (aanvraag\, nog niet 
@@ -97,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006226-2026-12-12@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T025505Z
+DTSTAMP:20261201T044041Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Vermoedelijk een stoet op het De Coninckplein
@@ -113,6 +131,26 @@ DESCRIPTION:Soort vermoed via dezelfde route als een vorige keer\; niet bev
  e gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2026006226-2026-12-12/
+CATEGORIES:Stoet & processie
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:district-kal-faa1cc60ade149642605126c-2027-02-08@mijn-publieke-agenda-v
+ oor-district.local
+DTSTAMP:20261201T044041Z
+DTSTART;TZID=Europe/Brussels:20270208T100000
+DTEND;TZID=Europe/Brussels:20270208T160000
+SUMMARY:Carnaval
+LOCATION:Bloementuin\, grasveld tegenover bib Elsschot\, Willem Elsschotstr
+ aat 5\, 2050 Antwerpen
+DESCRIPTION:Wanneer: 10 tot 16 uur\nOp de publieke agenda: https://mijn-pub
+ lieke-agenda-voor-district.onrender.com/event/district-kal-faa1cc60ade1496
+ 42605126c-2027-02-08/\nDistrictskalender: https://www.antwerpen.be/info/5e
+ fb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen\nBron: district
+  Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/district-
+ kal-faa1cc60ade149642605126c-2027-02-08/
 CATEGORIES:Stoet & processie
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

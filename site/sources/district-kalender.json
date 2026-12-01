@@ -13,7 +13,7 @@
   ],
   "officialPublic": true,
   "method": "antwerpen.be page-content-by-uuid (publieke portaal-API)",
-  "retrievedAt": "2026-12-01T02:45:11.104Z",
+  "retrievedAt": "2026-12-01T04:31:07.484Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": "brain|2026-12-01",
@@ -36,7 +36,7 @@
       "infoUrl": "https://oudebadhuis.antwerpen.be/winter-plein-plezier-26",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T02:45:11.104Z",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
       "reviewRequired": false
     },
     {
@@ -56,7 +56,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T02:45:11.104Z",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
       "reviewRequired": false
     },
     {
@@ -76,7 +76,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T02:45:11.104Z",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
       "reviewRequired": false
     },
     {
@@ -96,7 +96,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T02:45:11.104Z",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
       "reviewRequired": false
     },
     {
@@ -117,7 +117,47 @@
       "infoUrl": "https://nova.antwerpen.be/de-mantel",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T02:45:11.104Z",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "reviewRequired": false
+    },
+    {
+      "id": "district-kal-faa1cc60ade149642605126c-2027-02-08",
+      "externalId": "faa1cc60ade149642605126c",
+      "title": "Carnaval",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2027-02-08",
+      "endDate": null,
+      "timeSlot": "10:00",
+      "timeText": "10 tot 16 uur",
+      "location": "Bloementuin, grasveld tegenover bib Elsschot, Willem Elsschotstraat 5, 2050 Antwerpen",
+      "postcodes": [
+        "2050"
+      ],
+      "info": "",
+      "kind": "activity",
+      "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "reviewRequired": false
+    },
+    {
+      "id": "district-kal-f77653bdc54fcd2ccd84e092-2027-02-19",
+      "externalId": "f77653bdc54fcd2ccd84e092",
+      "title": "Kunstwijk 2000",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2027-02-19",
+      "endDate": "2027-02-28",
+      "timeSlot": "Info",
+      "timeText": "",
+      "location": "buurt Schipperskwartier, rondom het Stadsmagazijn (Keistraat 5, 2000 Antwerpen)",
+      "postcodes": [
+        "2000"
+      ],
+      "info": "",
+      "kind": "activity",
+      "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
       "reviewRequired": false
     },
     {
@@ -137,7 +177,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T02:45:11.104Z",
+      "retrievedAt": "2026-12-01T04:31:07.484Z",
       "reviewRequired": false
     }
   ]

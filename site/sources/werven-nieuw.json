@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-01T02:55:05.515Z",
+  "observedAt": "2026-12-01T04:40:41.644Z",
   "van": "2026-11-25",
   "tot": "2026-12-01",
   "bron": {
     "label": "Bron: GIPOD (Digitaal Vlaanderen)",
     "url": "https://metadata.vlaanderen.be/srv/api/records/2b4b3bb7-cadc-41a0-b5ae-796a84a20b52"
   },
-  "aantalNieuw": 333,
-  "aantalBegint": 265,
+  "aantalNieuw": 330,
+  "aantalBegint": 259,
   "nieuw": [
     {
       "id": "work:20897079",
@@ -196,17 +196,6 @@
       "eersteKeer": "2026-11-25"
     },
     {
-      "id": "work:21054559",
-      "titel": "2018 Antwerpen Marialei 74 werken distributieleiding)",
-      "straten": [
-        "Marialei 74"
-      ],
-      "begin": "2026-11-26T12:00:00Z",
-      "einde": "2026-11-30T14:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-27"
-    },
-    {
       "id": "work:21065277",
       "titel": "Telecomwerken (kabels of glasvezel) – Anselmostraat 31",
       "straten": [
@@ -346,17 +335,6 @@
       ],
       "begin": "2026-11-27T01:00:00Z",
       "einde": "2026-12-04T21:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-28"
-    },
-    {
-      "id": "work:21062012",
-      "titel": "2060 Antwerpen Vliegenstraat 9 werken distributieleiding)",
-      "straten": [
-        "Vliegenstraat 9"
-      ],
-      "begin": "2026-11-27T08:00:00Z",
-      "einde": "2026-11-30T14:06:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-28"
     },
@@ -901,9 +879,9 @@
     },
     {
       "id": "work:20946736",
-      "titel": "Nieuwe aansluiting op het telecomnet – Lange Beeldekensstraat",
+      "titel": "Nieuwe aansluiting op het telecomnet – Lange Beeldekensstraat 159–163",
       "straten": [
-        "Lange Beeldekensstraat"
+        "Lange Beeldekensstraat 159–163"
       ],
       "begin": "2026-11-30T00:00:00Z",
       "einde": "2026-12-31T00:00:00Z",
@@ -964,17 +942,6 @@
       "einde": "2026-12-11T14:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:21074613",
-      "titel": "2050 Antwerpen Thonetlaan 133 werken distributieleiding)",
-      "straten": [
-        "Thonetlaan 133"
-      ],
-      "begin": "2026-11-30T15:00:00Z",
-      "einde": "2026-11-30T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-12-01"
     },
     {
       "id": "work:21059764",
@@ -4486,17 +4453,6 @@
       "eersteKeer": "2026-11-18"
     },
     {
-      "id": "work:19966481",
-      "titel": "2000 ANTWERPEN, BRITSELEI 74",
-      "straten": [
-        "Britselei 74"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-01"
-    },
-    {
       "id": "work:19922546",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – De Waghemakerestraat 20",
       "straten": [
@@ -5242,28 +5198,6 @@
       "eersteKeer": "2026-11-18"
     },
     {
-      "id": "work:20317877",
-      "titel": "2000 ANTWERPEN, ITALIËLEI 103",
-      "straten": [
-        "Italiëlei 103"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-01"
-    },
-    {
-      "id": "work:20317729",
-      "titel": "2000 ANTWERPEN, ITALIËLEI 88",
-      "straten": [
-        "Italiëlei 88"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-01"
-    },
-    {
       "id": "work:20952186",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Lamorinièrestraat 246",
       "straten": [
@@ -5669,17 +5603,6 @@
       "eersteKeer": "2026-11-18"
     },
     {
-      "id": "work:20086315",
-      "titel": "2000 ANTWERPEN, LEOPOLDPLAATS 11",
-      "straten": [
-        "Leopoldplaats 11"
-      ],
-      "begin": "2026-11-29T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-02"
-    },
-    {
       "id": "work:19481363",
       "titel": "2018 ANTWERPEN, SOLVYNSSTRAAT 25",
       "straten": [
@@ -5698,28 +5621,6 @@
       "einde": "2026-12-01T16:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-10-08"
-    },
-    {
-      "id": "work:18179049",
-      "titel": "R1 - Ringpark Zuid - Antwerpen",
-      "straten": [
-        "Jan De Voslei"
-      ],
-      "begin": "2026-11-29T20:00:00Z",
-      "einde": "2027-06-02T04:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-10-01"
-    },
-    {
-      "id": "work:18179051",
-      "titel": "R1 - Ringpark Zuid - Antwerpen",
-      "straten": [
-        "Jan De Voslei"
-      ],
-      "begin": "2026-11-29T20:00:00Z",
-      "einde": "2027-06-02T04:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-10-01"
     },
     {
       "id": "work:20995934",
@@ -5819,17 +5720,6 @@
       "einde": "2026-12-08T22:59:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-10-15"
-    },
-    {
-      "id": "work:19949850",
-      "titel": "2018 ANTWERPEN BOUDEWIJNSSTRAAT E, G, OV, Regio – Energietransitie (lengte: 1034m)",
-      "straten": [
-        "Clementinastraat"
-      ],
-      "begin": "2026-11-29T23:01:00Z",
-      "einde": "2027-01-04T22:59:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-10-01"
     },
     {
       "id": "work:18026483",
@@ -6118,17 +6008,6 @@
       "eersteKeer": "2026-11-07"
     },
     {
-      "id": "work:20884287",
-      "titel": "R1 - OWL - werfzone R1 na VO58 - Antwerpen",
-      "straten": [
-        "Beatrijslaan"
-      ],
-      "begin": "2026-11-30T19:00:00Z",
-      "einde": "2026-12-01T04:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-10-22"
-    },
-    {
       "id": "work:20717466",
       "titel": "R0010001 - R1 - langsvoegen - NGCS - Antwerpen",
       "straten": [],
@@ -6152,6 +6031,28 @@
       "straten": [],
       "begin": "2026-11-30T20:00:00Z",
       "einde": "2026-12-05T04:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:18179049",
+      "titel": "R1 - Ringpark Zuid - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2026-11-30T20:00:00Z",
+      "einde": "2027-06-03T04:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:18179051",
+      "titel": "R1 - Ringpark Zuid - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2026-11-30T20:00:00Z",
+      "einde": "2027-06-03T04:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
@@ -6249,7 +6150,7 @@
       "straten": [],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-01T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
     {
@@ -6258,7 +6159,7 @@
       "straten": [],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-01T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
     {
@@ -6269,7 +6170,7 @@
       ],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-01T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
     {
@@ -6280,7 +6181,7 @@
       ],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-02T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-20"
     },
     {
@@ -6291,7 +6192,7 @@
       ],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-01T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
     {
@@ -6302,7 +6203,7 @@
       ],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-01T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
     {
@@ -6313,7 +6214,7 @@
       ],
       "begin": "2026-11-30T23:01:00Z",
       "einde": "2026-12-08T22:59:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
     {

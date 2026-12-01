@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T02:57:21.237Z",
+ "generatedAt": "2026-12-01T04:42:42.847Z",
  "bijgewerkt": "2026-12-01",
  "uitleg": "Automatisch herkend bij elke verversing (lib/parcours-herkenning.mjs), alleen voor dossiers zonder handfiche in evenement-identiteit.json. Niet met de hand nagekeken. 'zeker' alleen met een bron die dag en plek noemt; methode en signalen zeggen waarop elke fiche steunt.",
  "samenvatting": {"dossiers":434,"metHandfiche":1,"automatisch":433,"zeker":5,"waarschijnlijk":71,"alleenKaartzin":357,"perMethode":{"kalender":1,"gipod":1,"organisator":1,"besluit":2,"foorlijst":2,"markt":1,"patroon":3,"regels":65,"kaart":357},"bronFouten":["feed aesculapia: geen_ical"]},

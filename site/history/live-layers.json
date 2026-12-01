@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-01T02:55:05.515Z",
+  "observedAt": "2026-12-01T04:40:41.644Z",
   "retentionDays": 90,
   "baselineInitializedAt": "2026-09-29T09:49:22.384Z",
   "layers": {
     "works": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-01T02:55:05.515Z",
-      "lastSuccessAt": "2026-12-01T02:55:05.515Z",
+      "lastAttemptAt": "2026-12-01T04:40:41.644Z",
+      "lastSuccessAt": "2026-12-01T04:40:41.644Z",
       "errorCode": null,
-      "count": 1355,
-      "digest": "3f8fd1eafea0cde420d884385c6a773e0ffc9655182291657224dce7878c51cd",
+      "count": 1341,
+      "digest": "a0606c69fc4f15dd942d4388f2d1d6beb557f4c564f31791922ec199eaf34712",
       "items": [
         {
           "id": "work:11264719",
@@ -130,7 +130,7 @@
             "consequences": [
               "Geen doorgang voor gemotoriseerd verkeer"
             ],
-            "start": "2026-11-02T06:00:00Z",
+            "start": "2026-11-30T06:00:00Z",
             "end": "2027-06-04T15:00:00Z"
           }
         },
@@ -1119,7 +1119,7 @@
           "id": "work:15240729",
           "gipodId": 15240729,
           "title": "2030 ANTWERPEN ROSTOCKWEG E Klantaansluiting, HV uitbreiding net",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-01T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -1483,13 +1483,11 @@
           "streetResolution": "nearest_official_axis",
           "streetDistanceMeters": 3,
           "hindrance": {
-            "severe": true,
+            "severe": false,
             "consequences": [
-              "Geen doorgang voor fietsers",
-              "Geen doorgang voor gemotoriseerd verkeer",
               "Versmalde rijstroken"
             ],
-            "start": "2026-10-01T05:00:00Z",
+            "start": "2026-11-03T06:00:00Z",
             "end": "2027-05-15T15:00:00Z"
           }
         },
@@ -1629,7 +1627,7 @@
           "id": "work:16024297",
           "gipodId": 16024297,
           "title": "2018 ANTWERPEN HARMONIESTRAAT E Klantaansluiting, LV uitbreiding net (lengte: 356m)",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-08T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -1830,7 +1828,7 @@
           "id": "work:16458410",
           "gipodId": 16458410,
           "title": "2030 ANTWERPEN NOORDERLAAN E Klantaansluiting, ZHV uitbreiding net",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-01T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -2855,7 +2853,7 @@
           "id": "work:18022970",
           "gipodId": 18022970,
           "title": "2030 ANTWERPEN SCHELDELAAN E, Werken Voor derden (lengte: 14m)",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-01T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -3012,8 +3010,8 @@
           "gipodId": 18179049,
           "title": "R1 - Ringpark Zuid - Antwerpen",
           "status": "In uitvoering",
-          "start": "2026-11-29T20:00:00Z",
-          "end": "2027-06-02T04:00:00Z",
+          "start": "2026-11-30T20:00:00Z",
+          "end": "2027-06-03T04:00:00Z",
           "owner": "Agentschap Wegen en Verkeer - Afdeling Wegen en Verkeer Antwerpen",
           "ownerGroup": "AWV / Lantis",
           "boundaryConfidence": "exact_snapshot",
@@ -3037,8 +3035,8 @@
           "gipodId": 18179051,
           "title": "R1 - Ringpark Zuid - Antwerpen",
           "status": "In uitvoering",
-          "start": "2026-11-29T20:00:00Z",
-          "end": "2027-06-02T04:00:00Z",
+          "start": "2026-11-30T20:00:00Z",
+          "end": "2027-06-03T04:00:00Z",
           "owner": "Agentschap Wegen en Verkeer - Afdeling Wegen en Verkeer Antwerpen",
           "ownerGroup": "AWV / Lantis",
           "boundaryConfidence": "exact_snapshot",
@@ -3536,7 +3534,7 @@
         {
           "id": "work:18296972",
           "gipodId": 18296972,
-          "title": "Werk in openbaar domein",
+          "title": "Werk in openbaar domein – Frankrijklei 84",
           "status": "In uitvoering",
           "start": "2025-06-12T05:00:00Z",
           "end": "2027-01-31T16:00:00Z",
@@ -4865,39 +4863,6 @@
           }
         },
         {
-          "id": "work:18919135",
-          "gipodId": 18919135,
-          "title": "2018 Antwerpen: Van Immerseelstraat - Wegeniswerken",
-          "status": "Concreet gepland",
-          "start": "2026-11-01T23:00:00Z",
-          "end": "2026-11-30T23:00:00Z",
-          "owner": "Stad Antwerpen - Stadsontwikkeling",
-          "ownerGroup": "Stad Antwerpen",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "toplaag;fundering;(her)aanleg"
-          ],
-          "occupancyTypes": [
-            "Wegeniswerken"
-          ],
-          "streets": [],
-          "streetResolution": "ambiguous",
-          "streetDistanceMeters": 1,
-          "hindrance": {
-            "severe": true,
-            "consequences": [
-              "Beperkte doorgang voor voetgangers",
-              "Geen doorgang voor fietsers",
-              "Geen doorgang voor gemotoriseerd verkeer",
-              "Geen doorgang voor voetgangers",
-              "Versmalde rijstroken",
-              "Wisselend verkeer via verkeersborden"
-            ],
-            "start": "2026-11-27T06:00:00Z",
-            "end": "2026-12-18T16:00:00Z"
-          }
-        },
-        {
           "id": "work:18936452",
           "gipodId": 18936452,
           "title": "Werk in openbaar domein",
@@ -4987,10 +4952,8 @@
           "streetDistanceMeters": 2,
           "hindrance": {
             "severe": false,
-            "consequences": [
-              "Beperkte doorgang voor voetgangers"
-            ],
-            "start": "2026-06-09T05:00:00Z",
+            "consequences": [],
+            "start": "2026-12-01T06:00:00Z",
             "end": "2027-12-31T16:00:00Z"
           }
         },
@@ -5357,7 +5320,7 @@
               "Beperkte doorgang voor voetgangers",
               "Geen doorgang voor gemotoriseerd verkeer"
             ],
-            "start": "2026-09-09T05:00:00Z",
+            "start": "2026-11-30T06:00:00Z",
             "end": "2026-12-01T16:00:00Z"
           }
         },
@@ -5422,7 +5385,7 @@
           "id": "work:19128803",
           "gipodId": 19128803,
           "title": "2020 ANTWERPEN PETROLEUMKAAI E, OV, Verplaatsingswerk (lengte: 2m)",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-01T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -6208,7 +6171,7 @@
               "Beperkte doorgang voor voetgangers",
               "Versmalde rijstroken"
             ],
-            "start": "2026-11-25T06:00:00Z",
+            "start": "2026-11-30T06:00:00Z",
             "end": "2026-12-11T16:00:00Z"
           }
         },
@@ -6216,7 +6179,7 @@
           "id": "work:19308239",
           "gipodId": 19308239,
           "title": "2020 ANTWERPEN BEUKENLAAN OV, Gemeente overgenomen (Verledding)",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-01T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -6845,7 +6808,7 @@
           "hindrance": {
             "severe": false,
             "consequences": [],
-            "start": "2026-10-27T06:00:00Z",
+            "start": "2026-11-30T14:00:00Z",
             "end": "2026-12-04T16:00:00Z"
           }
         },
@@ -9100,9 +9063,9 @@
           "id": "work:19949850",
           "gipodId": 19949850,
           "title": "2018 ANTWERPEN BOUDEWIJNSSTRAAT E, G, OV, Regio – Energietransitie (lengte: 1034m)",
-          "status": "In uitvoering",
-          "start": "2026-11-29T23:01:00Z",
-          "end": "2027-01-04T22:59:00Z",
+          "status": "Concreet gepland",
+          "start": "2027-01-12T23:01:00Z",
+          "end": "2027-02-03T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
           "ownerGroup": "Fluvius",
           "boundaryConfidence": "exact_snapshot",
@@ -9249,8 +9212,8 @@
           "gipodId": 19966481,
           "title": "2000 ANTWERPEN, BRITSELEI 74",
           "status": "Concreet gepland",
-          "start": "2026-11-26T01:00:00Z",
-          "end": "2026-12-03T21:00:00Z",
+          "start": "2026-12-02T01:00:00Z",
+          "end": "2026-12-08T21:00:00Z",
           "owner": "Fluvius Site Antwerpen",
           "ownerGroup": "Fluvius",
           "boundaryConfidence": "exact_snapshot",
@@ -9480,11 +9443,10 @@
           "hindrance": {
             "severe": true,
             "consequences": [
-              "Beperkte doorgang voor fietsers",
               "Beperkte doorgang voor voetgangers",
               "Geen doorgang voor gemotoriseerd verkeer"
             ],
-            "start": "2026-11-25T23:00:00Z",
+            "start": "2026-11-30T06:00:00Z",
             "end": "2027-02-12T16:00:00Z"
           }
         },
@@ -10810,8 +10772,8 @@
           "gipodId": 20086315,
           "title": "2000 ANTWERPEN, LEOPOLDPLAATS 11",
           "status": "Concreet gepland",
-          "start": "2026-11-29T01:00:00Z",
-          "end": "2026-12-04T21:00:00Z",
+          "start": "2026-12-02T01:00:00Z",
+          "end": "2026-12-08T21:00:00Z",
           "owner": "Fluvius Site Antwerpen",
           "ownerGroup": "Fluvius",
           "boundaryConfidence": "point_inside_new",
@@ -10960,39 +10922,6 @@
           "streetResolution": "nearest_official_axis",
           "streetDistanceMeters": 2,
           "hindrance": null
-        },
-        {
-          "id": "work:20124614",
-          "gipodId": 20124614,
-          "title": "2018 Antwerpen Van Leriusstraat 1 werken distributieleiding)",
-          "status": "In uitvoering",
-          "start": "2026-05-28T14:06:00Z",
-          "end": "2026-11-30T10:00:00Z",
-          "owner": "Water-link",
-          "ownerGroup": "water-link",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [],
-          "occupancyTypes": [
-            "Riolering"
-          ],
-          "streets": [
-            {
-              "id": "2958",
-              "name": "Van Leriusstraat",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 3,
-          "hindrance": {
-            "severe": true,
-            "consequences": [
-              "Geen doorgang voor fietsers",
-              "Geen doorgang voor gemotoriseerd verkeer"
-            ],
-            "start": "2026-11-30T06:00:00Z",
-            "end": "2026-12-02T16:00:00Z"
-          }
         },
         {
           "id": "work:20126966",
@@ -11300,33 +11229,6 @@
             "start": "2026-10-15T05:00:00Z",
             "end": "2028-08-31T15:00:00Z"
           }
-        },
-        {
-          "id": "work:20210731",
-          "gipodId": 20210731,
-          "title": "Locatie: Trambaan vanaf De Lange Gasthuisstraat 5 – Sint-Jorispoort 32 Aard van de werken: Herstellingswerken en spoorvernieuwing aan de trambaan en haltes.",
-          "status": "Concreet gepland",
-          "start": "2026-08-09T22:00:00Z",
-          "end": "2026-11-30T23:00:00Z",
-          "owner": "Vlaamse Vervoermaatschappij De Lijn",
-          "ownerGroup": "De Lijn",
-          "boundaryConfidence": "exact_snapshot",
-          "workTypes": [
-            "toplaag;herstel/onderhoud"
-          ],
-          "occupancyTypes": [
-            "Spoorwerken"
-          ],
-          "streets": [
-            {
-              "id": "1736",
-              "name": "Lange Gasthuisstraat",
-              "postcode": "2000"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 0,
-          "hindrance": null
         },
         {
           "id": "work:20218102",
@@ -12329,8 +12231,8 @@
           "gipodId": 20317729,
           "title": "2000 ANTWERPEN, ITALIËLEI 88",
           "status": "Concreet gepland",
-          "start": "2026-11-27T01:00:00Z",
-          "end": "2026-12-04T21:00:00Z",
+          "start": "2026-12-02T01:00:00Z",
+          "end": "2026-12-08T21:00:00Z",
           "owner": "Fluvius Site Antwerpen",
           "ownerGroup": "Fluvius",
           "boundaryConfidence": "exact_snapshot",
@@ -12491,8 +12393,8 @@
           "gipodId": 20317877,
           "title": "2000 ANTWERPEN, ITALIËLEI 103",
           "status": "Concreet gepland",
-          "start": "2026-11-27T01:00:00Z",
-          "end": "2026-12-04T21:00:00Z",
+          "start": "2026-12-02T01:00:00Z",
+          "end": "2026-12-08T21:00:00Z",
           "owner": "Fluvius Site Antwerpen",
           "ownerGroup": "Fluvius",
           "boundaryConfidence": "exact_snapshot",
@@ -12718,33 +12620,6 @@
           ],
           "streetResolution": "official_address_match",
           "streetDistanceMeters": 11,
-          "hindrance": null
-        },
-        {
-          "id": "work:20335854",
-          "gipodId": 20335854,
-          "title": "2000 ANTWERPEN FRANS BUYENSSTRAAT E, OV Klantaansluiting, Verplaatsingswerk met facturatie vooraf (lengte: 158m)",
-          "status": "In uitvoering",
-          "start": "2026-07-06T22:01:00Z",
-          "end": "2026-11-30T22:59:00Z",
-          "owner": "Fluvius Site Antwerpen",
-          "ownerGroup": "Fluvius",
-          "boundaryConfidence": "exact_snapshot",
-          "workTypes": [
-            "distributienet;klantaansluiting"
-          ],
-          "occupancyTypes": [
-            "Elektriciteit;Openbare verlichting"
-          ],
-          "streets": [
-            {
-              "id": "197792",
-              "name": "Frans Buyensstraat",
-              "postcode": "2000"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 1,
           "hindrance": null
         },
         {
@@ -12992,7 +12867,7 @@
             "consequences": [
               "Beperkte doorgang voor voetgangers"
             ],
-            "start": "2026-09-05T05:00:00Z",
+            "start": "2026-12-01T06:00:00Z",
             "end": "2026-12-04T16:00:00Z"
           }
         },
@@ -14044,7 +13919,7 @@
           "hindrance": {
             "severe": false,
             "consequences": [],
-            "start": "2026-09-29T05:00:00Z",
+            "start": "2026-12-01T06:00:00Z",
             "end": "2026-12-01T16:00:00Z"
           }
         },
@@ -16973,7 +16848,7 @@
           "id": "work:20608293",
           "gipodId": 20608293,
           "title": "2000 ANTWERPEN KEMPISCHDOK-WESTKAAI E Klantaansluiting, LV uitbreiding net",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-11-30T23:01:00Z",
           "end": "2026-12-02T22:59:00Z",
           "owner": "Fluvius Site Antwerpen",
@@ -21427,42 +21302,6 @@
           "hindrance": null
         },
         {
-          "id": "work:20884287",
-          "gipodId": 20884287,
-          "title": "R1 - OWL - werfzone R1 na VO58 - Antwerpen",
-          "status": "In uitvoering",
-          "start": "2026-11-30T19:00:00Z",
-          "end": "2026-12-01T04:00:00Z",
-          "owner": "AWV voor Lantis",
-          "ownerGroup": "AWV / Lantis",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "toplaag;(her)aanleg"
-          ],
-          "occupancyTypes": [
-            "Andere"
-          ],
-          "streets": [
-            {
-              "id": "273",
-              "name": "Beatrijslaan",
-              "postcode": "2050"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 0,
-          "hindrance": {
-            "severe": true,
-            "consequences": [
-              "Beperkte doorgang voor fietsers",
-              "Beperkte doorgang voor voetgangers",
-              "Geen doorgang voor gemotoriseerd verkeer uitgezonderd openbaar vervoer"
-            ],
-            "start": "2026-11-30T19:00:00Z",
-            "end": "2026-12-01T04:00:00Z"
-          }
-        },
-        {
           "id": "work:20885337",
           "gipodId": 20885337,
           "title": "Antwerpen, Columbiastraat - SLEUVEN",
@@ -22397,7 +22236,7 @@
               "Beperkte doorgang voor fietsers",
               "Beperkte doorgang voor voetgangers"
             ],
-            "start": "2026-11-30T06:00:00Z",
+            "start": "2026-12-03T06:00:00Z",
             "end": "2026-12-07T16:00:00Z"
           }
         },
@@ -22460,7 +22299,7 @@
               "Beperkte doorgang voor fietsers",
               "Beperkte doorgang voor voetgangers"
             ],
-            "start": "2026-11-30T06:00:00Z",
+            "start": "2026-12-03T06:00:00Z",
             "end": "2026-12-07T16:00:00Z"
           }
         },
@@ -22493,7 +22332,7 @@
               "Beperkte doorgang voor fietsers",
               "Beperkte doorgang voor voetgangers"
             ],
-            "start": "2026-11-30T06:00:00Z",
+            "start": "2026-12-03T06:00:00Z",
             "end": "2026-12-07T16:00:00Z"
           }
         },
@@ -23213,7 +23052,7 @@
         {
           "id": "work:20946736",
           "gipodId": 20946736,
-          "title": "Nieuwe aansluiting op het telecomnet – Lange Beeldekensstraat",
+          "title": "Nieuwe aansluiting op het telecomnet – Lange Beeldekensstraat 159–163",
           "status": "In uitvoering",
           "start": "2026-11-30T00:00:00Z",
           "end": "2026-12-31T00:00:00Z",
@@ -25585,31 +25424,6 @@
           }
         },
         {
-          "id": "work:21000469",
-          "gipodId": 21000469,
-          "title": "2018 Antwerpen Haantjeslei 148 werken distributieleiding)",
-          "status": "In uitvoering",
-          "start": "2026-11-16T14:00:00Z",
-          "end": "2026-11-30T14:00:00Z",
-          "owner": "Water-link",
-          "ownerGroup": "water-link",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [],
-          "occupancyTypes": [
-            "Riolering"
-          ],
-          "streets": [
-            {
-              "id": "1086",
-              "name": "Haantjeslei",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 17,
-          "hindrance": null
-        },
-        {
           "id": "work:21002482",
           "gipodId": 21002482,
           "title": "Werk in openbaar domein",
@@ -26853,33 +26667,6 @@
           "hindrance": null
         },
         {
-          "id": "work:21017398",
-          "gipodId": 21017398,
-          "title": "Nieuwe aansluiting op het telecomnet – Grotehondstraat 57",
-          "status": "In uitvoering",
-          "start": "2026-11-23T23:00:00Z",
-          "end": "2026-11-30T23:00:00Z",
-          "owner": "Proximus",
-          "ownerGroup": "Proximus",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "klantaansluiting"
-          ],
-          "occupancyTypes": [
-            "Telecom"
-          ],
-          "streets": [
-            {
-              "id": "1070",
-              "name": "Grotehondstraat",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 6,
-          "hindrance": null
-        },
-        {
           "id": "work:21017490",
           "gipodId": 21017490,
           "title": "Nutswerken met een hoogtewerker – Robert Molsstraat 64",
@@ -26902,33 +26689,6 @@
           ],
           "streetResolution": "nearest_official_axis",
           "streetDistanceMeters": 7,
-          "hindrance": null
-        },
-        {
-          "id": "work:21017506",
-          "gipodId": 21017506,
-          "title": "Nieuwe aansluiting op het telecomnet – Bouwmeestersstraat 7",
-          "status": "In uitvoering",
-          "start": "2026-11-23T23:00:00Z",
-          "end": "2026-11-30T23:00:00Z",
-          "owner": "Proximus",
-          "ownerGroup": "Proximus",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "klantaansluiting"
-          ],
-          "occupancyTypes": [
-            "Telecom"
-          ],
-          "streets": [
-            {
-              "id": "441",
-              "name": "Bouwmeestersstraat",
-              "postcode": "2000"
-            }
-          ],
-          "streetResolution": "official_address_match",
-          "streetDistanceMeters": 33,
           "hindrance": null
         },
         {
@@ -28806,33 +28566,6 @@
           "hindrance": null
         },
         {
-          "id": "work:21031474",
-          "gipodId": 21031474,
-          "title": "Nieuwe aansluiting op het gasnet – Durletstraat 17",
-          "status": "Concreet gepland",
-          "start": "2026-11-23T01:00:00Z",
-          "end": "2026-11-30T21:00:00Z",
-          "owner": "Fluvius",
-          "ownerGroup": "Fluvius",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "klantaansluiting"
-          ],
-          "occupancyTypes": [
-            "Olie, gas, chemicaliën"
-          ],
-          "streets": [
-            {
-              "id": "740",
-              "name": "Durletstraat",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 5,
-          "hindrance": null
-        },
-        {
           "id": "work:21031475",
           "gipodId": 21031475,
           "title": "Nieuwe aansluiting op het elektriciteitsnet – Durletstraat 29",
@@ -28857,33 +28590,6 @@
           ],
           "streetResolution": "nearest_official_axis",
           "streetDistanceMeters": 13,
-          "hindrance": null
-        },
-        {
-          "id": "work:21031476",
-          "gipodId": 21031476,
-          "title": "Nieuwe aansluiting op het gasnet – Durletstraat 29",
-          "status": "Concreet gepland",
-          "start": "2026-11-23T01:00:00Z",
-          "end": "2026-11-30T21:00:00Z",
-          "owner": "Fluvius",
-          "ownerGroup": "Fluvius",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "klantaansluiting"
-          ],
-          "occupancyTypes": [
-            "Olie, gas, chemicaliën"
-          ],
-          "streets": [
-            {
-              "id": "740",
-              "name": "Durletstraat",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 5,
           "hindrance": null
         },
         {
@@ -29959,33 +29665,6 @@
           ],
           "streetResolution": "nearest_official_axis",
           "streetDistanceMeters": 12,
-          "hindrance": null
-        },
-        {
-          "id": "work:21036656",
-          "gipodId": 21036656,
-          "title": "Werken aan gas en elektriciteit – Balansstraat 193",
-          "status": "In uitvoering",
-          "start": "2026-11-23T01:00:00Z",
-          "end": "2026-11-30T21:00:00Z",
-          "owner": "Fluvius",
-          "ownerGroup": "Fluvius",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [
-            "distributienet"
-          ],
-          "occupancyTypes": [
-            "Elektriciteit;Olie, gas, chemicaliën"
-          ],
-          "streets": [
-            {
-              "id": "258",
-              "name": "Balansstraat",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "official_address_match",
-          "streetDistanceMeters": 8,
           "hindrance": null
         },
         {
@@ -33142,31 +32821,6 @@
           "hindrance": null
         },
         {
-          "id": "work:21054559",
-          "gipodId": 21054559,
-          "title": "2018 Antwerpen Marialei 74 werken distributieleiding)",
-          "status": "In uitvoering",
-          "start": "2026-11-26T12:00:00Z",
-          "end": "2026-11-30T14:00:00Z",
-          "owner": "Water-link",
-          "ownerGroup": "water-link",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [],
-          "occupancyTypes": [
-            "Riolering"
-          ],
-          "streets": [
-            {
-              "id": "1945",
-              "name": "Marialei",
-              "postcode": "2018"
-            }
-          ],
-          "streetResolution": "official_address_match",
-          "streetDistanceMeters": 10,
-          "hindrance": null
-        },
-        {
           "id": "work:21054716",
           "gipodId": 21054716,
           "title": "Werken aan gas en elektriciteit – Stefaniestraat 7",
@@ -34529,31 +34183,6 @@
               "id": "469",
               "name": "Britselei",
               "postcode": "2000"
-            }
-          ],
-          "streetResolution": "nearest_official_axis",
-          "streetDistanceMeters": 8,
-          "hindrance": null
-        },
-        {
-          "id": "work:21062012",
-          "gipodId": 21062012,
-          "title": "2060 Antwerpen Vliegenstraat 9 werken distributieleiding)",
-          "status": "In uitvoering",
-          "start": "2026-11-27T08:00:00Z",
-          "end": "2026-11-30T14:06:00Z",
-          "owner": "Water-link",
-          "ownerGroup": "water-link",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [],
-          "occupancyTypes": [
-            "Riolering"
-          ],
-          "streets": [
-            {
-              "id": "3085",
-              "name": "Vliegenstraat",
-              "postcode": "2060"
             }
           ],
           "streetResolution": "nearest_official_axis",
@@ -36363,31 +35992,6 @@
           "hindrance": null
         },
         {
-          "id": "work:21074613",
-          "gipodId": 21074613,
-          "title": "2050 Antwerpen Thonetlaan 133 werken distributieleiding)",
-          "status": "In uitvoering",
-          "start": "2026-11-30T15:00:00Z",
-          "end": "2026-11-30T23:00:00Z",
-          "owner": "Water-link",
-          "ownerGroup": "water-link",
-          "boundaryConfidence": "point_inside_new",
-          "workTypes": [],
-          "occupancyTypes": [
-            "Water"
-          ],
-          "streets": [
-            {
-              "id": "2820",
-              "name": "Thonetlaan",
-              "postcode": "2050"
-            }
-          ],
-          "streetResolution": "official_address_match",
-          "streetDistanceMeters": 106,
-          "hindrance": null
-        },
-        {
           "id": "work:21075074",
           "gipodId": 21075074,
           "title": "Telecomwerken (kabels of glasvezel) – Genuastraat 2",
@@ -36626,11 +36230,11 @@
     },
     "publicSpace": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-01T02:55:05.515Z",
-      "lastSuccessAt": "2026-12-01T02:55:05.515Z",
+      "lastAttemptAt": "2026-12-01T04:40:41.644Z",
+      "lastSuccessAt": "2026-12-01T04:40:41.644Z",
       "errorCode": null,
-      "count": 3370,
-      "digest": "dd72dd2ee690064653753833db1c1fc47c76da5e71e4ad63342c9d6858f82f1f",
+      "count": 3399,
+      "digest": "1df464e977edec7d40f50b3caa47e2bb36c428e2110710c82838f6ed99f46919",
       "items": [
         {
           "id": "iod:ET2025005460|CONSTRUCTION|iodet_194503",
@@ -93835,6 +93439,21 @@
           "streetDistanceMeters": 0
         },
         {
+          "id": "sgw:GW2023-000908|1537",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2024-02-01T06:00:00.000Z",
+          "end": "2028-03-31T15:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2023-000908",
+          "detail": "Fase 1537",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2024-000695|36390",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -94535,6 +94154,141 @@
           "status": "vergund",
           "reference": "GW2025-002847",
           "detail": "Fase 37012",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|30885",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-03-16T06:00:00.000Z",
+          "end": "2026-12-03T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 30885",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42462",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-12-04T06:00:00.000Z",
+          "end": "2027-01-17T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42462",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42463",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-18T06:00:00.000Z",
+          "end": "2027-01-31T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42463",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42465",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-07T06:00:00.000Z",
+          "end": "2026-12-10T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42465",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42466",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-14T06:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42466",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42467",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-21T06:00:00.000Z",
+          "end": "2026-12-24T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42467",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42468",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-28T06:00:00.000Z",
+          "end": "2026-12-31T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42468",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42469",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2027-01-04T06:00:00.000Z",
+          "end": "2027-01-07T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42469",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2025-002899|42470",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2027-01-11T06:00:00.000Z",
+          "end": "2027-01-14T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2025-002899",
+          "detail": "Fase 42470",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -95290,21 +95044,6 @@
           "streetDistanceMeters": null
         },
         {
-          "id": "sgw:GW2025-106908|39479",
-          "kind": "sgw",
-          "kindLabel": "Omleiding + Werfzone",
-          "title": "Omleiding + Werfzone",
-          "location": "",
-          "start": "2026-09-16T05:00:00.000Z",
-          "end": "2027-03-27T16:00:00.000Z",
-          "status": "vergund",
-          "reference": "GW2025-106908",
-          "detail": "Fase 39479",
-          "streets": [],
-          "streetResolution": "unresolved",
-          "streetDistanceMeters": null
-        },
-        {
           "id": "sgw:GW2025-107021|28986",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -95416,7 +95155,7 @@
           "title": "Omleiding + Werfzone",
           "location": "",
           "start": "2026-08-24T15:00:00.000Z",
-          "end": "2026-12-18T16:00:00.000Z",
+          "end": "2027-01-03T16:00:00.000Z",
           "status": "vergund",
           "reference": "GW2026-000369",
           "detail": "Fase 29908",
@@ -95450,36 +95189,6 @@
           "status": "vergund",
           "reference": "GW2026-000421",
           "detail": "Fase 30239",
-          "streets": [],
-          "streetResolution": "unresolved",
-          "streetDistanceMeters": null
-        },
-        {
-          "id": "sgw:GW2026-000470|40954",
-          "kind": "sgw",
-          "kindLabel": "Werfzone",
-          "title": "Werfzone",
-          "location": "",
-          "start": "2026-10-26T06:00:00.000Z",
-          "end": "2026-12-18T16:00:00.000Z",
-          "status": "vergund",
-          "reference": "GW2026-000470",
-          "detail": "Fase 40954",
-          "streets": [],
-          "streetResolution": "unresolved",
-          "streetDistanceMeters": null
-        },
-        {
-          "id": "sgw:GW2026-000470|42331",
-          "kind": "sgw",
-          "kindLabel": "Omleiding + Werfzone",
-          "title": "Omleiding + Werfzone",
-          "location": "",
-          "start": "2026-12-02T06:00:00.000Z",
-          "end": "2026-12-02T16:00:00.000Z",
-          "status": "vergund",
-          "reference": "GW2026-000470",
-          "detail": "Fase 42331",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -96070,21 +95779,6 @@
           "streetDistanceMeters": null
         },
         {
-          "id": "sgw:GW2026-001941|32861",
-          "kind": "sgw",
-          "kindLabel": "Werfzone",
-          "title": "Werfzone",
-          "location": "",
-          "start": "2026-07-11T05:00:00.000Z",
-          "end": "2026-12-18T16:00:00.000Z",
-          "status": "vergund",
-          "reference": "GW2026-001941",
-          "detail": "Fase 32861",
-          "streets": [],
-          "streetResolution": "unresolved",
-          "streetDistanceMeters": null
-        },
-        {
           "id": "sgw:GW2026-001968|39465",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -96110,6 +95804,21 @@
           "status": "vergund",
           "reference": "GW2026-001968",
           "detail": "Fase 41161",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-001968|42516",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-03T06:00:00.000Z",
+          "end": "2026-12-03T14:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-001968",
+          "detail": "Fase 42516",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -96385,6 +96094,21 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-002682|34112",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-11-02T06:00:00.000Z",
+          "end": "2027-04-16T15:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-002682",
+          "detail": "Fase 34112",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-002713|40773",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -96485,6 +96209,21 @@
           "status": "vergund",
           "reference": "GW2026-002957",
           "detail": "Fase 40512",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-003181|39701",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-09-21T05:00:00.000Z",
+          "end": "2026-12-04T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-003181",
+          "detail": "Fase 39701",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -97945,6 +97684,21 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-004935|42260",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-01T06:00:00.000Z",
+          "end": "2026-12-04T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-004935",
+          "detail": "Fase 42260",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-005065|38903",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -98050,6 +97804,21 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-005127|38997",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-11-12T06:00:00.000Z",
+          "end": "2026-12-01T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-005127",
+          "detail": "Fase 38997",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-005128|38998",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -98060,6 +97829,36 @@
           "status": "vergund",
           "reference": "GW2026-005128",
           "detail": "Fase 38998",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-005130|39000",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-02-08T06:00:00.000Z",
+          "end": "2027-02-10T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-005130",
+          "detail": "Fase 39000",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-005130|39003",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-02-10T06:00:00.000Z",
+          "end": "2027-02-17T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-005130",
+          "detail": "Fase 39003",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -98500,6 +98299,36 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-005528|39675",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-05-10T05:00:00.000Z",
+          "end": "2027-05-16T15:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-005528",
+          "detail": "Fase 39675",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-005528|42256",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-11-10T06:00:00.000Z",
+          "end": "2027-05-09T15:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-005528",
+          "detail": "Fase 42256",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-005536|39690",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -98890,6 +98719,21 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-005780|40132",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-12-01T06:00:00.000Z",
+          "end": "2026-12-04T19:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-005780",
+          "detail": "Fase 40132",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-005804|40126",
           "kind": "sgw",
           "kindLabel": "Werfzone",
@@ -99260,6 +99104,21 @@
           "status": "vergund",
           "reference": "GW2026-006018",
           "detail": "Fase 40534",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006019|40535",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-01T06:00:00.000Z",
+          "end": "2027-07-09T15:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006019",
+          "detail": "Fase 40535",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -99925,6 +99784,51 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-006311|41134",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-03T23:00:00.000Z",
+          "end": "2027-01-07T22:59:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006311",
+          "detail": "Fase 41134",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006311|41138",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-07T06:00:00.000Z",
+          "end": "2027-01-08T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006311",
+          "detail": "Fase 41138",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006311|41146",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-08T06:00:00.000Z",
+          "end": "2027-01-12T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006311",
+          "detail": "Fase 41146",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-006312|41142",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -100100,6 +100004,21 @@
           "status": "vergund",
           "reference": "GW2026-006334",
           "detail": "Fase 42240",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006350|41255",
+          "kind": "sgw",
+          "kindLabel": "Omleiding",
+          "title": "Omleiding",
+          "location": "",
+          "start": "2026-11-27T16:00:00.000Z",
+          "end": "2026-12-07T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006350",
+          "detail": "Fase 41255",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -101460,8 +101379,8 @@
           "kindLabel": "Omleiding + Werfzone",
           "title": "Omleiding + Werfzone",
           "location": "",
-          "start": "2026-12-11T06:00:00.000Z",
-          "end": "2026-12-11T16:00:00.000Z",
+          "start": "2026-12-18T06:00:00.000Z",
+          "end": "2026-12-18T16:00:00.000Z",
           "status": "vergund",
           "reference": "GW2026-006681",
           "detail": "Fase 41946",
@@ -101510,6 +101429,21 @@
           "status": "vergund",
           "reference": "GW2026-006685",
           "detail": "Fase 41953",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006686|41954",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-12-10T06:00:00.000Z",
+          "end": "2026-12-18T19:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006686",
+          "detail": "Fase 41954",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -101620,6 +101554,51 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-006732|42038",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-12-11T06:00:00.000Z",
+          "end": "2026-12-11T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006732",
+          "detail": "Fase 42038",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006732|42039",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2026-12-12T06:00:00.000Z",
+          "end": "2027-03-11T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006732",
+          "detail": "Fase 42039",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006732|42040",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-03-12T06:00:00.000Z",
+          "end": "2027-03-12T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006732",
+          "detail": "Fase 42040",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-006735|42043",
           "kind": "sgw",
           "kindLabel": "Werfzone",
@@ -101725,6 +101704,21 @@
           "streetDistanceMeters": null
         },
         {
+          "id": "sgw:GW2026-006765|42383",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-04T23:00:00.000Z",
+          "end": "2027-01-07T22:59:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006765",
+          "detail": "Fase 42383",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
           "id": "sgw:GW2026-006766|42102",
           "kind": "sgw",
           "kindLabel": "Omleiding + Werfzone",
@@ -101735,6 +101729,21 @@
           "status": "vergund",
           "reference": "GW2026-006766",
           "detail": "Fase 42102",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006768|42104",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2026-12-15T06:00:00.000Z",
+          "end": "2026-12-18T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006768",
+          "detail": "Fase 42104",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -101851,7 +101860,7 @@
           "title": "Omleiding + Werfzone",
           "location": "",
           "start": "2026-11-24T06:00:00.000Z",
-          "end": "2026-12-04T16:00:00.000Z",
+          "end": "2026-12-01T16:00:00.000Z",
           "status": "vergund",
           "reference": "GW2026-006809",
           "detail": "Fase 42183",
@@ -101990,6 +101999,36 @@
           "status": "vergund",
           "reference": "GW2026-006916",
           "detail": "Fase 42406",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006922|42415",
+          "kind": "sgw",
+          "kindLabel": "Werfzone",
+          "title": "Werfzone",
+          "location": "",
+          "start": "2027-01-18T05:00:00.000Z",
+          "end": "2027-02-26T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006922",
+          "detail": "Fase 42415",
+          "streets": [],
+          "streetResolution": "unresolved",
+          "streetDistanceMeters": null
+        },
+        {
+          "id": "sgw:GW2026-006930|42441",
+          "kind": "sgw",
+          "kindLabel": "Omleiding + Werfzone",
+          "title": "Omleiding + Werfzone",
+          "location": "",
+          "start": "2027-01-18T06:00:00.000Z",
+          "end": "2027-01-22T16:00:00.000Z",
+          "status": "vergund",
+          "reference": "GW2026-006930",
+          "detail": "Fase 42441",
           "streets": [],
           "streetResolution": "unresolved",
           "streetDistanceMeters": null
@@ -630826,6 +630865,1995 @@
           "end": "2027-02-28T16:00:00Z"
         }
       }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2023-000908|1537",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2023-000908|1537",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2024-02-01T06:00:00.000Z",
+        "end": "2028-03-31T15:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2023-000908",
+        "detail": "Fase 1537",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|30885",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|30885",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-03-16T06:00:00.000Z",
+        "end": "2026-12-03T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 30885",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42462",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42462",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-12-04T06:00:00.000Z",
+        "end": "2027-01-17T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42462",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42463",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42463",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-18T06:00:00.000Z",
+        "end": "2027-01-31T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42463",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42465",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42465",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-07T06:00:00.000Z",
+        "end": "2026-12-10T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42465",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42466",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42466",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-14T06:00:00.000Z",
+        "end": "2026-12-17T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42466",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42467",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42467",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-21T06:00:00.000Z",
+        "end": "2026-12-24T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42467",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42468",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42468",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-28T06:00:00.000Z",
+        "end": "2026-12-31T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42468",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42469",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42469",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2027-01-04T06:00:00.000Z",
+        "end": "2027-01-07T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42469",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-002899|42470",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2025-002899|42470",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2027-01-11T06:00:00.000Z",
+        "end": "2027-01-14T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-002899",
+        "detail": "Fase 42470",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2025-106908|39479",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2025-106908|39479",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-09-16T05:00:00.000Z",
+        "end": "2027-03-27T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2025-106908",
+        "detail": "Fase 39479",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-000369|29908",
+      "type": "changed",
+      "fields": [
+        "end"
+      ],
+      "before": {
+        "end": "2026-12-18T16:00:00.000Z"
+      },
+      "after": {
+        "end": "2027-01-03T16:00:00.000Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-000470|40954",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-000470|40954",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-10-26T06:00:00.000Z",
+        "end": "2026-12-18T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-000470",
+        "detail": "Fase 40954",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-000470|42331",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-000470|42331",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-12-02T06:00:00.000Z",
+        "end": "2026-12-02T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-000470",
+        "detail": "Fase 42331",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-001941|32861",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "sgw:GW2026-001941|32861",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-07-11T05:00:00.000Z",
+        "end": "2026-12-18T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-001941",
+        "detail": "Fase 32861",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-001968|42516",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-001968|42516",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-03T06:00:00.000Z",
+        "end": "2026-12-03T14:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-001968",
+        "detail": "Fase 42516",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-002682|34112",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-002682|34112",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-11-02T06:00:00.000Z",
+        "end": "2027-04-16T15:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-002682",
+        "detail": "Fase 34112",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-003181|39701",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-003181|39701",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-09-21T05:00:00.000Z",
+        "end": "2026-12-04T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-003181",
+        "detail": "Fase 39701",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-004935|42260",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-004935|42260",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-01T06:00:00.000Z",
+        "end": "2026-12-04T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-004935",
+        "detail": "Fase 42260",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-005127|38997",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-005127|38997",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-11-12T06:00:00.000Z",
+        "end": "2026-12-01T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-005127",
+        "detail": "Fase 38997",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-005130|39000",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-005130|39000",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-02-08T06:00:00.000Z",
+        "end": "2027-02-10T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-005130",
+        "detail": "Fase 39000",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-005130|39003",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-005130|39003",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-02-10T06:00:00.000Z",
+        "end": "2027-02-17T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-005130",
+        "detail": "Fase 39003",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-005528|39675",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-005528|39675",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-05-10T05:00:00.000Z",
+        "end": "2027-05-16T15:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-005528",
+        "detail": "Fase 39675",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-005528|42256",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-005528|42256",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-11-10T06:00:00.000Z",
+        "end": "2027-05-09T15:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-005528",
+        "detail": "Fase 42256",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-005780|40132",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-005780|40132",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-12-01T06:00:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-005780",
+        "detail": "Fase 40132",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006019|40535",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006019|40535",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-01T06:00:00.000Z",
+        "end": "2027-07-09T15:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006019",
+        "detail": "Fase 40535",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006311|41134",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006311|41134",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-03T23:00:00.000Z",
+        "end": "2027-01-07T22:59:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006311",
+        "detail": "Fase 41134",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006311|41138",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006311|41138",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-07T06:00:00.000Z",
+        "end": "2027-01-08T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006311",
+        "detail": "Fase 41138",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006311|41146",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006311|41146",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-08T06:00:00.000Z",
+        "end": "2027-01-12T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006311",
+        "detail": "Fase 41146",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006350|41255",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006350|41255",
+        "kind": "sgw",
+        "kindLabel": "Omleiding",
+        "title": "Omleiding",
+        "location": "",
+        "start": "2026-11-27T16:00:00.000Z",
+        "end": "2026-12-07T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006350",
+        "detail": "Fase 41255",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006681|41946",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-11T16:00:00.000Z",
+        "start": "2026-12-11T06:00:00.000Z"
+      },
+      "after": {
+        "end": "2026-12-18T16:00:00.000Z",
+        "start": "2026-12-18T06:00:00.000Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006686|41954",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006686|41954",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-12-10T06:00:00.000Z",
+        "end": "2026-12-18T19:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006686",
+        "detail": "Fase 41954",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006732|42038",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006732|42038",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-12-11T06:00:00.000Z",
+        "end": "2026-12-11T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006732",
+        "detail": "Fase 42038",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006732|42039",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006732|42039",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2026-12-12T06:00:00.000Z",
+        "end": "2027-03-11T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006732",
+        "detail": "Fase 42039",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006732|42040",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006732|42040",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-03-12T06:00:00.000Z",
+        "end": "2027-03-12T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006732",
+        "detail": "Fase 42040",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006765|42383",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006765|42383",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-04T23:00:00.000Z",
+        "end": "2027-01-07T22:59:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006765",
+        "detail": "Fase 42383",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006768|42104",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006768|42104",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2026-12-15T06:00:00.000Z",
+        "end": "2026-12-18T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006768",
+        "detail": "Fase 42104",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006809|42183",
+      "type": "changed",
+      "fields": [
+        "end"
+      ],
+      "before": {
+        "end": "2026-12-04T16:00:00.000Z"
+      },
+      "after": {
+        "end": "2026-12-01T16:00:00.000Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006922|42415",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006922|42415",
+        "kind": "sgw",
+        "kindLabel": "Werfzone",
+        "title": "Werfzone",
+        "location": "",
+        "start": "2027-01-18T05:00:00.000Z",
+        "end": "2027-02-26T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006922",
+        "detail": "Fase 42415",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "publicSpace",
+      "id": "sgw:GW2026-006930|42441",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "sgw:GW2026-006930|42441",
+        "kind": "sgw",
+        "kindLabel": "Omleiding + Werfzone",
+        "title": "Omleiding + Werfzone",
+        "location": "",
+        "start": "2027-01-18T06:00:00.000Z",
+        "end": "2027-01-22T16:00:00.000Z",
+        "status": "vergund",
+        "reference": "GW2026-006930",
+        "detail": "Fase 42441",
+        "streets": [],
+        "streetResolution": "unresolved",
+        "streetDistanceMeters": null
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:11592251",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-11-02T06:00:00Z",
+          "end": "2027-06-04T15:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2027-06-04T15:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:15240729",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:15844861",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor gemotoriseerd verkeer",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-10-01T05:00:00Z",
+          "end": "2027-05-15T15:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-11-03T06:00:00Z",
+          "end": "2027-05-15T15:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:16024297",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:16458410",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:18022970",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:18179049",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2027-06-02T04:00:00Z",
+        "start": "2026-11-29T20:00:00Z"
+      },
+      "after": {
+        "end": "2027-06-03T04:00:00Z",
+        "start": "2026-11-30T20:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:18179051",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2027-06-02T04:00:00Z",
+        "start": "2026-11-29T20:00:00Z"
+      },
+      "after": {
+        "end": "2027-06-03T04:00:00Z",
+        "start": "2026-11-30T20:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:18919135",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:18919135",
+        "gipodId": 18919135,
+        "title": "2018 Antwerpen: Van Immerseelstraat - Wegeniswerken",
+        "status": "Concreet gepland",
+        "start": "2026-11-01T23:00:00Z",
+        "end": "2026-11-30T23:00:00Z",
+        "owner": "Stad Antwerpen - Stadsontwikkeling",
+        "ownerGroup": "Stad Antwerpen",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "toplaag;fundering;(her)aanleg"
+        ],
+        "occupancyTypes": [
+          "Wegeniswerken"
+        ],
+        "streets": [],
+        "streetResolution": "ambiguous",
+        "streetDistanceMeters": 1,
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers",
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor gemotoriseerd verkeer",
+            "Geen doorgang voor voetgangers",
+            "Versmalde rijstroken",
+            "Wisselend verkeer via verkeersborden"
+          ],
+          "start": "2026-11-27T06:00:00Z",
+          "end": "2026-12-18T16:00:00Z"
+        }
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:18951208",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-06-09T05:00:00Z",
+          "end": "2027-12-31T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-12-01T06:00:00Z",
+          "end": "2027-12-31T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19082128",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers",
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-09-09T05:00:00Z",
+          "end": "2026-12-01T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers",
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2026-12-01T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19128803",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19307906",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-11-25T06:00:00Z",
+          "end": "2026-12-11T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2026-12-11T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19308239",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19484498",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-10-27T06:00:00Z",
+          "end": "2026-12-04T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-11-30T14:00:00Z",
+          "end": "2026-12-04T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19949850",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start",
+        "status"
+      ],
+      "before": {
+        "end": "2027-01-04T22:59:00Z",
+        "start": "2026-11-29T23:01:00Z",
+        "status": "In uitvoering"
+      },
+      "after": {
+        "end": "2027-02-03T22:59:00Z",
+        "start": "2027-01-12T23:01:00Z",
+        "status": "Concreet gepland"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:19966481",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-03T21:00:00Z",
+        "start": "2026-11-26T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-08T21:00:00Z",
+        "start": "2026-12-02T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20011581",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers",
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-11-25T23:00:00Z",
+          "end": "2027-02-12T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers",
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2027-02-12T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20086315",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-04T21:00:00Z",
+        "start": "2026-11-29T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-08T21:00:00Z",
+        "start": "2026-12-02T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20124614",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20124614",
+        "gipodId": 20124614,
+        "title": "2018 Antwerpen Van Leriusstraat 1 werken distributieleiding)",
+        "status": "In uitvoering",
+        "start": "2026-05-28T14:06:00Z",
+        "end": "2026-11-30T10:00:00Z",
+        "owner": "Water-link",
+        "ownerGroup": "water-link",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Riolering"
+        ],
+        "streets": [
+          {
+            "id": "2958",
+            "name": "Van Leriusstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 3,
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor gemotoriseerd verkeer"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2026-12-02T16:00:00Z"
+        }
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20210731",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20210731",
+        "gipodId": 20210731,
+        "title": "Locatie: Trambaan vanaf De Lange Gasthuisstraat 5 – Sint-Jorispoort 32 Aard van de werken: Herstellingswerken en spoorvernieuwing aan de trambaan en haltes.",
+        "status": "Concreet gepland",
+        "start": "2026-08-09T22:00:00Z",
+        "end": "2026-11-30T23:00:00Z",
+        "owner": "Vlaamse Vervoermaatschappij De Lijn",
+        "ownerGroup": "De Lijn",
+        "boundaryConfidence": "exact_snapshot",
+        "workTypes": [
+          "toplaag;herstel/onderhoud"
+        ],
+        "occupancyTypes": [
+          "Spoorwerken"
+        ],
+        "streets": [
+          {
+            "id": "1736",
+            "name": "Lange Gasthuisstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20317729",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-04T21:00:00Z",
+        "start": "2026-11-27T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-08T21:00:00Z",
+        "start": "2026-12-02T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20317877",
+      "type": "changed",
+      "fields": [
+        "end",
+        "start"
+      ],
+      "before": {
+        "end": "2026-12-04T21:00:00Z",
+        "start": "2026-11-27T01:00:00Z"
+      },
+      "after": {
+        "end": "2026-12-08T21:00:00Z",
+        "start": "2026-12-02T01:00:00Z"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20335854",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20335854",
+        "gipodId": 20335854,
+        "title": "2000 ANTWERPEN FRANS BUYENSSTRAAT E, OV Klantaansluiting, Verplaatsingswerk met facturatie vooraf (lengte: 158m)",
+        "status": "In uitvoering",
+        "start": "2026-07-06T22:01:00Z",
+        "end": "2026-11-30T22:59:00Z",
+        "owner": "Fluvius Site Antwerpen",
+        "ownerGroup": "Fluvius",
+        "boundaryConfidence": "exact_snapshot",
+        "workTypes": [
+          "distributienet;klantaansluiting"
+        ],
+        "occupancyTypes": [
+          "Elektriciteit;Openbare verlichting"
+        ],
+        "streets": [
+          {
+            "id": "197792",
+            "name": "Frans Buyensstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 1,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20351181",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-09-05T05:00:00Z",
+          "end": "2026-12-04T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-12-01T06:00:00Z",
+          "end": "2026-12-04T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20390826",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-09-29T05:00:00Z",
+          "end": "2026-12-01T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-12-01T06:00:00Z",
+          "end": "2026-12-01T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20608293",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20884287",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:20884287",
+        "gipodId": 20884287,
+        "title": "R1 - OWL - werfzone R1 na VO58 - Antwerpen",
+        "status": "In uitvoering",
+        "start": "2026-11-30T19:00:00Z",
+        "end": "2026-12-01T04:00:00Z",
+        "owner": "AWV voor Lantis",
+        "ownerGroup": "AWV / Lantis",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "toplaag;(her)aanleg"
+        ],
+        "occupancyTypes": [
+          "Andere"
+        ],
+        "streets": [
+          {
+            "id": "273",
+            "name": "Beatrijslaan",
+            "postcode": "2050"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 0,
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers",
+            "Geen doorgang voor gemotoriseerd verkeer uitgezonderd openbaar vervoer"
+          ],
+          "start": "2026-11-30T19:00:00Z",
+          "end": "2026-12-01T04:00:00Z"
+        }
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20914869",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2026-12-07T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-12-03T06:00:00Z",
+          "end": "2026-12-07T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20915146",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2026-12-07T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-12-03T06:00:00Z",
+          "end": "2026-12-07T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:20915418",
+      "type": "changed",
+      "fields": [
+        "hindrance"
+      ],
+      "before": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-11-30T06:00:00Z",
+          "end": "2026-12-07T16:00:00Z"
+        }
+      },
+      "after": {
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Beperkte doorgang voor fietsers",
+            "Beperkte doorgang voor voetgangers"
+          ],
+          "start": "2026-12-03T06:00:00Z",
+          "end": "2026-12-07T16:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21000469",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21000469",
+        "gipodId": 21000469,
+        "title": "2018 Antwerpen Haantjeslei 148 werken distributieleiding)",
+        "status": "In uitvoering",
+        "start": "2026-11-16T14:00:00Z",
+        "end": "2026-11-30T14:00:00Z",
+        "owner": "Water-link",
+        "ownerGroup": "water-link",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Riolering"
+        ],
+        "streets": [
+          {
+            "id": "1086",
+            "name": "Haantjeslei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 17,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21017398",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21017398",
+        "gipodId": 21017398,
+        "title": "Nieuwe aansluiting op het telecomnet – Grotehondstraat 57",
+        "status": "In uitvoering",
+        "start": "2026-11-23T23:00:00Z",
+        "end": "2026-11-30T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "klantaansluiting"
+        ],
+        "occupancyTypes": [
+          "Telecom"
+        ],
+        "streets": [
+          {
+            "id": "1070",
+            "name": "Grotehondstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 6,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21017506",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21017506",
+        "gipodId": 21017506,
+        "title": "Nieuwe aansluiting op het telecomnet – Bouwmeestersstraat 7",
+        "status": "In uitvoering",
+        "start": "2026-11-23T23:00:00Z",
+        "end": "2026-11-30T23:00:00Z",
+        "owner": "Proximus",
+        "ownerGroup": "Proximus",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "klantaansluiting"
+        ],
+        "occupancyTypes": [
+          "Telecom"
+        ],
+        "streets": [
+          {
+            "id": "441",
+            "name": "Bouwmeestersstraat",
+            "postcode": "2000"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 33,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21031474",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21031474",
+        "gipodId": 21031474,
+        "title": "Nieuwe aansluiting op het gasnet – Durletstraat 17",
+        "status": "Concreet gepland",
+        "start": "2026-11-23T01:00:00Z",
+        "end": "2026-11-30T21:00:00Z",
+        "owner": "Fluvius",
+        "ownerGroup": "Fluvius",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "klantaansluiting"
+        ],
+        "occupancyTypes": [
+          "Olie, gas, chemicaliën"
+        ],
+        "streets": [
+          {
+            "id": "740",
+            "name": "Durletstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 5,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21031476",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21031476",
+        "gipodId": 21031476,
+        "title": "Nieuwe aansluiting op het gasnet – Durletstraat 29",
+        "status": "Concreet gepland",
+        "start": "2026-11-23T01:00:00Z",
+        "end": "2026-11-30T21:00:00Z",
+        "owner": "Fluvius",
+        "ownerGroup": "Fluvius",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "klantaansluiting"
+        ],
+        "occupancyTypes": [
+          "Olie, gas, chemicaliën"
+        ],
+        "streets": [
+          {
+            "id": "740",
+            "name": "Durletstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 5,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21036656",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21036656",
+        "gipodId": 21036656,
+        "title": "Werken aan gas en elektriciteit – Balansstraat 193",
+        "status": "In uitvoering",
+        "start": "2026-11-23T01:00:00Z",
+        "end": "2026-11-30T21:00:00Z",
+        "owner": "Fluvius",
+        "ownerGroup": "Fluvius",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [
+          "distributienet"
+        ],
+        "occupancyTypes": [
+          "Elektriciteit;Olie, gas, chemicaliën"
+        ],
+        "streets": [
+          {
+            "id": "258",
+            "name": "Balansstraat",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 8,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21054559",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21054559",
+        "gipodId": 21054559,
+        "title": "2018 Antwerpen Marialei 74 werken distributieleiding)",
+        "status": "In uitvoering",
+        "start": "2026-11-26T12:00:00Z",
+        "end": "2026-11-30T14:00:00Z",
+        "owner": "Water-link",
+        "ownerGroup": "water-link",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Riolering"
+        ],
+        "streets": [
+          {
+            "id": "1945",
+            "name": "Marialei",
+            "postcode": "2018"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 10,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21062012",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21062012",
+        "gipodId": 21062012,
+        "title": "2060 Antwerpen Vliegenstraat 9 werken distributieleiding)",
+        "status": "In uitvoering",
+        "start": "2026-11-27T08:00:00Z",
+        "end": "2026-11-30T14:06:00Z",
+        "owner": "Water-link",
+        "ownerGroup": "water-link",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Riolering"
+        ],
+        "streets": [
+          {
+            "id": "3085",
+            "name": "Vliegenstraat",
+            "postcode": "2060"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 8,
+        "hindrance": null
+      },
+      "after": null
+    },
+    {
+      "observedAt": "2026-12-01T04:40:41.644Z",
+      "layer": "works",
+      "id": "work:21074613",
+      "type": "removed",
+      "fields": [],
+      "before": {
+        "id": "work:21074613",
+        "gipodId": 21074613,
+        "title": "2050 Antwerpen Thonetlaan 133 werken distributieleiding)",
+        "status": "In uitvoering",
+        "start": "2026-11-30T15:00:00Z",
+        "end": "2026-11-30T23:00:00Z",
+        "owner": "Water-link",
+        "ownerGroup": "water-link",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Water"
+        ],
+        "streets": [
+          {
+            "id": "2820",
+            "name": "Thonetlaan",
+            "postcode": "2050"
+          }
+        ],
+        "streetResolution": "official_address_match",
+        "streetDistanceMeters": 106,
+        "hindrance": null
+      },
+      "after": null
     }
   ]
 }
