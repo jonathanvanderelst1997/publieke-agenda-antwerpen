@@ -6,7 +6,8 @@
 // zoals de eigenaar ze op zijn tik in zijn eigen browser liet lezen, via de Brain Gateway (contract C6,
 // lib/districtskalender-brain.mjs). Er wordt niets omzeild: www.antwerpen.be wordt hier niet opnieuw gevraagd. Elk
 // item met een officiële pagina (een ontmoetingscentrum van het district of een persbericht van het district) wordt
-// op die pagina zelf opnieuw nagekeken: titel, dag en adres. Lukt dat niet, dan valt het item weg.
+// op die pagina zelf opnieuw nagekeken: titel, dag en adres. Lukt dat niet, dan valt het item weg. Vraagt een item
+// inschrijving, dan valt het ook weg zonder enige link, of als zijn pagina zegt dat het volzet is.
 //
 //   DISTRICTSKALENDER_BRAIN_URL overschrijft de standaard-URL van de Gateway.
 //
@@ -16,7 +17,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { DISTRICT_PAGE_UUID, parseDistrictPage } from "../lib/district-parser.mjs";
-import { DEFAULT_DISTRICTSKALENDER_URL, adresOpPagina, isKalenderPagina, itemFromKalender, titelOpPagina, validateDistrictskalenderFeed } from "../lib/districtskalender-brain.mjs";
+import { DEFAULT_DISTRICTSKALENDER_URL, adresOpPagina, inschrijvingZonderLink, isKalenderPagina, itemFromKalender, titelOpPagina, validateDistrictskalenderFeed, volzetOpPagina } from "../lib/districtskalender-brain.mjs";
 import { FetchError, USER_AGENT, errorCodeOf, fetchWithTimeout, guardShrink, isMainModule, isWeigeringCode, keepPreviousOnError, readSourceDocument, screenItems, statusEntry, suspiciousDrop, upcomingCount, writeSourceDocument } from "../lib/fetch-util.mjs";
 import { dateOnPage, pageText } from "../lib/mail-signals.mjs";
 import { brusselsDate } from "../lib/html-text.mjs";
@@ -104,13 +105,19 @@ async function vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryR
   const reasons = {};
   const count = (reason) => { reasons[reason] = (reasons[reason] ?? 0) + 1; };
   const items = [];
+  // Elke pagina één keer per verversing: de wijkmomenten van de Burgerbegroting staan samen op één pagina, en die site
+  // vraagt tien seconden tussen twee verzoeken.
+  const paginas = new Map();
   for (const entry of payload.items) {
     if ((entry.end ?? entry.start).slice(0, 10) < today) { count("date_passed"); continue; }
+    // Inschrijven nodig maar geen enkele link: de bezoeker weet niet waar, en niemand zag of het volzet is.
+    if (inschrijvingZonderLink(entry)) { count("registration_without_link"); continue; }
     if (entry.page) {
       // Opnieuw nagekeken op de officiële pagina zelf: titel, dag en adres.
       let text;
       try {
-        text = pageText(await officielePagina(fetchImpl, entry.page));
+        if (!paginas.has(entry.page)) paginas.set(entry.page, officielePagina(fetchImpl, entry.page).then(pageText));
+        text = await paginas.get(entry.page);
       } catch (error) {
         count(errorCodeOf(error));
         continue;
@@ -118,6 +125,8 @@ async function vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryR
       if (!titelOpPagina(entry.title, text)) { count("title_not_on_page"); continue; }
       if (!dateOnPage(entry.start.slice(0, 10), text)) { count("date_not_on_page"); continue; }
       if (!adresOpPagina(entry.place, text)) { count("address_not_on_page"); continue; }
+      // Volzet komt er niet op.
+      if (entry.registration && volzetOpPagina(text)) { count("full_on_page"); continue; }
     }
     items.push(itemFromKalender(entry, { retrievedAt }));
   }
