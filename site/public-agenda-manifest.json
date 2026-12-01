@@ -1,64 +1,64 @@
 {
   "schemaVersion": 2,
   "state": "published-release",
-  "candidateGeneratedAt": "2026-11-30T04:30:09.221Z",
-  "classificationAsOf": "2026-11-30",
-  "sourceCount": 939,
-  "count": 781,
-  "eventPageCount": 781,
-  "archivedEventPageCount": 454,
+  "candidateGeneratedAt": "2026-12-01T02:55:05.497Z",
+  "classificationAsOf": "2026-12-01",
+  "sourceCount": 948,
+  "count": 790,
+  "eventPageCount": 790,
+  "archivedEventPageCount": 457,
   "classifications": {
     "expired": 158,
-    "current": 32,
-    "future": 749,
+    "current": 33,
+    "future": 757,
     "review_required": 0
   },
   "scopeCounts": {
-    "district": 124,
-    "stad": 657
+    "district": 131,
+    "stad": 659
   },
-  "feedGeneratedAt": "2026-11-30T04:30:09.221Z",
+  "feedGeneratedAt": "2026-12-01T02:55:05.497Z",
   "feedSources": [
     {
       "sourceId": "district-asign-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:32:37.572Z",
+      "retrievedAt": "2026-12-01T02:57:21.237Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-ebesluit",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:20:27.635Z",
+      "retrievedAt": "2026-12-01T02:45:33.702Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-ebesluit-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-foren",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:27:06.173Z",
+      "retrievedAt": "2026-12-01T02:52:55.975Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-gipod-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:20:20.233Z",
+      "retrievedAt": "2026-12-01T02:45:24.487Z",
       "state": "empty"
     },
     {
       "sourceId": "district-kalender",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:20:06.224Z",
+      "retrievedAt": "2026-12-01T02:45:11.104Z",
       "state": "fresh"
     },
     {
@@ -79,28 +79,28 @@
       "sourceId": "district-schoolstraten",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:27:07.535Z",
+      "retrievedAt": "2026-12-01T02:52:56.845Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-vergaderingen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:20:09.128Z",
+      "retrievedAt": "2026-12-01T02:45:14.164Z",
       "state": "fresh"
     },
     {
       "sourceId": "mail-district",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:28:39.490Z",
+      "retrievedAt": "2026-12-01T02:54:29.139Z",
       "state": "empty"
     },
     {
       "sourceId": "mail-stad",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:28:39.490Z",
+      "retrievedAt": "2026-12-01T02:54:29.139Z",
       "state": "empty"
     },
     {
@@ -114,8 +114,8 @@
       "sourceId": "stad-ebesluit-evenementen",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:29:54.335Z",
-      "state": "empty"
+      "retrievedAt": "2026-12-01T02:54:49.292Z",
+      "state": "fresh"
     },
     {
       "sourceId": "stad-koopzondagen",
@@ -128,14 +128,14 @@
       "sourceId": "stad-markten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:28:34.681Z",
+      "retrievedAt": "2026-12-01T02:54:23.824Z",
       "state": "fresh"
     },
     {
       "sourceId": "stad-persberichten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-11-30T04:27:32.773Z",
+      "retrievedAt": "2026-12-01T02:53:22.063Z",
       "state": "fresh"
     },
     {
@@ -146,7 +146,7 @@
       "state": "inactive"
     }
   ],
-  "digest": "c2f51dec797a266014da32c73b1a3a08de8af994692bce058d7334b45ea8c970",
+  "digest": "e29b1c2ab5d190f8c0ef6ececd08b77651497d263c042154c42643270fc7d129",
   "publicUrl": "https://mijn-publieke-agenda-voor-district.onrender.com/",
   "rollback": {
     "baseCommit": "36ea97332e1742d0ed1650a1226c2276733a34f3",
@@ -184,9 +184,6 @@
     "Futsal Project Seefhoek",
     "Najaarsfoor Sint-Jansplein",
     "The Next Move",
-    "Gemengde markt Kioskplaats",
-    "Gemengde markt Arenaplein",
-    "Evenement op de Ernest Van Dijckkaai: verkeersvrije zone in 6 straten",
     "Holly doet dienst",
     "Gemengde markt Sint-Franciscusplein",
     "Gemengde markt Rooiplein",
@@ -214,7 +211,7 @@
     "Markt voor voeding, bloemen en planten Kioskplaats",
     "Gemengde markt De Villegasstraat",
     "Evenement in de Floraliënlaan: lus van 200 m",
-    "Evenement op de Groenplaats: lus van 6,6 km",
+    "Evenement op de Groenplaats: parcours door 59 straten",
     "Biomarkt Falconplein",
     "Markt voor klein antiek Sint-Jansvliet",
     "Gemengde markt, vogelenmarkt Oudevaartplaats - Blauwtorenplein",
@@ -239,6 +236,7 @@
     "Gemengde markt Frederik van Eedenplein",
     "Gemengde markt Dageraadplaats",
     "Het leugenachtige leven van volwassenen – Elena Ferrante",
+    "Warm Winters Wijkfeest",
     "Evenement in de Lamorinièrestraat: route van 900 m",
     "Evenement in de Belgiëlei: lus van 7,9 km",
     "Evenement in de Lange Beeldekensstraat: route van 2,5 km",
@@ -438,6 +436,7 @@
     "Gemengde markt en exotische markt Oudevaartplaats",
     "Markt voor voeding, bloemen en planten Kioskplaats",
     "Gemengde markt De Villegasstraat",
+    "Schatzi",
     "Vermoedelijk een buurtfeest op het Multatuliplein",
     "Biomarkt Falconplein",
     "Markt voor klein antiek Sint-Jansvliet",
@@ -460,10 +459,12 @@
     "Gemengde markt Zillebekelaan",
     "Gemengde markt Laar (Borgerhout)",
     "Gemengde markt Desguinlei",
+    "Vrijdagen van de Poëzie",
     "Gemengde markt Wim Saerensplein",
     "Gemengde markt en exotische markt Oudevaartplaats",
     "Markt voor voeding, bloemen en planten Kioskplaats",
     "Gemengde markt De Villegasstraat",
+    "Evenement op de Teniersplaats: lus van 1,1 km",
     "Biomarkt Falconplein",
     "Markt voor klein antiek Sint-Jansvliet",
     "Gemengde markt, vogelenmarkt Oudevaartplaats - Blauwtorenplein",
@@ -564,6 +565,7 @@
     "Gemengde markt Botermarkt",
     "Gemengde markt Zillebekelaan",
     "Gemengde markt Laar (Borgerhout)",
+    "Tabletcafé",
     "Gemengde markt Desguinlei",
     "Gemengde markt Wim Saerensplein",
     "Gemengde markt en exotische markt Oudevaartplaats",
@@ -915,6 +917,9 @@
     "Futsal Project Seefhoek",
     "Gemengde markt Kioskplaats",
     "Gemengde markt Arenaplein",
+    "Gemengde markt Sint-Franciscusplein",
+    "Gemengde markt Rooiplein",
+    "Gemengde markt Bist",
     "Raadscommissie Antwerpen",
     "Bijzondere raadscommissie lokale economie, markten en foren, toerisme, jeugd, senioren, wijkwerking, dierenwelzijn, participatie en Burgerbegroting",
     "Bijzondere raadscommissie cultuur, sport, financiën, communicatie, evenementen en feestelijkheden, veiligheid en erfgoed",
@@ -933,6 +938,10 @@
     "Raadscommissie Antwerpen",
     "Bijzondere raadscommissie algemeen beleid, publieke ruimte, mobiliteit, parken en groenvoorziening",
     "Najaarsfoor",
+    "Districtsraad Antwerpen",
+    "Raadscommissie Antwerpen",
+    "Bijzondere raadscommissie lokale economie, markten en foren, toerisme, jeugd, senioren, wijkwerking, dierenwelzijn, participatie en Burgerbegroting",
+    "Bijzondere raadscommissie cultuur, sport, financiën, communicatie, evenementen en feestelijkheden, veiligheid en erfgoed",
     "Districtsraad Antwerpen"
   ]
 }

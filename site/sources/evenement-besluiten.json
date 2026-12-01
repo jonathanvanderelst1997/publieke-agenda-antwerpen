@@ -3,10 +3,10 @@
   "bron": "https://ebesluit.antwerpen.be/",
   "methode": "eBesluit Antwerpen: besluiten over evenementen, muziekactiviteiten en het Districtsfonds, gelezen met vaste zinpatronen (lib/ebesluit-evenementen.mjs)",
   "leesversie": 3,
-  "generatedAt": "2026-11-30T04:29:54.335Z",
+  "generatedAt": "2026-12-01T02:54:49.292Z",
   "venster": {
-    "van": "2026-10-01",
-    "tot": "2027-03-30"
+    "van": "2026-10-02",
+    "tot": "2027-03-31"
   },
   "zoektermen": [
     "Evenementen",
@@ -17,12 +17,12 @@
     "feestelijkheden"
   ],
   "samenvatting": {
-    "besluiten": 48,
-    "gelezen": 30,
+    "besluiten": 53,
+    "gelezen": 33,
     "teLezen": 0,
-    "metDag": 24,
-    "inDistrict": 24,
-    "agendapunten": 20
+    "metDag": 26,
+    "inDistrict": 26,
+    "agendapunten": 21
   },
   "besluiten": [
     {
@@ -1436,6 +1436,123 @@
       "leesversie": 3
     },
     {
+      "id": "26.1120.1999.0392",
+      "code": "2026_CBS_08116",
+      "soort": "muziek",
+      "status": "weigering",
+      "orgaan": "college van burgemeester en schepenen",
+      "zitting": "2026-11-27",
+      "gepubliceerd": true,
+      "gelezen": false,
+      "naam": "Christmas Charity Dinner",
+      "organisator": "Cobra House bv",
+      "dagen": [],
+      "uren": null,
+      "plaats": "in Cobra House, Markgravelei 95, 2018 Antwerpen",
+      "straten": [
+        "Markgravelei"
+      ],
+      "postcodes": [
+        "2018"
+      ],
+      "inDistrict": true,
+      "opbouw": null,
+      "afbouw": null,
+      "wijziging": null,
+      "vervangt": [],
+      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1120.1999.0392"
+    },
+    {
+      "id": "26.1116.5558.2834",
+      "code": "2026_CBS_08272",
+      "soort": "muziek",
+      "status": "goedkeuring",
+      "orgaan": "college van burgemeester en schepenen",
+      "zitting": "2026-11-27",
+      "gepubliceerd": true,
+      "gelezen": true,
+      "naam": "Schatzi",
+      "organisator": "Matterhorn bv",
+      "dagen": [
+        "2027-01-23"
+      ],
+      "uren": {
+        "start": "13:00",
+        "einde": "22:00"
+      },
+      "plaats": "Huidevetterstraat 58, 2000 Antwerpen",
+      "straten": [],
+      "postcodes": [
+        "2000"
+      ],
+      "inDistrict": true,
+      "opbouw": null,
+      "afbouw": null,
+      "wijziging": null,
+      "vervangt": [],
+      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1116.5558.2834",
+      "leesversie": 3
+    },
+    {
+      "id": "26.1110.5203.2435",
+      "code": "2026_CBS_08273",
+      "soort": "muziek",
+      "status": "goedkeuring",
+      "orgaan": "college van burgemeester en schepenen",
+      "zitting": "2026-11-27",
+      "gepubliceerd": true,
+      "gelezen": true,
+      "naam": "Winter Event",
+      "organisator": "Party Connect vzw",
+      "dagen": [],
+      "uren": null,
+      "plaats": "Unitaslaan 84, 2100 Deurne",
+      "straten": [],
+      "postcodes": [
+        "2100"
+      ],
+      "inDistrict": false,
+      "opbouw": null,
+      "afbouw": null,
+      "wijziging": null,
+      "vervangt": [],
+      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1110.5203.2435",
+      "leesversie": 3
+    },
+    {
+      "id": "26.1116.7863.4727",
+      "code": "2026_CBS_08274",
+      "soort": "muziek",
+      "status": "goedkeuring",
+      "orgaan": "college van burgemeester en schepenen",
+      "zitting": "2026-11-27",
+      "gepubliceerd": true,
+      "gelezen": true,
+      "naam": "Warm Winters Wijkfeest",
+      "organisator": "Wijkcomité Willibrordus vzw",
+      "dagen": [
+        "2026-12-10"
+      ],
+      "uren": {
+        "start": "20:30",
+        "einde": "22:00"
+      },
+      "plaats": "Kerkstraat, 2140 Borgerhout",
+      "straten": [
+        "Kerkstraat"
+      ],
+      "postcodes": [
+        "2140"
+      ],
+      "inDistrict": false,
+      "opbouw": null,
+      "afbouw": null,
+      "wijziging": null,
+      "vervangt": [],
+      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1116.7863.4727",
+      "leesversie": 3
+    },
+    {
       "id": "26.1124.1131.7660",
       "code": "2026_DCAN_00758",
       "soort": "districtsfonds",
@@ -1526,6 +1643,29 @@
       "wijziging": null,
       "vervangt": [],
       "bron": "https://ebesluit.antwerpen.be/zittingen/25.0902.0730.8281/agendapunten/26.1116.5212.2300"
+    },
+    {
+      "id": "26.1119.9664.7205",
+      "code": "2026_DCHO_00243",
+      "soort": "evenement",
+      "status": "goedkeuring",
+      "orgaan": "districtscollege Hoboken",
+      "zitting": "2026-12-02",
+      "gepubliceerd": false,
+      "gelezen": false,
+      "naam": "15 januari 2027. Programma",
+      "organisator": null,
+      "dagen": [],
+      "uren": null,
+      "plaats": null,
+      "straten": [],
+      "postcodes": [],
+      "inDistrict": false,
+      "opbouw": null,
+      "afbouw": null,
+      "wijziging": null,
+      "vervangt": [],
+      "bron": "https://ebesluit.antwerpen.be/zittingen/25.1124.3238.6277/agendapunten/26.1119.9664.7205"
     }
   ]
 }

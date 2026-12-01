@@ -39,7 +39,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:asign-ev-et2026005456-2026-10-05@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261205
 SUMMARY:100Y - NMBS
@@ -64,7 +64,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005698-2026-10-31@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Vermoedelijk een buurtfeest in de Brugstraat
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005713-2026-10-31@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Vermoedelijk een buurtfeest in de Dahliastraat
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ebesluit-ev-2026-cbs-07135-2026-10-31@mijn-publieke-agenda-voor-distric
  t.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Wolf Halloween
@@ -136,7 +136,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005943-2026-11-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261121
 SUMMARY:Evenement in de Kammenstraat: parcours door 69 straten
@@ -164,7 +164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005960-2026-11-03@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261125
 SUMMARY:Evenement in de Grote Kauwenberg: parcours door 5 straten
@@ -192,7 +192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ebesluit-ev-2026-dcan-00579-2026-11-04@mijn-publieke-agenda-voor-distri
  ct.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:VertelFestival
@@ -214,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:district-kal-6a746a7ff4182b8edf63a77d-2026-11-04@mijn-publieke-agenda-v
  oor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261104T190000
 DURATION:PT1H
 SUMMARY:FURIE!
@@ -240,7 +240,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005676-2026-11-07@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Evenement op de Ossenmarkt: route van 3\,5 km
@@ -267,7 +267,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006134-2026-11-07@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Evenement op de Kattendijkdok-Oostkaai: route van 6\,1 km
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:district-kal-6a746a7ff4182b8edf63a77e-2026-11-10@mijn-publieke-agenda-v
  oor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261110T140000
 DURATION:PT1H
 SUMMARY:Verlangen naar verbinding
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006141-2026-11-12@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261112T190000
 DTEND;TZID=Europe/Brussels:20261112T235900
 SUMMARY:100Y - NMBS
@@ -343,7 +343,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026001197-2026-11-14@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Vermoedelijk een stoet in de Hofstraat
@@ -370,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026000445-2026-11-15@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Antwerp Urban Trail 2026. Golazo sports NV
@@ -399,7 +399,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005665-2026-11-15@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Evenement in de Floraliënlaan: parcours door 2 straten
@@ -425,7 +425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005298-2026-11-17@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Evenement in de Lange Sint-Annastraat: lus van 4\,8 km
@@ -453,7 +453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004615-2026-11-20@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Vermoedelijk een schoolactiviteit in de Belegstraat
@@ -477,7 +477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:district-kal-6a746a7ff4182b8edf63a76b-2026-11-20@mijn-publieke-agenda-v
  oor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261120T150000
 DURATION:PT1H
 SUMMARY:Vrijdagen van de Poëzie
@@ -502,7 +502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025003100-2026-11-21@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Optocht van de Nobele Orde van de Papegay (50 jaar)
@@ -528,7 +528,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025006985-2026-11-21@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261214
 SUMMARY:Najaarsfoor Sint-Jansplein
@@ -553,7 +553,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:district-kal-6a746a7ff4182b8edf63a780-2026-11-26@mijn-publieke-agenda-v
  oor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261126T180000
 DTEND;TZID=Europe/Brussels:20261126T210000
 SUMMARY:Noorderlicht
@@ -580,7 +580,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:preview-tentoonstelling-s-w-2-muhka-2026-11-26@mijn-publieke-agenda-voo
  r-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261126T180000
 DTEND;TZID=Europe/Brussels:20261126T210000
 SUMMARY:Preview tentoonstelling S & W & … 2 in Muhka
@@ -605,7 +605,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tentoonstelling-s-w-2-muhka-2026-11-27-2027-01-10@mijn-publieke-agenda-
  voor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270111
 SUMMARY:Tentoonstelling S & W & … 2: kunst rond Suske & Wiske in Muhka
@@ -632,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006109-2026-11-28@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Evenement op het Koningin Astridplein: lus van 4\,0 km
@@ -659,7 +659,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005499-2026-11-29@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Evenement in de Beukenlaan: lus van 10\,1 km
@@ -684,11 +684,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005928-2026-11-30@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Evenement op de Ernest Van Dijckkaai: verkeersvrije zone in 6 strat
- en (aanvraag\, nog niet goedgekeurd)
+ en
 LOCATION:Ernest Van Dijckkaai\, Jordaenskaai\, Orteliuskaai en 5 andere str
  aten
 DESCRIPTION:Verkeersvrije zone in 6 straten: Ernest Van Dijckkaai\, Jordaen
@@ -698,23 +698,22 @@ DESCRIPTION:Verkeersvrije zone in 6 straten: Ernest Van Dijckkaai\, Jordaen
  r die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken voora
  f) of een aankondiging\, dan verschijnt de naam hier vanzelf. Evenementend
  ossier ET2026005928 van de stad (A-Sign)\, laatst gewijzigd op 28 oktober 
- 2026: aanvraag nog niet goedgekeurd.\nLet op: dit is een aanvraag die de s
- tad nog niet goedkeurde. Wordt ze geweigerd of afgelast\, dan verdwijnt ze
-  uit je agenda.\nOp de publieke agenda: https://mijn-publieke-agenda-voor-
- district.onrender.com/event/asign-ev-et2026005928-2026-11-30/\nEvenementen
-  op straat (dossiers van de stad in A-Sign): https://geodata.antwerpen.be/
- arcgissql/rest/services/P_ASign/ASign/MapServer/22\nBron: district Antwerp
- en – bron stad Antwerpen (Vlaamse gratis open data licentie)
+ 2026: aanvraag nog niet goedgekeurd.\nOp de publieke agenda: https://mijn-
+ publieke-agenda-voor-district.onrender.com/event/asign-ev-et2026005928-202
+ 6-11-30/\nEvenementen op straat (dossiers van de stad in A-Sign): https://
+ geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22\nB
+ ron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis open data 
+ licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2026005928-2026-11-30/
 CATEGORIES:Buurt & straat
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006675-2026-12-02@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Evenement in de Lange Lobroekstraat: lus van 500 m (aanvraag\, nog 
@@ -744,7 +743,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025006728-2026-12-04@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
 SUMMARY:Winterkermis Koningin Astridplein
@@ -769,7 +768,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026000222-2026-12-04@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
 SUMMARY:Winter in Antwerpen
@@ -797,7 +796,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kopcert-xl-bando-het-oude-badhuis-2026-12-04@mijn-publieke-agenda-voor-
  district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261204T200000
 DURATION:PT1H
 SUMMARY:Kopcert XL: Bando
@@ -820,7 +819,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006201-2026-12-05@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Evenement in de Floraliënlaan: lus van 200 m
@@ -845,20 +844,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006315-2026-12-05@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261228
-SUMMARY:Evenement op de Groenplaats: lus van 6\,6 km (aanvraag\, nog niet g
- oedgekeurd)
-LOCATION:Groenplaats\, Adriaan Brouwerstraat\, Bataviastraat en 49 andere s
+SUMMARY:Evenement op de Groenplaats: parcours door 59 straten (aanvraag\, n
+ og niet goedgekeurd)
+LOCATION:Groenplaats\, Adriaan Brouwerstraat\, Bataviastraat en 56 andere s
  traten
-DESCRIPTION:Parcours door 52 straten: onder meer Adriaan Brouwerstraat\, Ba
+DESCRIPTION:Parcours door 59 straten: onder meer Adriaan Brouwerstraat\, Ba
  taviastraat\, Bonapartedok\, Brouwersvliet. Evenement van zaterdag 5 decem
  ber tot zondag 27 december. Opbouw vanaf maandag 30 november\, afbraak tot
   zondag 3 januari 2027. Het dossier noemt geen naam\, en geen besluit\, ka
  lender\, nieuwsbericht of organisatoragenda die we nakijken\, zegt met zek
  erheid welk evenement er die dag op die plek is. Evenementendossier ET2026
- 006315 van de stad (A-Sign)\, laatst gewijzigd op 20 november 2026: aanvra
+ 006315 van de stad (A-Sign)\, laatst gewijzigd op 27 november 2026: aanvra
  ag nog niet goedgekeurd.\nLet op: dit is een aanvraag die de stad nog niet
   goedkeurde. Wordt ze geweigerd of afgelast\, dan verdwijnt ze uit je agen
  da.\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.onr
@@ -875,7 +874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005821-2026-12-06@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Evenement in de Argentiniëlaan: parcours door 26 straten
@@ -902,7 +901,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006616-2026-12-06@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Evenement in de Zwedenstraat: parcours door 3 straten (aanvraag\, n
@@ -929,7 +928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:koopzondag-2026-12-06@mijn-publieke-agenda-voor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Koopzondag
@@ -949,7 +948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006174-2026-12-16@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270109
 SUMMARY:De Warmste Wijk 2026
@@ -974,7 +973,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005988-2026-12-08@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261208T120000
 DTEND;TZID=Europe/Brussels:20261208T140000
 SUMMARY:Vermoedelijk Kerst op UA CGB (Fabiant)
@@ -997,7 +996,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006685-2026-12-09@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Vermoedelijk een stoet op het De Coninckplein (aanvraag\, nog niet 
@@ -1006,7 +1005,7 @@ LOCATION:De Coninckplein
 DESCRIPTION:Soort vermoed via dezelfde route als een vorige keer\; niet bev
  estigd. Een naam komt er pas als een besluit\, een kalender of de organisa
  tor hem noemt. Evenementendossier ET2026006685 van de stad (A-Sign)\, laat
- st gewijzigd op 26 november 2026: aanvraag nog niet goedgekeurd.\nLet op: 
+ st gewijzigd op 27 november 2026: aanvraag nog niet goedgekeurd.\nLet op: 
  dit is een aanvraag die de stad nog niet goedkeurde. Wordt ze geweigerd of
   afgelast\, dan verdwijnt ze uit je agenda.\nOp de publieke agenda: https:
  //mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-et2026006
@@ -1023,7 +1022,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006044-2026-12-10@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Evenement in de Lamorinièrestraat: route van 900 m
@@ -1050,7 +1049,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006061-2026-12-10@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Evenement in de Belgiëlei: lus van 7\,9 km
@@ -1077,7 +1076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006095-2026-12-10@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Evenement in de Lange Beeldekensstraat: route van 2\,5 km (aanvraag
@@ -1107,7 +1106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wintermagie-tampicopark-2026-12-11@mijn-publieke-agenda-voor-district.l
  ocal
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261211T190000
 DTEND;TZID=Europe/Brussels:20261211T210000
 SUMMARY:Wintermagie
@@ -1129,32 +1128,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006226-2026-12-12@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Vermoedelijk een stoet op het De Coninckplein (aanvraag\, nog niet 
- goedgekeurd)
+SUMMARY:Vermoedelijk een stoet op het De Coninckplein
 LOCATION:De Coninckplein
 DESCRIPTION:Soort vermoed via dezelfde route als een vorige keer\; niet bev
  estigd. Een naam komt er pas als een besluit\, een kalender of de organisa
  tor hem noemt. Evenementendossier ET2026006226 van de stad (A-Sign)\, laat
- st gewijzigd op 20 november 2026: aanvraag nog niet goedgekeurd.\nLet op: 
- dit is een aanvraag die de stad nog niet goedkeurde. Wordt ze geweigerd of
-  afgelast\, dan verdwijnt ze uit je agenda.\nOp de publieke agenda: https:
- //mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-et2026006
- 226-2026-12-12/\nEvenementen op straat (dossiers van de stad in A-Sign): h
- ttps://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServe
- r/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis ope
- n data licentie)
+ st gewijzigd op 20 november 2026: aanvraag goedgekeurd.\nOp de publieke ag
+ enda: https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-
+ ev-et2026006226-2026-12-12/\nEvenementen op straat (dossiers van de stad i
+ n A-Sign): https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/AS
+ ign/MapServer/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaams
+ e gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2026006226-2026-12-12/
 CATEGORIES:Stoet & processie
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:koopzondag-2026-12-13@mijn-publieke-agenda-voor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Koopzondag
@@ -1174,7 +1170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wintermarkt-bloc-2030-2026-12-15@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20261215T140000
 DTEND;TZID=Europe/Brussels:20261215T200000
 SUMMARY:Wintermarkt
@@ -1197,7 +1193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005967-2026-12-17@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Evenement op de Hanzestedenplaats: route van 2\,0 km (aanvraag\, no
@@ -1227,7 +1223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004247-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Evenement op het Koningin Astridplein: route van 2\,1 km (aanvraag\
@@ -1257,7 +1253,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004671-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Evenement in de Thonetlaan: verkeersvrije zone in 5 straten
@@ -1285,7 +1281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005880-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Evenement in Grote Goddaard: route van 1\,9 km
@@ -1312,7 +1308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006124-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:10 minuten duisternis
@@ -1335,7 +1331,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:koopzondag-2026-12-20@mijn-publieke-agenda-voor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Koopzondag
@@ -1355,7 +1351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004301-2026-12-27@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Rendierfeesten 2026
@@ -1379,7 +1375,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:koopzondag-2026-12-27@mijn-publieke-agenda-voor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Koopzondag
@@ -1399,7 +1395,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025007265-2026-12-31@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Evenement op de Sint-Michielskaai: verkeersvrije zone in 59 straten
@@ -1427,7 +1423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005091-2026-12-31@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:NYE Vaag XL
@@ -1453,7 +1449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025007265-2027-01-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Evenement op de Sint-Michielskaai: verkeersvrije zone in 59 straten
@@ -1481,7 +1477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005091-2027-01-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:NYE Vaag XL (aanvraag\, nog niet goedgekeurd)
@@ -1509,7 +1505,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006605-2027-01-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Evenement in de Maria-Henriëttalei: route van 1\,5 km (aanvraag\, 
@@ -1539,7 +1535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006274-2027-01-06@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Evenement in de Jan van Gentstraat: route van 550 m (aanvraag\, nog
@@ -1569,7 +1565,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006478-2027-01-09@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vermoedelijk een buurtfeest in de Montebellostraat (aanvraag\, nog 
@@ -1596,7 +1592,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006647-2027-01-09@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vermoedelijk een buurtfeest in de Dendermondestraat (aanvraag\, nog
@@ -1623,7 +1619,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006635-2027-01-11@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Evenement op het Sint-Catharinaplein: route van 700 m (aanvraag\, n
@@ -1653,7 +1649,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006557-2027-01-16@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Vermoedelijk een buurtfeest in de Pol de Montstraat (aanvraag\, nog
@@ -1680,7 +1676,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:district-kal-4752511af01ea84cccecc7f8-2027-01-17@mijn-publieke-agenda-v
  oor-district.local
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;TZID=Europe/Brussels:20270117T100000
 DTEND;TZID=Europe/Brussels:20270117T160000
 SUMMARY:Familiedag A-bib Permeke
@@ -1701,7 +1697,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006646-2027-01-23@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261130T043009Z
+DTSTAMP:20261201T025505Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Vermoedelijk een buurtfeest op het Multatuliplein (aanvraag\, nog n
@@ -1721,6 +1717,55 @@ DESCRIPTION:Verkeersvrije zone op het Multatuliplein. Soort vermoed via de
  ntwerpen (Vlaamse gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2026006646-2027-01-23/
+CATEGORIES:Buurt & straat
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:district-kal-285fec27ae9a144e952eeabf-2027-01-29@mijn-publieke-agenda-v
+ oor-district.local
+DTSTAMP:20261201T025505Z
+DTSTART;TZID=Europe/Brussels:20270129T150000
+DTEND;TZID=Europe/Brussels:20270129T160000
+SUMMARY:Vrijdagen van de Poëzie
+LOCATION:Districtshuis Harmonie\, Harmoniepark 1\, 2018 Antwerpen
+DESCRIPTION:Wanneer: 15 tot 16 uur\nOp de publieke agenda: https://mijn-pub
+ lieke-agenda-voor-district.onrender.com/event/district-kal-285fec27ae9a144
+ e952eeabf-2027-01-29/\nDistrictskalender: https://www.antwerpen.be/info/5e
+ fb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen\nBron: district
+  Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/district-
+ kal-285fec27ae9a144e952eeabf-2027-01-29/
+CATEGORIES:Cultuur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asign-ev-et2026003210-2027-01-30@mijn-publieke-agenda-voor-district.loc
+ al
+DTSTAMP:20261201T025505Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Evenement op de Teniersplaats: lus van 1\,1 km (aanvraag\, nog niet
+  goedgekeurd)
+LOCATION:Teniersplaats\, Appelmansstraat\, Breydelstraat en 6 andere strate
+ n
+DESCRIPTION:Parcours door 9 straten: onder meer Appelmansstraat\, Breydelst
+ raat\, De Keyserlei\, Franklin Rooseveltplaats. Het dossier noemt geen naa
+ m\, en geen besluit\, kalender\, nieuwsbericht of organisatoragenda die we
+  nakijken\, zegt met zekerheid welk evenement er die dag op die plek is. K
+ omt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging\, da
+ n verschijnt de naam hier vanzelf. Evenementendossier ET2026003210 van de 
+ stad (A-Sign)\, laatst gewijzigd op 12 november 2026: aanvraag nog niet go
+ edgekeurd.\nLet op: dit is een aanvraag die de stad nog niet goedkeurde. W
+ ordt ze geweigerd of afgelast\, dan verdwijnt ze uit je agenda.\nOp de pub
+ lieke agenda: https://mijn-publieke-agenda-voor-district.onrender.com/even
+ t/asign-ev-et2026003210-2027-01-30/\nEvenementen op straat (dossiers van d
+ e stad in A-Sign): https://geodata.antwerpen.be/arcgissql/rest/services/P_
+ ASign/ASign/MapServer/22\nBron: district Antwerpen – bron stad Antwerpen
+  (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
+ et2026003210-2027-01-30/
 CATEGORIES:Buurt & straat
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
