@@ -3,10 +3,10 @@
   "bron": "https://ebesluit.antwerpen.be/",
   "methode": "eBesluit Antwerpen: besluiten over evenementen, muziekactiviteiten en het Districtsfonds, gelezen met vaste zinpatronen (lib/ebesluit-evenementen.mjs)",
   "leesversie": 3,
-  "generatedAt": "2026-12-01T04:40:29.375Z",
+  "generatedAt": "2026-12-02T04:30:00.279Z",
   "venster": {
-    "van": "2026-10-02",
-    "tot": "2027-03-31"
+    "van": "2026-10-03",
+    "tot": "2027-04-01"
   },
   "zoektermen": [
     "Evenementen",
@@ -17,12 +17,12 @@
     "feestelijkheden"
   ],
   "samenvatting": {
-    "besluiten": 53,
-    "gelezen": 33,
+    "besluiten": 51,
+    "gelezen": 32,
     "teLezen": 0,
-    "metDag": 26,
-    "inDistrict": 26,
-    "agendapunten": 21
+    "metDag": 25,
+    "inDistrict": 27,
+    "agendapunten": 22
   },
   "besluiten": [
     {
@@ -53,67 +53,6 @@
       "wijziging": null,
       "vervangt": [],
       "bron": "https://ebesluit.antwerpen.be/zittingen/25.0902.4086.9111/agendapunten/26.0817.0256.1639"
-    },
-    {
-      "id": "26.0921.4516.9761",
-      "code": "2026_CBS_06957",
-      "soort": "muziek",
-      "status": "goedkeuring",
-      "orgaan": "college van burgemeester en schepenen",
-      "zitting": "2026-10-02",
-      "gepubliceerd": true,
-      "gelezen": true,
-      "naam": "Disco Anvers",
-      "organisator": "Jongerencentrum Bouckenborgh vzw",
-      "dagen": [
-        "2026-10-17"
-      ],
-      "uren": {
-        "start": "20:00",
-        "einde": "23:59"
-      },
-      "plaats": "Gaston en Leopad, 2170 Merksem",
-      "straten": [],
-      "postcodes": [
-        "2170"
-      ],
-      "inDistrict": false,
-      "opbouw": null,
-      "afbouw": null,
-      "wijziging": null,
-      "vervangt": [],
-      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0918.4351.6160/agendapunten/26.0921.4516.9761",
-      "leesversie": 3
-    },
-    {
-      "id": "26.0921.9412.6181",
-      "code": "2026_CBS_06958",
-      "soort": "muziek",
-      "status": "goedkeuring",
-      "orgaan": "college van burgemeester en schepenen",
-      "zitting": "2026-10-02",
-      "gepubliceerd": true,
-      "gelezen": true,
-      "naam": "Celebration Of Life",
-      "organisator": "TRX vzw",
-      "dagen": [
-        "2026-10-10"
-      ],
-      "uren": null,
-      "plaats": "Noordersingel 28-30, 2140 Borgerhout",
-      "straten": [
-        "Noordersingel"
-      ],
-      "postcodes": [
-        "2140"
-      ],
-      "inDistrict": false,
-      "opbouw": null,
-      "afbouw": null,
-      "wijziging": null,
-      "vervangt": [],
-      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0918.4351.6160/agendapunten/26.0921.9412.6181",
-      "leesversie": 3
     },
     {
       "id": "26.0925.1112.0562",
@@ -1628,21 +1567,41 @@
       "status": "goedkeuring",
       "orgaan": "districtscollege Antwerpen",
       "zitting": "2026-11-30",
-      "gepubliceerd": false,
-      "gelezen": false,
-      "naam": null,
+      "gepubliceerd": true,
+      "gelezen": true,
+      "naam": "Warm Winters Wijkfeest",
       "organisator": "WIJKCOMITE WILLIBRORDUS vzw",
-      "dagen": [],
+      "dagen": [
+        "2026-12-10"
+      ],
       "uren": null,
-      "plaats": null,
-      "straten": [],
-      "postcodes": [],
-      "inDistrict": null,
+      "plaats": "Kerkstraat, Lange Beeldekensstraat, Willibrordusplein, Pothoekstraat, Lange Kongostraat, Korte Kongostraat en andere straten, 2060 Antwerpen",
+      "straten": [
+        "Constitutiestraat",
+        "Huybrechtsstraat",
+        "Kerkstraat",
+        "Kersbeekstraat",
+        "Korte Kongostraat",
+        "Lange Beeldekensstraat",
+        "Lange Kongostraat",
+        "Pothoekstraat",
+        "Regentstraat",
+        "Somméstraat",
+        "Turckstraat",
+        "Van Montfortstraat",
+        "Wetstraat",
+        "Willibrordusplein"
+      ],
+      "postcodes": [
+        "2060"
+      ],
+      "inDistrict": true,
       "opbouw": null,
       "afbouw": null,
       "wijziging": null,
       "vervangt": [],
-      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0902.0730.8281/agendapunten/26.1116.5212.2300"
+      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0902.0730.8281/agendapunten/26.1116.5212.2300",
+      "leesversie": 3
     },
     {
       "id": "26.1119.9664.7205",

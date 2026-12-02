@@ -265,6 +265,16 @@
    "postcode": "2018",
    "checkedOn": "2026-11-07"
   },
+  "falconplein": {
+   "point": [
+    4.40516,
+    51.22666
+   ],
+   "precision": "straat",
+   "street": "Falconplein",
+   "postcode": "2000",
+   "checkedOn": "2026-12-02"
+  },
   "falconplein 2000 antwerpen": {
    "point": [
     4.40516,
@@ -445,6 +455,16 @@
    "postcode": "2060",
    "checkedOn": "2026-12-01"
   },
+  "kerkstraat lange beeldekensstraat willibrordusplein pothoekstraat lange kongostraat korte kongostraat en andere straten 2060 antwerpen": {
+   "point": [
+    4.43162,
+    51.21881
+   ],
+   "precision": "straat",
+   "street": "Kerkstraat",
+   "postcode": "2060",
+   "checkedOn": "2026-12-02"
+  },
   "kioskplaats 2660 hoboken": {
    "point": [
     4.35035,
@@ -544,16 +564,6 @@
    "street": "Lange Van Ruusbroecstraat",
    "postcode": "2018",
    "checkedOn": "2026-11-07"
-  },
-  "leuvenstraat 32 komedieplaats 18 hanzestedenplaats 1 2000 antwerpen": {
-   "point": [
-    4.3898,
-    51.21139
-   ],
-   "precision": "adres",
-   "street": "Leuvenstraat",
-   "postcode": "2000",
-   "checkedOn": "2026-11-04"
   },
   "louiza marialei 2018 antwerpen": {
    "point": [
@@ -795,6 +805,16 @@
    "postcode": "2060",
    "checkedOn": "2026-10-12"
   },
+  "sint jansvliet": {
+   "point": [
+    4.39604,
+    51.21846
+   ],
+   "precision": "straat",
+   "street": "Sint-Jansvliet",
+   "postcode": "2000",
+   "checkedOn": "2026-12-02"
+  },
   "sint jansvliet 2000 antwerpen": {
    "point": [
     4.39604,
@@ -957,7 +977,7 @@
   }
  },
  "misses": {
-  "a bib merksem parkweg 1": "2026-11-18",
+  "a bib merksem parkweg 1": "2026-12-02",
   "botermarkt 2040 berendrecht zandvliet lillo": "2026-11-30",
   "district borgerhout locatie via de officiele bron": "2026-11-30",
   "district wilrijk locatie via de officiele bron": "2026-11-30",

@@ -34,31 +34,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ebesluit-ev-2026-cbs-07135-2026-10-31@mijn-publieke-agenda-voor-distric
- t.local
-DTSTAMP:20261201T044041Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Wolf Halloween
-LOCATION:Wolf Food Market te Godefriduskaai 30\, 2000 Antwerpen
-DESCRIPTION:Toelating voor een muziekactiviteit door het college van burgem
- eester en schepenen (zitting van 9 oktober). Organisatie: Wolf Food Market
-  nv.\nWanneer: Geen uur gevonden\; zie de officiële bron.\nOp de publieke
-  agenda: https://mijn-publieke-agenda-voor-district.onrender.com/event/ebe
- sluit-ev-2026-cbs-07135-2026-10-31/\nEvenementen volgens besluiten van sta
- d en district (eBesluit): https://ebesluit.antwerpen.be/zittingen/25.0918.
- 8152.4657/agendapunten/26.0924.4719.9964\nBron: district Antwerpen – bro
- n stad Antwerpen (Vlaamse gratis open data licentie)
-URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/ebesluit-
- ev-2026-cbs-07135-2026-10-31/
-CATEGORIES:Familie & kinderen
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:district-kal-4752511af01ea84cccecc7f8-2027-01-17@mijn-publieke-agenda-v
  oor-district.local
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;TZID=Europe/Brussels:20270117T100000
 DTEND;TZID=Europe/Brussels:20270117T160000
 SUMMARY:Familiedag A-bib Permeke

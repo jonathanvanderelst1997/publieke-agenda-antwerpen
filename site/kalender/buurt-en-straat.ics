@@ -36,7 +36,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:asign-ev-et2026005456-2026-10-05@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261205
 SUMMARY:100Y - NMBS
@@ -59,59 +59,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asign-ev-et2026005698-2026-10-31@mijn-publieke-agenda-voor-district.loc
- al
-DTSTAMP:20261201T044041Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Vermoedelijk een buurtfeest in de Brugstraat
-LOCATION:Brugstraat
-DESCRIPTION:Verkeersvrije zone in de Brugstraat. Soort vermoed via de omsch
- rijving in het dossier\, wat vroeger op dezelfde plek gebeurde en het stud
- entencharter\; niet bevestigd. Een naam komt er pas als een besluit\, een 
- kalender of de organisator hem noemt. Evenementendossier ET2026005698 van 
- de stad (A-Sign)\, laatst gewijzigd op 19 oktober 2026: aanvraag nog niet 
- goedgekeurd.\nWanneer: Geen uur in de bron.\nOp de publieke agenda: https:
- //mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-et2026005
- 698-2026-10-31/\nEvenementen op straat (dossiers van de stad in A-Sign): h
- ttps://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServe
- r/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis ope
- n data licentie)
-URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
- et2026005698-2026-10-31/
-CATEGORIES:Buurt & straat
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:asign-ev-et2026005713-2026-10-31@mijn-publieke-agenda-voor-district.loc
- al
-DTSTAMP:20261201T044041Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Vermoedelijk een buurtfeest in de Dahliastraat
-LOCATION:Dahliastraat
-DESCRIPTION:Verkeersvrije zone in de Dahliastraat. Soort vermoed via de oms
- chrijving in het dossier\, wat vroeger op dezelfde plek gebeurde en het st
- udentencharter\; niet bevestigd. Een naam komt er pas als een besluit\, ee
- n kalender of de organisator hem noemt. Evenementendossier ET2026005713 va
- n de stad (A-Sign)\, laatst gewijzigd op 2 oktober 2026: aanvraag nog niet
-  goedgekeurd.\nWanneer: Geen uur in de bron.\nOp de publieke agenda: https
- ://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-et202600
- 5713-2026-10-31/\nEvenementen op straat (dossiers van de stad in A-Sign): 
- https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServ
- er/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis op
- en data licentie)
-URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
- et2026005713-2026-10-31/
-CATEGORIES:Buurt & straat
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:asign-ev-et2026005943-2026-11-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261121
 SUMMARY:Evenement in de Kammenstraat: parcours door 69 straten
@@ -139,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005960-2026-11-03@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261125
 SUMMARY:Evenement in de Grote Kauwenberg: parcours door 5 straten
@@ -167,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005676-2026-11-07@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Evenement op de Ossenmarkt: route van 3\,5 km
@@ -194,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006134-2026-11-07@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Evenement op de Kattendijkdok-Oostkaai: route van 6\,1 km
@@ -221,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006141-2026-11-12@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;TZID=Europe/Brussels:20261112T190000
 DTEND;TZID=Europe/Brussels:20261112T235900
 SUMMARY:100Y - NMBS
@@ -246,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005665-2026-11-15@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Evenement in de Floraliënlaan: parcours door 2 straten
@@ -272,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005298-2026-11-17@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Evenement in de Lange Sint-Annastraat: lus van 4\,8 km
@@ -300,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004615-2026-11-20@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Vermoedelijk een schoolactiviteit in de Belegstraat
@@ -324,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025006985-2026-11-21@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261214
 SUMMARY:Najaarsfoor Sint-Jansplein
@@ -349,7 +299,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006109-2026-11-28@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Evenement op het Koningin Astridplein: lus van 4\,0 km
@@ -376,7 +326,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005499-2026-11-29@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Evenement in de Beukenlaan: lus van 10\,1 km
@@ -401,7 +351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005928-2026-11-30@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Evenement op de Ernest Van Dijckkaai: verkeersvrije zone in 6 strat
@@ -428,39 +378,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:asign-ev-et2026006675-2026-12-02@mijn-publieke-agenda-voor-district.loc
- al
-DTSTAMP:20261201T044041Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Evenement in de Lange Lobroekstraat: lus van 500 m (aanvraag\, nog 
- niet goedgekeurd)
-LOCATION:Lange Lobroekstraat\, Pieter Densplein\, Twee Stierenstraat en 2 a
- ndere straten
-DESCRIPTION:Parcours door 4 straten: Lange Lobroekstraat\, Pieter Densplein
- \, Twee Stierenstraat en Vetten Osplein. Het dossier noemt geen naam\, en 
- geen besluit\, kalender\, nieuwsbericht of organisatoragenda die we nakijk
- en\, zegt met zekerheid welk evenement er die dag op die plek is. Komt er 
- een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging\, dan versc
- hijnt de naam hier vanzelf. Evenementendossier ET2026006675 van de stad (A
- -Sign)\, laatst gewijzigd op 26 november 2026: aanvraag nog niet goedgekeu
- rd.\nLet op: dit is een aanvraag die de stad nog niet goedkeurde. Wordt ze
-  geweigerd of afgelast\, dan verdwijnt ze uit je agenda.\nOp de publieke a
- genda: https://mijn-publieke-agenda-voor-district.onrender.com/event/asign
- -ev-et2026006675-2026-12-02/\nEvenementen op straat (dossiers van de stad 
- in A-Sign): https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/A
- Sign/MapServer/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaam
- se gratis open data licentie)
-URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
- et2026006675-2026-12-02/
-CATEGORIES:Buurt & straat
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:asign-ev-et2025006728-2026-12-04@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
 SUMMARY:Winterkermis Koningin Astridplein
@@ -485,7 +405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026000222-2026-12-04@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
 SUMMARY:Winter in Antwerpen
@@ -513,7 +433,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006201-2026-12-05@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Evenement in de Floraliënlaan: lus van 200 m
@@ -538,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006315-2026-12-05@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261228
 SUMMARY:Evenement op de Groenplaats: parcours door 59 straten (aanvraag\, n
@@ -568,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005821-2026-12-06@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Evenement in de Argentiniëlaan: parcours door 26 straten
@@ -595,7 +515,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006616-2026-12-06@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Evenement in de Zwedenstraat: parcours door 3 straten (aanvraag\, n
@@ -623,7 +543,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006174-2026-12-16@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270109
 SUMMARY:De Warmste Wijk 2026
@@ -648,7 +568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005988-2026-12-08@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;TZID=Europe/Brussels:20261208T120000
 DTEND;TZID=Europe/Brussels:20261208T140000
 SUMMARY:Vermoedelijk Kerst op UA CGB (Fabiant)
@@ -671,7 +591,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006044-2026-12-10@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Evenement in de Lamorinièrestraat: route van 900 m
@@ -698,7 +618,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006061-2026-12-10@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Evenement in de Belgiëlei: lus van 7\,9 km
@@ -725,37 +645,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006095-2026-12-10@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Evenement in de Lange Beeldekensstraat: route van 2\,5 km (aanvraag
- \, nog niet goedgekeurd)
-LOCATION:Lange Beeldekensstraat\, Boerhaavestraat\, Constitutiestraat en 15
-  andere straten
+SUMMARY:Warm Winters Wijkfeest
+LOCATION:Constitutiestraat\, Huybrechtsstraat\, Kerkstraat en 15 andere str
+ aten
 DESCRIPTION:Parcours door 17 straten: onder meer Boerhaavestraat\, Constitu
- tiestraat\, Huybrechtsstraat\, Kerkstraat. Het dossier noemt geen naam\, e
- n geen besluit\, kalender\, nieuwsbericht of organisatoragenda die we naki
- jken\, zegt met zekerheid welk evenement er die dag op die plek is. Komt e
- r een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging\, dan ver
- schijnt de naam hier vanzelf. Evenementendossier ET2026006095 van de stad 
+ tiestraat\, Huybrechtsstraat\, Kerkstraat. Organisatie: WIJKCOMITE WILLIBR
+ ORDUS vzw. Naam automatisch herkend via een besluit van de stad of het dis
+ trict (zelfde dag en straat). Evenementendossier ET2026006095 van de stad 
  (A-Sign)\, laatst gewijzigd op 5 november 2026: aanvraag nog niet goedgeke
- urd.\nLet op: dit is een aanvraag die de stad nog niet goedkeurde. Wordt z
- e geweigerd of afgelast\, dan verdwijnt ze uit je agenda.\nOp de publieke 
- agenda: https://mijn-publieke-agenda-voor-district.onrender.com/event/asig
- n-ev-et2026006095-2026-12-10/\nEvenementen op straat (dossiers van de stad
-  in A-Sign): https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/
- ASign/MapServer/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaa
- mse gratis open data licentie)
+ urd.\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/asign-ev-et2026006095-2026-12-10/\nEvenementen op straat 
+ (dossiers van de stad in A-Sign): https://geodata.antwerpen.be/arcgissql/r
+ est/services/P_ASign/ASign/MapServer/22\nEvenementen volgens besluiten van
+  stad en district (eBesluit): https://ebesluit.antwerpen.be/zittingen/25.0
+ 902.0730.8281/agendapunten/26.1116.5212.2300\nBron: district Antwerpen –
+  bron stad Antwerpen (Vlaamse gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2026006095-2026-12-10/
 CATEGORIES:Buurt & straat
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005967-2026-12-17@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Evenement op de Hanzestedenplaats: route van 2\,0 km (aanvraag\, no
@@ -785,7 +702,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004247-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Evenement op het Koningin Astridplein: route van 2\,1 km (aanvraag\
@@ -815,7 +732,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026004671-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Evenement in de Thonetlaan: verkeersvrije zone in 5 straten
@@ -843,7 +760,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005880-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Evenement in Grote Goddaard: route van 1\,9 km
@@ -870,7 +787,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006124-2026-12-19@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:10 minuten duisternis
@@ -892,9 +809,39 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:asign-ev-et2026006785-2026-12-26@mijn-publieke-agenda-voor-district.loc
+ al
+DTSTAMP:20261202T043014Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Evenement op het Koningin Astridplein: lus van 4\,0 km (aanvraag\, 
+ nog niet goedgekeurd)
+LOCATION:Koningin Astridplein\, Appelmansstraat\, Breydelstraat en 20 ander
+ e straten
+DESCRIPTION:Parcours door 23 straten: onder meer Appelmansstraat\, Breydels
+ traat\, De Keyserlei\, Eiermarkt. Het dossier noemt geen naam\, en geen be
+ sluit\, kalender\, nieuwsbericht of organisatoragenda die we nakijken\, ze
+ gt met zekerheid welk evenement er die dag op die plek is. Komt er een bes
+ luit (meestal 2 tot 6 weken vooraf) of een aankondiging\, dan verschijnt d
+ e naam hier vanzelf. Evenementendossier ET2026006785 van de stad (A-Sign)\
+ , laatst gewijzigd op 30 november 2026: aanvraag nog niet goedgekeurd.\nLe
+ t op: dit is een aanvraag die de stad nog niet goedkeurde. Wordt ze geweig
+ erd of afgelast\, dan verdwijnt ze uit je agenda.\nOp de publieke agenda: 
+ https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-et2
+ 026006785-2026-12-26/\nEvenementen op straat (dossiers van de stad in A-Si
+ gn): https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/Ma
+ pServer/22\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
+ et2026006785-2026-12-26/
+CATEGORIES:Buurt & straat
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asign-ev-et2026004301-2026-12-27@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Rendierfeesten 2026
@@ -919,10 +866,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025007265-2026-12-31@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Evenement op de Sint-Michielskaai: verkeersvrije zone in 59 straten
+  (aanvraag\, nog niet goedgekeurd)
 LOCATION:Sint-Michielskaai\, Arsenaalstraat\, Augustijnenstraat en 58 ander
  e straten
 DESCRIPTION:Verkeersvrije zone in 59 straten: onder meer Arsenaalstraat\, A
@@ -932,22 +880,23 @@ DESCRIPTION:Verkeersvrije zone in 59 straten: onder meer Arsenaalstraat\, A
  n besluit\, kalender\, nieuwsbericht of organisatoragenda die we nakijken\
  , zegt met zekerheid welk evenement er die dag op die plek is. Evenementen
  dossier ET2025007265 van de stad (A-Sign)\, laatst gewijzigd op 28 septemb
- er 2026: aanvraag goedgekeurd.\nOp de publieke agenda: https://mijn-publie
- ke-agenda-voor-district.onrender.com/event/asign-ev-et2025007265-2026-12-3
- 1/\nEvenementen op straat (dossiers van de stad in A-Sign): https://geodat
- a.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22\nBron: d
- istrict Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licent
- ie)
+ er 2026: aanvraag nog niet goedgekeurd.\nLet op: dit is een aanvraag die d
+ e stad nog niet goedkeurde. Wordt ze geweigerd of afgelast\, dan verdwijnt
+  ze uit je agenda.\nOp de publieke agenda: https://mijn-publieke-agenda-vo
+ or-district.onrender.com/event/asign-ev-et2025007265-2026-12-31/\nEvenemen
+ ten op straat (dossiers van de stad in A-Sign): https://geodata.antwerpen.
+ be/arcgissql/rest/services/P_ASign/ASign/MapServer/22\nBron: district Antw
+ erpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2025007265-2026-12-31/
 CATEGORIES:Buurt & straat
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005091-2026-12-31@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:NYE Vaag XL
@@ -956,7 +905,7 @@ DESCRIPTION:Evenement op donderdag 31 december 2026 en vrijdag 1 januari 20
  27. Opbouw vanaf dinsdag 29 december\, afbraak tot zaterdag 2 januari 2027
  . Organisatie: Soul bv. Naam automatisch herkend via een besluit van de st
  ad of het district (zelfde dag en straat). Evenementendossier ET2026005091
-  van de stad (A-Sign)\, laatst gewijzigd op 2 september 2026: aanvraag nog
+  van de stad (A-Sign)\, laatst gewijzigd op 30 november 2026: aanvraag nog
   niet goedgekeurd.\nOp de publieke agenda: https://mijn-publieke-agenda-vo
  or-district.onrender.com/event/asign-ev-et2026005091-2026-12-31/\nEvenemen
  ten op straat (dossiers van de stad in A-Sign): https://geodata.antwerpen.
@@ -973,10 +922,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2025007265-2027-01-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Evenement op de Sint-Michielskaai: verkeersvrije zone in 59 straten
+  (aanvraag\, nog niet goedgekeurd)
 LOCATION:Sint-Michielskaai\, Arsenaalstraat\, Augustijnenstraat en 58 ander
  e straten
 DESCRIPTION:Verkeersvrije zone in 59 straten: onder meer Arsenaalstraat\, A
@@ -986,22 +936,23 @@ DESCRIPTION:Verkeersvrije zone in 59 straten: onder meer Arsenaalstraat\, A
  n besluit\, kalender\, nieuwsbericht of organisatoragenda die we nakijken\
  , zegt met zekerheid welk evenement er die dag op die plek is. Evenementen
  dossier ET2025007265 van de stad (A-Sign)\, laatst gewijzigd op 28 septemb
- er 2026: aanvraag goedgekeurd.\nOp de publieke agenda: https://mijn-publie
- ke-agenda-voor-district.onrender.com/event/asign-ev-et2025007265-2027-01-0
- 1/\nEvenementen op straat (dossiers van de stad in A-Sign): https://geodat
- a.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22\nBron: d
- istrict Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licent
- ie)
+ er 2026: aanvraag nog niet goedgekeurd.\nLet op: dit is een aanvraag die d
+ e stad nog niet goedkeurde. Wordt ze geweigerd of afgelast\, dan verdwijnt
+  ze uit je agenda.\nOp de publieke agenda: https://mijn-publieke-agenda-vo
+ or-district.onrender.com/event/asign-ev-et2025007265-2027-01-01/\nEvenemen
+ ten op straat (dossiers van de stad in A-Sign): https://geodata.antwerpen.
+ be/arcgissql/rest/services/P_ASign/ASign/MapServer/22\nBron: district Antw
+ erpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2025007265-2027-01-01/
 CATEGORIES:Buurt & straat
-STATUS:CONFIRMED
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026005091-2027-01-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:NYE Vaag XL (aanvraag\, nog niet goedgekeurd)
@@ -1010,7 +961,7 @@ DESCRIPTION:Evenement op donderdag 31 december 2026 en vrijdag 1 januari 20
  27. Opbouw vanaf dinsdag 29 december\, afbraak tot zaterdag 2 januari 2027
  . Organisatie: Soul bv. Naam automatisch herkend via een besluit van de st
  ad of het district (zelfde dag en straat). Evenementendossier ET2026005091
-  van de stad (A-Sign)\, laatst gewijzigd op 2 september 2026: aanvraag nog
+  van de stad (A-Sign)\, laatst gewijzigd op 30 november 2026: aanvraag nog
   niet goedgekeurd.\nLet op: dit is een aanvraag die de stad nog niet goedk
  eurde. Wordt ze geweigerd of afgelast\, dan verdwijnt ze uit je agenda.\nO
  p de publieke agenda: https://mijn-publieke-agenda-voor-district.onrender.
@@ -1029,7 +980,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006605-2027-01-01@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Evenement in de Maria-Henriëttalei: route van 1\,5 km (aanvraag\, 
@@ -1059,7 +1010,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006274-2027-01-06@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Evenement in de Jan van Gentstraat: route van 550 m (aanvraag\, nog
@@ -1089,7 +1040,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006478-2027-01-09@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vermoedelijk een buurtfeest in de Montebellostraat (aanvraag\, nog 
@@ -1116,7 +1067,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006647-2027-01-09@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vermoedelijk een buurtfeest in de Dendermondestraat (aanvraag\, nog
@@ -1143,7 +1094,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006635-2027-01-11@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Evenement op het Sint-Catharinaplein: route van 700 m (aanvraag\, n
@@ -1173,7 +1124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006557-2027-01-16@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Vermoedelijk een buurtfeest in de Pol de Montstraat (aanvraag\, nog
@@ -1200,24 +1151,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026006646-2027-01-23@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Vermoedelijk een buurtfeest op het Multatuliplein (aanvraag\, nog n
  iet goedgekeurd)
-LOCATION:Multatuliplein
-DESCRIPTION:Verkeersvrije zone op het Multatuliplein. Soort vermoed via de 
- omschrijving in het dossier\, wat vroeger op dezelfde plek gebeurde en het
-  studentencharter\; niet bevestigd. Een naam komt er pas als een besluit\,
-  een kalender of de organisator hem noemt. Evenementendossier ET2026006646
-  van de stad (A-Sign)\, laatst gewijzigd op 25 november 2026: aanvraag nog
-  niet goedgekeurd.\nLet op: dit is een aanvraag die de stad nog niet goedk
- eurde. Wordt ze geweigerd of afgelast\, dan verdwijnt ze uit je agenda.\nO
- p de publieke agenda: https://mijn-publieke-agenda-voor-district.onrender.
- com/event/asign-ev-et2026006646-2027-01-23/\nEvenementen op straat (dossie
- rs van de stad in A-Sign): https://geodata.antwerpen.be/arcgissql/rest/ser
- vices/P_ASign/ASign/MapServer/22\nBron: district Antwerpen – bron stad A
- ntwerpen (Vlaamse gratis open data licentie)
+LOCATION:Multatuliplein\, Juul Persijnstraat en Prosper van Langendonckstra
+ at
+DESCRIPTION:Verkeersvrije zone in 3 straten: Juul Persijnstraat\, Multatuli
+ plein en Prosper van Langendonckstraat. Soort vermoed via de omschrijving 
+ in het dossier\, wat vroeger op dezelfde plek gebeurde en het studentencha
+ rter\; niet bevestigd. Een naam komt er pas als een besluit\, een kalender
+  of de organisator hem noemt. Evenementendossier ET2026006646 van de stad 
+ (A-Sign)\, laatst gewijzigd op 30 november 2026: aanvraag nog niet goedgek
+ eurd.\nLet op: dit is een aanvraag die de stad nog niet goedkeurde. Wordt 
+ ze geweigerd of afgelast\, dan verdwijnt ze uit je agenda.\nOp de publieke
+  agenda: https://mijn-publieke-agenda-voor-district.onrender.com/event/asi
+ gn-ev-et2026006646-2027-01-23/\nEvenementen op straat (dossiers van de sta
+ d in A-Sign): https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign
+ /ASign/MapServer/22\nBron: district Antwerpen – bron stad Antwerpen (Vla
+ amse gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2026006646-2027-01-23/
 CATEGORIES:Buurt & straat
@@ -1227,7 +1180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asign-ev-et2026003210-2027-01-30@mijn-publieke-agenda-voor-district.loc
  al
-DTSTAMP:20261201T044041Z
+DTSTAMP:20261202T043014Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Evenement op de Teniersplaats: lus van 1\,1 km (aanvraag\, nog niet
