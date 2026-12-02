@@ -1,9 +1,13 @@
 {
   "schemaVersion": 1,
   "uitleg": "Automatisch aangevuld bij de verversing (scripts/vul-huisnummers.mjs, lib/huisnummer-uit-bron.mjs): het adres van een plek die een activiteit zonder huisnummer noemt, uit de open data van stad Antwerpen op geodata.antwerpen.be (Gratis Open Data Licentie, bron stad Antwerpen), alleen als de bron precies één adres geeft. nagekeken: plekken waarvoor de bron geen eenduidig adres gaf. Niet met de hand aanpassen; een vast adres hoort in vaste-adressen.json.",
-  "bijgewerkt": "2026-11-19",
+  "bijgewerkt": "2026-12-02",
   "plekken": [],
   "nagekeken": [
+    {
+      "herken": "Kerkstraat",
+      "uitkomst": "niet_gevonden"
+    },
     {
       "herken": "Wekelijkse openbare veiling",
       "uitkomst": "niet_gevonden"

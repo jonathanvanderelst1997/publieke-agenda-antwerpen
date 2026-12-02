@@ -13,10 +13,10 @@
   ],
   "officialPublic": true,
   "method": "antwerpen.be page-content-by-uuid (publieke portaal-API)",
-  "retrievedAt": "2026-12-01T04:31:07.484Z",
+  "retrievedAt": "2026-12-02T04:20:53.535Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
-  "contentVersion": "brain|2026-12-01",
+  "contentVersion": "brain|2026-12-02",
   "items": [
     {
       "id": "district-kal-60388d09c17659b257fb49df-2026-12-13",
@@ -36,7 +36,7 @@
       "infoUrl": "https://oudebadhuis.antwerpen.be/winter-plein-plezier-26",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -56,7 +56,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -76,7 +76,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -96,7 +96,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -117,7 +117,7 @@
       "infoUrl": "https://nova.antwerpen.be/de-mantel",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -137,7 +137,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -157,7 +157,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     },
     {
@@ -177,7 +177,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-01T04:31:07.484Z",
+      "retrievedAt": "2026-12-02T04:20:53.535Z",
       "reviewRequired": false
     }
   ]

@@ -1,15 +1,103 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-01T04:40:41.644Z",
-  "van": "2026-11-25",
-  "tot": "2026-12-01",
+  "observedAt": "2026-12-02T04:30:14.186Z",
+  "van": "2026-11-26",
+  "tot": "2026-12-02",
   "bron": {
     "label": "Bron: GIPOD (Digitaal Vlaanderen)",
     "url": "https://metadata.vlaanderen.be/srv/api/records/2b4b3bb7-cadc-41a0-b5ae-796a84a20b52"
   },
-  "aantalNieuw": 330,
-  "aantalBegint": 259,
+  "aantalNieuw": 346,
+  "aantalBegint": 267,
   "nieuw": [
+    {
+      "id": "work:20240143",
+      "titel": "2000 Antwerpen Rodestraat 33 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 33"
+      ],
+      "begin": "2026-06-24T07:00:00Z",
+      "einde": "2026-12-08T12:48:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20240142",
+      "titel": "2000 Antwerpen Rodestraat 32 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 32"
+      ],
+      "begin": "2026-06-24T12:00:00Z",
+      "einde": "2026-12-08T12:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20240144",
+      "titel": "2000 Antwerpen Rodestraat 34 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 34"
+      ],
+      "begin": "2026-06-25T07:00:00Z",
+      "einde": "2026-12-08T16:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20240145",
+      "titel": "2000 Antwerpen Rodestraat 35 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 35"
+      ],
+      "begin": "2026-06-25T07:00:00Z",
+      "einde": "2026-12-09T19:12:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20240146",
+      "titel": "2000 Antwerpen Rodestraat 36 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 36"
+      ],
+      "begin": "2026-06-25T12:00:00Z",
+      "einde": "2026-12-09T12:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20240147",
+      "titel": "2000 Antwerpen Rodestraat 37 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 37"
+      ],
+      "begin": "2026-06-25T12:00:00Z",
+      "einde": "2026-12-08T16:12:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20256101",
+      "titel": "2000 Antwerpen Rodestraat 42 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 42"
+      ],
+      "begin": "2026-06-30T08:00:00Z",
+      "einde": "2026-12-09T13:06:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20256102",
+      "titel": "2000 Antwerpen Rodestraat 43 werken distributieleiding)",
+      "straten": [
+        "Rodestraat 43"
+      ],
+      "begin": "2026-06-30T10:54:00Z",
+      "einde": "2026-12-09T16:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
+    },
     {
       "id": "work:20897079",
       "titel": "Werk in openbaar domein – Harmoniestraat 55–132",
@@ -20,28 +108,6 @@
       "einde": "2027-12-23T18:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:19715393",
-      "titel": "2000 ANTWERPEN VERBONDSTRAAT - WERKEN AAN DRINKWATERLEIDING – Verbondstraat 59–107",
-      "straten": [
-        "Verbondstraat 59–107"
-      ],
-      "begin": "2026-11-24T00:00:00Z",
-      "einde": "2027-05-24T00:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21042134",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Essenstraat 7",
-      "straten": [
-        "Essenstraat 7"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:21053560",
@@ -55,61 +121,6 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:21042107",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Pothoekstraat 118",
-      "straten": [
-        "Pothoekstraat 118"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21042102",
-      "titel": "Nieuwe aansluiting op het gasnet – Schrijnwerkersstraat 15",
-      "straten": [
-        "Schrijnwerkersstraat 15"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21042253",
-      "titel": "Nieuwe aansluiting op het gasnet – Wandeldijk 17",
-      "straten": [
-        "Wandeldijk 17"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21007607",
-      "titel": "Werk in openbaar domein",
-      "straten": [
-        "Potgieterstraat"
-      ],
-      "begin": "2026-11-25T06:00:00Z",
-      "einde": "2026-12-21T16:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21059905",
-      "titel": "Telecomwerken (kabels of glasvezel) – Isabella Brantstraat 1",
-      "straten": [
-        "Isabella Brantstraat 1"
-      ],
-      "begin": "2026-11-25T23:00:00Z",
-      "einde": "2026-12-02T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-27"
-    },
-    {
       "id": "work:21059534",
       "titel": "Werken aan gas en elektriciteit",
       "straten": [],
@@ -117,28 +128,6 @@
       "einde": "2026-12-03T21:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:21048983",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Arthur Goemaerelei 37",
-      "straten": [
-        "Arthur Goemaerelei 37"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-26"
-    },
-    {
-      "id": "work:21048984",
-      "titel": "Nieuwe aansluiting op het gasnet – Arthur Goemaerelei 37",
-      "straten": [
-        "Arthur Goemaerelei 37"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-26"
     },
     {
       "id": "work:21054717",
@@ -185,26 +174,15 @@
       "eersteKeer": "2026-11-27"
     },
     {
-      "id": "work:20119082",
-      "titel": "2030 Antwerpen - (Antwerpen) - Singaporestraat - 99 - werken aan nutsleiding - 20m.",
+      "id": "work:21054560",
+      "titel": "2000 Antwerpen Eikenstraat 7 werken distributieleiding)",
       "straten": [
-        "Singaporestraat 99"
+        "Eikenstraat 7"
       ],
-      "begin": "2026-11-26T06:00:00Z",
-      "einde": "2028-05-26T15:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21065277",
-      "titel": "Telecomwerken (kabels of glasvezel) – Anselmostraat 31",
-      "straten": [
-        "Anselmostraat 31"
-      ],
-      "begin": "2026-11-26T23:00:00Z",
-      "einde": "2026-12-03T23:00:00Z",
+      "begin": "2026-11-26T14:00:00Z",
+      "einde": "2026-12-02T16:00:00Z",
       "status": "In uitvoering",
-      "eersteKeer": "2026-11-28"
+      "eersteKeer": "2026-11-27"
     },
     {
       "id": "work:18702440",
@@ -273,39 +251,6 @@
       "eersteKeer": "2026-11-27"
     },
     {
-      "id": "work:21055237",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 37",
-      "straten": [
-        "Hockeystraat 37"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:21055238",
-      "titel": "Nieuwe aansluiting op het gasnet – Hockeystraat 37",
-      "straten": [
-        "Hockeystraat 37"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:21055239",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 41",
-      "straten": [
-        "Hockeystraat 41"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-27"
-    },
-    {
       "id": "work:21041005",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Jacob Jordaensstraat 56",
       "straten": [
@@ -326,17 +271,6 @@
       "einde": "2026-12-03T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:21066140",
-      "titel": "Werken aan gas en elektriciteit – Van Putlei 43",
-      "straten": [
-        "Van Putlei 43"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-28"
     },
     {
       "id": "work:21065121",
@@ -383,28 +317,6 @@
       "eersteKeer": "2026-11-28"
     },
     {
-      "id": "work:21040894",
-      "titel": "Nieuwe aansluiting op het gasnet – Van Schoonhovenstraat 72",
-      "straten": [
-        "Van Schoonhovenstraat 72"
-      ],
-      "begin": "2026-11-28T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21040895",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Van Schoonhovenstraat 72",
-      "straten": [
-        "Van Schoonhovenstraat 72"
-      ],
-      "begin": "2026-11-28T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
       "id": "work:21049005",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Dambruggestraat 334",
       "straten": [
@@ -414,28 +326,6 @@
       "einde": "2026-12-05T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-26"
-    },
-    {
-      "id": "work:21068990",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Duboisstraat 63",
-      "straten": [
-        "Duboisstraat 63"
-      ],
-      "begin": "2026-11-29T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-29"
-    },
-    {
-      "id": "work:21068991",
-      "titel": "Nieuwe aansluiting op het gasnet – Duboisstraat 63",
-      "straten": [
-        "Duboisstraat 63"
-      ],
-      "begin": "2026-11-29T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-29"
     },
     {
       "id": "work:21063489",
@@ -548,336 +438,6 @@
       "eersteKeer": "2026-11-30"
     },
     {
-      "id": "work:21047508",
-      "titel": "Nutswerken met een hoogtewerker – Abdijstraat 240",
-      "straten": [
-        "Abdijstraat 240"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047570",
-      "titel": "Nutswerken met een hoogtewerker – August Michielsstraat 14",
-      "straten": [
-        "August Michielsstraat 14"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047582",
-      "titel": "Nutswerken met een hoogtewerker – Bisschopstraat 14",
-      "straten": [
-        "Bisschopstraat 14"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047526",
-      "titel": "Nutswerken met een hoogtewerker – Blindestraat 12",
-      "straten": [
-        "Blindestraat 12"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047579",
-      "titel": "Nutswerken met een hoogtewerker – Breydelstraat 26",
-      "straten": [
-        "Breydelstraat 26"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047449",
-      "titel": "Nutswerken met een hoogtewerker – Cuylitsstraat 14",
-      "straten": [
-        "Cuylitsstraat 14"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047454",
-      "titel": "Nutswerken met een hoogtewerker – De Pretstraat 45",
-      "straten": [
-        "De Pretstraat 45"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047376",
-      "titel": "Nutswerken met een hoogtewerker – Grotebeerstraat 72",
-      "straten": [
-        "Grotebeerstraat 72"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047420",
-      "titel": "Nieuwe aansluiting op het telecomnet – Gustaaf Wappersstraat 1",
-      "straten": [
-        "Gustaaf Wappersstraat 1"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047576",
-      "titel": "Nutswerken met een hoogtewerker – Henri Evenepoelstraat 6",
-      "straten": [
-        "Henri Evenepoelstraat 6"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047556",
-      "titel": "Nutswerken met een hoogtewerker – Jef Lambeauxstraat 6",
-      "straten": [
-        "Jef Lambeauxstraat 6"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047472",
-      "titel": "Nutswerken met een hoogtewerker – Karel Rogierstraat 1",
-      "straten": [
-        "Karel Rogierstraat 1"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047533",
-      "titel": "Nutswerken met een hoogtewerker – Leopoldstraat 20",
-      "straten": [
-        "Leopoldstraat 20"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047552",
-      "titel": "Nutswerken met een hoogtewerker – Leopoldstraat 20",
-      "straten": [
-        "Leopoldstraat 20"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047457",
-      "titel": "Nutswerken met een hoogtewerker – Offerandestraat 94",
-      "straten": [
-        "Offerandestraat 94"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047527",
-      "titel": "Nutswerken met een hoogtewerker – Olijftakstraat 25",
-      "straten": [
-        "Olijftakstraat 25"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047573",
-      "titel": "Nutswerken met een hoogtewerker – Oranjestraat 54",
-      "straten": [
-        "Oranjestraat 54"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047557",
-      "titel": "Nutswerken met een hoogtewerker – Oudemansstraat 6",
-      "straten": [
-        "Oudemansstraat 6"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047574",
-      "titel": "Nutswerken met een hoogtewerker – Paardenmarkt 1",
-      "straten": [
-        "Paardenmarkt 1"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047542",
-      "titel": "Nutswerken met een hoogtewerker – Politeshofstraat 46",
-      "straten": [
-        "Politeshofstraat 46"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047575",
-      "titel": "Nutswerken met een hoogtewerker – Provinciestraat 105",
-      "straten": [
-        "Provinciestraat 105"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047528",
-      "titel": "Nutswerken met een hoogtewerker – Rudolfstraat 48",
-      "straten": [
-        "Rudolfstraat 48"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047565",
-      "titel": "Nutswerken met een hoogtewerker – Sint-Laureisstraat 138",
-      "straten": [
-        "Sint-Laureisstraat 138"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047532",
-      "titel": "Nutswerken met een hoogtewerker – Sint-Paulusplaats 24",
-      "straten": [
-        "Sint-Paulusplaats 24"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047561",
-      "titel": "Nutswerken met een hoogtewerker – Stadswaag 20",
-      "straten": [
-        "Stadswaag 20"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047545",
-      "titel": "Nutswerken met een hoogtewerker – Suikerrui 14",
-      "straten": [
-        "Suikerrui 14"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047534",
-      "titel": "Nutswerken met een hoogtewerker – Tolstraat 68",
-      "straten": [
-        "Tolstraat 68"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047536",
-      "titel": "Nutswerken met een hoogtewerker – Van Breestraat 19",
-      "straten": [
-        "Van Breestraat 19"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047523",
-      "titel": "Nutswerken met een hoogtewerker – VIIde-Olympiadelaan 20",
-      "straten": [
-        "VIIde-Olympiadelaan 20"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:21047577",
-      "titel": "Nutswerken met een hoogtewerker – Zandvlietstraat 58",
-      "straten": [
-        "Zandvlietstraat 58"
-      ],
-      "begin": "2026-11-29T23:00:00Z",
-      "einde": "2026-12-06T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
-    },
-    {
       "id": "work:20946736",
       "titel": "Nieuwe aansluiting op het telecomnet – Lange Beeldekensstraat 159–163",
       "straten": [
@@ -931,6 +491,17 @@
       "einde": "2027-01-30T16:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-28"
+    },
+    {
+      "id": "work:20875159",
+      "titel": "Werk in openbaar domein",
+      "straten": [
+        "Meistraat"
+      ],
+      "begin": "2026-11-30T08:00:00Z",
+      "einde": "2026-12-02T14:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-27"
     },
     {
       "id": "work:20860202",
@@ -1081,17 +652,6 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:21053804",
-      "titel": "Nutswerken met een hoogtewerker – Jan Van Rijswijcklaan 118",
-      "straten": [
-        "Jan Van Rijswijcklaan 118"
-      ],
-      "begin": "2026-11-30T23:00:00Z",
-      "einde": "2026-12-07T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-26"
-    },
-    {
       "id": "work:21053906",
       "titel": "Nieuwe aansluiting op het telecomnet – Lange Gasthuisstraat 9",
       "straten": [
@@ -1191,17 +751,6 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:21053993",
-      "titel": "Nutswerken met een hoogtewerker – Tentoonstellingslaan 11",
-      "straten": [
-        "Tentoonstellingslaan 11"
-      ],
-      "begin": "2026-11-30T23:00:00Z",
-      "einde": "2026-12-07T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-26"
-    },
-    {
       "id": "work:21053976",
       "titel": "Nutswerken met een hoogtewerker – Van Halmalestraat 12",
       "straten": [
@@ -1246,28 +795,6 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:20847504",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Beatrijslaan 96",
-      "straten": [
-        "Beatrijslaan 96"
-      ],
-      "begin": "2026-12-01T01:00:00Z",
-      "einde": "2026-12-08T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:20025258",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Leysstraat 6",
-      "straten": [
-        "Leysstraat 6"
-      ],
-      "begin": "2026-12-01T01:00:00Z",
-      "einde": "2026-12-06T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-29"
-    },
-    {
       "id": "work:20770601",
       "titel": "2020 Antwerpen - (Antwerpen) - Beschavingstraat - 20 - werken aan nutsleiding - 239m.",
       "straten": [
@@ -1279,26 +806,15 @@
       "eersteKeer": "2026-11-27"
     },
     {
-      "id": "work:21067479",
-      "titel": "2060 Antwerpen Carnotstraat 64 werken distributieleiding)",
+      "id": "work:21077399",
+      "titel": "2000 Antwerpen Schoytestraat 63 werken distributieleiding)",
       "straten": [
-        "Carnotstraat 64"
+        "Schoytestraat 63"
       ],
-      "begin": "2026-12-01T08:00:00Z",
-      "einde": "2026-12-01T12:30:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-28"
-    },
-    {
-      "id": "work:20974839",
-      "titel": "Werk in openbaar domein",
-      "straten": [
-        "Sint-Michielskaai"
-      ],
-      "begin": "2026-12-01T08:00:00Z",
-      "einde": "2026-12-01T14:00:00Z",
+      "begin": "2026-12-01T11:00:00Z",
+      "einde": "2026-12-01T21:00:00Z",
       "status": "In uitvoering",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:21061769",
@@ -1308,7 +824,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1319,7 +835,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1330,7 +846,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1341,7 +857,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1352,7 +868,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1363,7 +879,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1374,7 +890,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1385,7 +901,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1396,7 +912,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1407,7 +923,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1418,7 +934,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1429,7 +945,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1440,7 +956,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1451,7 +967,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1462,7 +978,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1473,7 +989,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1484,7 +1000,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1495,7 +1011,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1506,7 +1022,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1517,7 +1033,7 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
     },
     {
@@ -1528,8 +1044,63 @@
       ],
       "begin": "2026-12-01T23:00:00Z",
       "einde": "2026-12-08T23:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-11-27"
+    },
+    {
+      "id": "work:21022761",
+      "titel": "Nieuwe aansluiting op het telecomnet – Twee Netenstraat",
+      "straten": [
+        "Twee Netenstraat"
+      ],
+      "begin": "2026-12-02T00:00:00Z",
+      "einde": "2026-12-18T00:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21077741",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Albertstraat 10",
+      "straten": [
+        "Albertstraat 10"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21077742",
+      "titel": "Nieuwe aansluiting op het gasnet – Albertstraat 10",
+      "straten": [
+        "Albertstraat 10"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21048983",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Arthur Goemaerelei 37",
+      "straten": [
+        "Arthur Goemaerelei 37"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-26"
+    },
+    {
+      "id": "work:21048984",
+      "titel": "Nieuwe aansluiting op het gasnet – Arthur Goemaerelei 37",
+      "straten": [
+        "Arthur Goemaerelei 37"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-26"
     },
     {
       "id": "work:21055166",
@@ -1563,6 +1134,28 @@
       "einde": "2026-12-09T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-26"
+    },
+    {
+      "id": "work:21068990",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Duboisstraat 63",
+      "straten": [
+        "Duboisstraat 63"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-29"
+    },
+    {
+      "id": "work:21068991",
+      "titel": "Nieuwe aansluiting op het gasnet – Duboisstraat 63",
+      "straten": [
+        "Duboisstraat 63"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-29"
     },
     {
       "id": "work:21068992",
@@ -1631,6 +1224,105 @@
       "eersteKeer": "2026-11-27"
     },
     {
+      "id": "work:21055237",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 37",
+      "straten": [
+        "Hockeystraat 37"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-27"
+    },
+    {
+      "id": "work:21055238",
+      "titel": "Nieuwe aansluiting op het gasnet – Hockeystraat 37",
+      "straten": [
+        "Hockeystraat 37"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-27"
+    },
+    {
+      "id": "work:21055239",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 41",
+      "straten": [
+        "Hockeystraat 41"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-27"
+    },
+    {
+      "id": "work:21077848",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 43",
+      "straten": [
+        "Hockeystraat 43"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21077850",
+      "titel": "Nieuwe aansluiting op het gasnet – Hockeystraat 43",
+      "straten": [
+        "Hockeystraat 43"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21048746",
+      "titel": "Nieuwe aansluiting op het gasnet – Korte Beeldekensstraat 4",
+      "straten": [
+        "Korte Beeldekensstraat 4"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-29"
+    },
+    {
+      "id": "work:21078050",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Lange Van Bloerstraat 62",
+      "straten": [
+        "Lange Van Bloerstraat 62"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21078051",
+      "titel": "Nieuwe aansluiting op het gasnet – Lange Van Bloerstraat 62",
+      "straten": [
+        "Lange Van Bloerstraat 62"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21011516",
+      "titel": "Nieuwe aansluiting op het gasnet – Pyckestraat 48",
+      "straten": [
+        "Pyckestraat 48"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:20599441",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Schildersstraat 27",
       "straten": [
@@ -1640,17 +1332,6 @@
       "einde": "2026-12-09T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-26"
-    },
-    {
-      "id": "work:20029367",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Stadionstraat 44",
-      "straten": [
-        "Stadionstraat 44"
-      ],
-      "begin": "2026-12-02T01:00:00Z",
-      "einde": "2026-12-07T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20971955",
@@ -1675,15 +1356,13 @@
       "eersteKeer": "2026-11-27"
     },
     {
-      "id": "work:20981018",
-      "titel": "2018 Antwerpen - (Antwerpen) - Schulstraat - 50 - werken aan nutsleiding - 8m.",
-      "straten": [
-        "Schulstraat 50"
-      ],
+      "id": "work:21035789",
+      "titel": "Werk in openbaar domein",
+      "straten": [],
       "begin": "2026-12-02T06:00:00Z",
-      "einde": "2026-12-11T16:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "einde": "2027-04-02T15:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:21069340",
@@ -1917,6 +1596,28 @@
       "eersteKeer": "2026-11-29"
     },
     {
+      "id": "work:20703956",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Braziliëstraat 15",
+      "straten": [
+        "Braziliëstraat 15"
+      ],
+      "begin": "2026-12-03T01:00:00Z",
+      "einde": "2026-12-10T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20703978",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Ceulemansstraat 40",
+      "straten": [
+        "Ceulemansstraat 40"
+      ],
+      "begin": "2026-12-03T01:00:00Z",
+      "einde": "2026-12-10T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:21055229",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 19",
       "straten": [
@@ -1950,26 +1651,15 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:21041010",
-      "titel": "Nieuwe aansluiting op het gasnet – Ryckmansstraat 6",
+      "id": "work:20025258",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Leysstraat 6",
       "straten": [
-        "Ryckmansstraat 6"
+        "Leysstraat 6"
       ],
       "begin": "2026-12-03T01:00:00Z",
-      "einde": "2026-12-10T21:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:20985271",
-      "titel": "Inname – Plantin en Moretuslei",
-      "straten": [
-        "Plantin en Moretuslei"
-      ],
-      "begin": "2026-12-03T07:00:00Z",
-      "einde": "2026-12-03T11:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-11-29"
     },
     {
       "id": "work:21069610",
@@ -2036,6 +1726,17 @@
       "einde": "2026-12-10T23:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-29"
+    },
+    {
+      "id": "work:21053804",
+      "titel": "Nutswerken met een hoogtewerker – Jan Van Rijswijcklaan 118",
+      "straten": [
+        "Jan Van Rijswijcklaan 118"
+      ],
+      "begin": "2026-12-03T23:00:00Z",
+      "einde": "2026-12-07T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-26"
     },
     {
       "id": "work:21069612",
@@ -2214,6 +1915,28 @@
       "eersteKeer": "2026-11-29"
     },
     {
+      "id": "work:20729107",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – De Bosschaertstraat 72",
+      "straten": [
+        "De Bosschaertstraat 72"
+      ],
+      "begin": "2026-12-04T01:00:00Z",
+      "einde": "2026-12-11T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20729144",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Dijlestraat 16",
+      "straten": [
+        "Dijlestraat 16"
+      ],
+      "begin": "2026-12-04T01:00:00Z",
+      "einde": "2026-12-11T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:21055240",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Hockeystraat 47",
       "straten": [
@@ -2234,17 +1957,6 @@
       "einde": "2026-12-11T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-27"
-    },
-    {
-      "id": "work:21048746",
-      "titel": "Nieuwe aansluiting op het gasnet – Korte Beeldekensstraat 4",
-      "straten": [
-        "Korte Beeldekensstraat 4"
-      ],
-      "begin": "2026-12-04T01:00:00Z",
-      "einde": "2026-12-11T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-29"
     },
     {
       "id": "work:21048803",
@@ -2269,6 +1981,138 @@
       "eersteKeer": "2026-11-26"
     },
     {
+      "id": "work:21084273",
+      "titel": "Nutswerken met een hoogtewerker – Alfred Coolsstraat 35",
+      "straten": [
+        "Alfred Coolsstraat 35"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084317",
+      "titel": "Nutswerken met een hoogtewerker – Belgiëlei 131",
+      "straten": [
+        "Belgiëlei 131"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084091",
+      "titel": "Nieuwe aansluiting op het telecomnet – Bouwmeestersstraat 1",
+      "straten": [
+        "Bouwmeestersstraat 1"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084267",
+      "titel": "Nutswerken met een hoogtewerker – Constitutiestraat 85",
+      "straten": [
+        "Constitutiestraat 85"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084306",
+      "titel": "Nutswerken met een hoogtewerker – Emiel Banningstraat 20",
+      "straten": [
+        "Emiel Banningstraat 20"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084288",
+      "titel": "Nutswerken met een hoogtewerker – Essenstraat 35",
+      "straten": [
+        "Essenstraat 35"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084310",
+      "titel": "Nutswerken met een hoogtewerker – Geuzenstraat 32",
+      "straten": [
+        "Geuzenstraat 32"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084312",
+      "titel": "Nutswerken met een hoogtewerker – Goudbloemstraat 7",
+      "straten": [
+        "Goudbloemstraat 7"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084316",
+      "titel": "Nutswerken met een hoogtewerker – Haringrodestraat 2",
+      "straten": [
+        "Haringrodestraat 2"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084250",
+      "titel": "Nutswerken met een hoogtewerker – Isabellalei 142",
+      "straten": [
+        "Isabellalei 142"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084251",
+      "titel": "Nutswerken met een hoogtewerker – Jacob Jordaensstraat 32",
+      "straten": [
+        "Jacob Jordaensstraat 32"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084221",
+      "titel": "Nutswerken met een hoogtewerker – Kempischdok-Westkaai 32",
+      "straten": [
+        "Kempischdok-Westkaai 32"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:20739626",
       "titel": "Nieuwe aansluiting op het telecomnet – Koningin Astridplein 43",
       "straten": [
@@ -2280,15 +2124,136 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:21047531",
-      "titel": "Nutswerken met een hoogtewerker – Sint-Jozefstraat 8",
+      "id": "work:21084292",
+      "titel": "Nutswerken met een hoogtewerker – Kromme-Elleboogstraat 7",
       "straten": [
-        "Sint-Jozefstraat 8"
+        "Kromme-Elleboogstraat 7"
       ],
       "begin": "2026-12-06T23:00:00Z",
-      "einde": "2026-12-07T11:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084249",
+      "titel": "Nutswerken met een hoogtewerker – Kruikstraat 10",
+      "straten": [
+        "Kruikstraat 10"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084294",
+      "titel": "Nutswerken met een hoogtewerker – Lange Van Sterbeeckstraat 14",
+      "straten": [
+        "Lange Van Sterbeeckstraat 14"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084114",
+      "titel": "Nutswerken met een hoogtewerker – Lange Winkelhaakstraat 16",
+      "straten": [
+        "Lange Winkelhaakstraat 16"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084274",
+      "titel": "Nutswerken met een hoogtewerker – Marnixstraat 18",
+      "straten": [
+        "Marnixstraat 18"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084263",
+      "titel": "Nutswerken met een hoogtewerker – Mercatorstraat 8",
+      "straten": [
+        "Mercatorstraat 8"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084289",
+      "titel": "Nutswerken met een hoogtewerker – Nationalestraat 110",
+      "straten": [
+        "Nationalestraat 110"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084299",
+      "titel": "Nutswerken met een hoogtewerker – Schermersstraat 29",
+      "straten": [
+        "Schermersstraat 29"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084296",
+      "titel": "Nutswerken met een hoogtewerker – Sint-Bernardsesteenweg 338",
+      "straten": [
+        "Sint-Bernardsesteenweg 338"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084304",
+      "titel": "Nutswerken met een hoogtewerker – Sint-Laureisstraat 10",
+      "straten": [
+        "Sint-Laureisstraat 10"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084275",
+      "titel": "Nutswerken met een hoogtewerker – Volhardingstraat 124",
+      "straten": [
+        "Volhardingstraat 124"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21084326",
+      "titel": "Nutswerken met een hoogtewerker – Willem Eekelersstraat 10",
+      "straten": [
+        "Willem Eekelersstraat 10"
+      ],
+      "begin": "2026-12-06T23:00:00Z",
+      "einde": "2026-12-13T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:21055227",
@@ -2406,8 +2371,8 @@
       "straten": [
         "Amand De Lattinlaan 40"
       ],
-      "begin": "2026-12-08T08:12:00Z",
-      "einde": "2026-12-08T16:42:00Z",
+      "begin": "2026-12-08T08:00:00Z",
+      "einde": "2026-12-08T16:12:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-12-01"
     },
@@ -2423,39 +2388,6 @@
       "eersteKeer": "2026-11-29"
     },
     {
-      "id": "work:17222078",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Houtdok-Noordkaai 10",
-      "straten": [
-        "Houtdok-Noordkaai 10"
-      ],
-      "begin": "2026-12-10T01:00:00Z",
-      "einde": "2026-12-17T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:17237636",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Houtdok-Noordkaai 10",
-      "straten": [
-        "Houtdok-Noordkaai 10"
-      ],
-      "begin": "2026-12-10T01:00:00Z",
-      "einde": "2026-12-17T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:17419366",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Houtdok-Noordkaai 12",
-      "straten": [
-        "Houtdok-Noordkaai 12"
-      ],
-      "begin": "2026-12-10T01:00:00Z",
-      "einde": "2026-12-17T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
       "id": "work:20290800",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Pierenbergstraat 36",
       "straten": [
@@ -2465,17 +2397,6 @@
       "einde": "2026-12-17T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-29"
-    },
-    {
-      "id": "work:20993380",
-      "titel": "Inname – Lange Gasthuisstraat",
-      "straten": [
-        "Lange Gasthuisstraat"
-      ],
-      "begin": "2026-12-10T06:00:00Z",
-      "einde": "2026-12-10T14:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20645523",
@@ -2564,15 +2485,15 @@
       "eersteKeer": "2026-11-29"
     },
     {
-      "id": "work:21005821",
-      "titel": "Werk in openbaar domein – Ambtmanstraat",
+      "id": "work:21053993",
+      "titel": "Nutswerken met een hoogtewerker – Tentoonstellingslaan 11",
       "straten": [
-        "Ambtmanstraat"
+        "Tentoonstellingslaan 11"
       ],
-      "begin": "2026-12-15T06:00:00Z",
-      "einde": "2026-12-18T16:00:00Z",
+      "begin": "2026-12-15T23:00:00Z",
+      "einde": "2026-12-22T23:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-12-01"
+      "eersteKeer": "2026-11-26"
     },
     {
       "id": "work:21072613",
@@ -2641,24 +2562,13 @@
       "eersteKeer": "2026-11-28"
     },
     {
-      "id": "work:21015708",
+      "id": "work:21030561",
       "titel": "Werk in openbaar domein",
       "straten": [],
       "begin": "2026-12-18T06:00:00Z",
-      "einde": "2026-12-18T16:00:00Z",
+      "einde": "2026-12-30T16:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:20999864",
-      "titel": "Inname – Carnotstraat",
-      "straten": [
-        "Carnotstraat"
-      ],
-      "begin": "2026-12-19T08:00:00Z",
-      "einde": "2026-12-19T11:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:21018362",
@@ -2681,6 +2591,17 @@
       "einde": "2026-12-28T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-29"
+    },
+    {
+      "id": "work:21018172",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Vlaamsekaai 92",
+      "straten": [
+        "Vlaamsekaai 92"
+      ],
+      "begin": "2026-12-24T01:00:00Z",
+      "einde": "2026-12-31T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:20963744",
@@ -3057,17 +2978,6 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:20527287",
-      "titel": "2018 ANTWERPEN STIERSTRAAT E Klantaansluiting, LV uitbreiding net (lengte: 52m) – Stierstraat 27–35",
-      "straten": [
-        "Stierstraat 27–35"
-      ],
-      "begin": "2027-01-04T23:01:00Z",
-      "einde": "2027-01-05T22:59:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
       "id": "work:20776757",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Jozef De Bomstraat 26",
       "straten": [
@@ -3200,17 +3110,6 @@
       "eersteKeer": "2026-11-26"
     },
     {
-      "id": "work:20831229",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Robert Molsstraat 17",
-      "straten": [
-        "Robert Molsstraat 17"
-      ],
-      "begin": "2027-01-07T01:00:00Z",
-      "einde": "2027-01-14T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
       "id": "work:20029368",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Vijfkampstraat 30",
       "straten": [
@@ -3233,6 +3132,28 @@
       "eersteKeer": "2026-11-26"
     },
     {
+      "id": "work:21080542",
+      "titel": "A112 - Onderhoud - Jan De Vostunnel 2027 - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2027-01-11T19:00:00Z",
+      "einde": "2027-01-12T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21080546",
+      "titel": "A112 - Onderhoud - Jan De Vostunnel 2027 - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2027-01-12T19:00:00Z",
+      "einde": "2027-01-13T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:20591608",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – De Bosschaertstraat 232",
       "straten": [
@@ -3242,6 +3163,24 @@
       "einde": "2027-01-20T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-27"
+    },
+    {
+      "id": "work:21082424",
+      "titel": "A12 - Onderhoud - Bevrijdingstunnel 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-01-13T19:00:00Z",
+      "einde": "2027-01-14T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21082428",
+      "titel": "A12 - Onderhoud - Bevrijdingstunnel 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-01-13T19:00:00Z",
+      "einde": "2027-01-14T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:20386599",
@@ -3266,6 +3205,39 @@
       "eersteKeer": "2026-11-26"
     },
     {
+      "id": "work:20970698",
+      "titel": "Werk in openbaar domein",
+      "straten": [
+        "Amerikalei"
+      ],
+      "begin": "2027-01-14T20:00:00Z",
+      "einde": "2027-10-15T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083488",
+      "titel": "A112 - Bolivartunnel - Regulier onderhoud 2027 - Antwerpen",
+      "straten": [
+        "Bolivartunnel"
+      ],
+      "begin": "2027-01-14T20:00:00Z",
+      "einde": "2027-01-15T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083498",
+      "titel": "A112 - Bolivartunnel - Regulier onderhoud 2027 - Antwerpen",
+      "straten": [
+        "Bolivartunnel"
+      ],
+      "begin": "2027-01-14T20:00:00Z",
+      "einde": "2027-01-15T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:21052486",
       "titel": "Werk in openbaar domein",
       "straten": [],
@@ -3273,28 +3245,6 @@
       "einde": "2027-02-26T16:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-12-01"
-    },
-    {
-      "id": "work:20974520",
-      "titel": "Werk in openbaar domein – Arenbergstraat 30",
-      "straten": [
-        "Arenbergstraat 30"
-      ],
-      "begin": "2027-01-18T08:00:00Z",
-      "einde": "2027-01-18T14:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
-    },
-    {
-      "id": "work:20906434",
-      "titel": "2060 ANTWERPEN KORTE DIJKSTRAAT E, HV uitbreiding net (lengte: 3m) – Korte Dijkstraat 23",
-      "straten": [
-        "Korte Dijkstraat 23"
-      ],
-      "begin": "2027-01-18T23:01:00Z",
-      "einde": "2027-01-19T22:59:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:21036686",
@@ -3341,6 +3291,73 @@
       "eersteKeer": "2026-11-28"
     },
     {
+      "id": "work:20970742",
+      "titel": "Werk in openbaar domein",
+      "straten": [],
+      "begin": "2027-01-25T19:00:00Z",
+      "einde": "2027-09-29T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20970781",
+      "titel": "Werk in openbaar domein",
+      "straten": [],
+      "begin": "2027-01-25T19:00:00Z",
+      "einde": "2027-09-29T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083328",
+      "titel": "Tunnels Nationale Bank - Periodieke Onderhoud 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-01-25T19:00:00Z",
+      "einde": "2027-01-27T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083330",
+      "titel": "Tunnels Nationale Bank - Periodieke Onderhoud 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-01-25T19:00:00Z",
+      "einde": "2027-01-27T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083340",
+      "titel": "Tunnels Nationale Bank - Periodieke Onderhoud 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-01-25T19:00:00Z",
+      "einde": "2027-01-27T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20970823",
+      "titel": "Werk in openbaar domein",
+      "straten": [
+        "Lange Gasthuisstraat"
+      ],
+      "begin": "2027-01-25T19:00:00Z",
+      "einde": "2027-09-29T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20971045",
+      "titel": "Werk in openbaar domein",
+      "straten": [
+        "Halewijnlaan"
+      ],
+      "begin": "2027-01-27T19:00:00Z",
+      "einde": "2027-10-29T03:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
       "id": "work:21011482",
       "titel": "Nieuwe aansluiting op het gasnet – Mechelseplein 6",
       "straten": [
@@ -3374,13 +3391,15 @@
       "eersteKeer": "2026-11-27"
     },
     {
-      "id": "work:21046131",
-      "titel": "A12 - Brandleiding- Bevrijdingstunnel 2026 - Antwerpen",
-      "straten": [],
-      "begin": "2027-02-05T19:00:00Z",
-      "einde": "2027-02-08T05:00:00Z",
+      "id": "work:20968837",
+      "titel": "Werk in openbaar domein",
+      "straten": [
+        "Prinsstraat"
+      ],
+      "begin": "2027-02-01T06:00:00Z",
+      "einde": "2027-05-28T15:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:20699041",
@@ -3416,26 +3435,128 @@
       "eersteKeer": "2026-12-01"
     },
     {
-      "id": "work:20809920",
-      "titel": "2020 ANTWERPEN RIK SCHAEFELSSTRAAT E, Initiatief Regio (lengte: 60m)",
+      "id": "work:21080533",
+      "titel": "A112 - Onderhoud - Jan De Vostunnel 2027 - Antwerpen",
       "straten": [
-        "Rik Schaefelsstraat"
+        "Jan De Voslei"
       ],
-      "begin": "2027-02-28T23:01:00Z",
-      "einde": "2027-03-02T22:59:00Z",
+      "begin": "2027-03-08T19:00:00Z",
+      "einde": "2027-03-09T05:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-12-02"
     },
     {
-      "id": "work:20670110",
-      "titel": "2050 ANTWERPEN HALEWIJNLAAN OV, Gemeente overgenomen (Verledding) (lengte: 1249m)",
+      "id": "work:21080553",
+      "titel": "A112 - Onderhoud - Jan De Vostunnel 2027 - Antwerpen",
       "straten": [
-        "Halewijnlaan"
+        "Jan De Voslei"
       ],
-      "begin": "2027-04-07T22:01:00Z",
-      "einde": "2027-04-30T21:59:00Z",
+      "begin": "2027-03-09T19:00:00Z",
+      "einde": "2027-03-10T05:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-25"
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21082434",
+      "titel": "A12 - Onderhoud - Bevrijdingstunnel 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-03-10T19:00:00Z",
+      "einde": "2027-03-11T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21082438",
+      "titel": "A12 - Onderhoud - Bevrijdingstunnel 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-03-10T19:00:00Z",
+      "einde": "2027-03-11T05:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:19608747",
+      "titel": "2000 Antwerpen: Heilige Geeststraat, Stoofstraat, Zand - Wegeniswerken",
+      "straten": [
+        "Heilige Geeststraat"
+      ],
+      "begin": "2027-04-04T22:00:00Z",
+      "einde": "2027-12-14T23:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:20751157",
+      "titel": "2050 Antwerpen - (Antwerpen) - Urbain Reniersstraat - 8 - werken aan nutsleiding - 131m.",
+      "straten": [
+        "Urbain Reniersstraat 8"
+      ],
+      "begin": "2027-04-05T05:00:00Z",
+      "einde": "2027-04-27T15:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21080548",
+      "titel": "A112 - Onderhoud - Jan De Vostunnel 2027 - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2027-05-10T18:00:00Z",
+      "einde": "2027-05-11T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21080550",
+      "titel": "A112 - Onderhoud - Jan De Vostunnel 2027 - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2027-05-11T18:00:00Z",
+      "einde": "2027-05-12T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21082430",
+      "titel": "A12 - Onderhoud - Bevrijdingstunnel 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-05-12T18:00:00Z",
+      "einde": "2027-05-13T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21082441",
+      "titel": "A12 - Onderhoud - Bevrijdingstunnel 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-05-12T18:00:00Z",
+      "einde": "2027-05-13T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083490",
+      "titel": "A112 - Bolivartunnel - Regulier onderhoud 2027 - Antwerpen",
+      "straten": [
+        "Bolivartunnel"
+      ],
+      "begin": "2027-05-13T19:00:00Z",
+      "einde": "2027-05-14T03:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083492",
+      "titel": "A112 - Bolivartunnel - Regulier onderhoud 2027 - Antwerpen",
+      "straten": [
+        "Bolivartunnel"
+      ],
+      "begin": "2027-05-13T19:00:00Z",
+      "einde": "2027-05-14T03:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:21067064",
@@ -3447,6 +3568,33 @@
       "einde": "2027-07-22T15:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-12-01"
+    },
+    {
+      "id": "work:21083323",
+      "titel": "Tunnels Nationale Bank - Periodieke Onderhoud 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-05-31T18:00:00Z",
+      "einde": "2027-06-02T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083332",
+      "titel": "Tunnels Nationale Bank - Periodieke Onderhoud 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-05-31T18:00:00Z",
+      "einde": "2027-06-02T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
+    },
+    {
+      "id": "work:21083334",
+      "titel": "Tunnels Nationale Bank - Periodieke Onderhoud 2027 - Antwerpen",
+      "straten": [],
+      "begin": "2027-05-31T18:00:00Z",
+      "einde": "2027-06-02T04:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-12-02"
     },
     {
       "id": "work:12918606",
@@ -3618,435 +3766,6 @@
     }
   ],
   "begint": [
-    {
-      "id": "work:21024544",
-      "titel": "Nutswerken met een hoogtewerker – Aalmoezenierstraat 464",
-      "straten": [
-        "Aalmoezenierstraat 464"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024462",
-      "titel": "Nutswerken met een hoogtewerker – Beatrijslaan 24",
-      "straten": [
-        "Beatrijslaan 24"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024545",
-      "titel": "Nutswerken met een hoogtewerker – Bexstraat 2C",
-      "straten": [
-        "Bexstraat 2C"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024468",
-      "titel": "Nutswerken met een hoogtewerker – Bosduifstraat 22",
-      "straten": [
-        "Bosduifstraat 22"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024553",
-      "titel": "Nutswerken met een hoogtewerker – Camille Huysmanslaan 78",
-      "straten": [
-        "Camille Huysmanslaan 78"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024583",
-      "titel": "Nutswerken met een hoogtewerker – Dahliastraat 5",
-      "straten": [
-        "Dahliastraat 5"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:20981538",
-      "titel": "Nutswerken met een hoogtewerker – Draakstraat 29",
-      "straten": [
-        "Draakstraat 29"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:21024534",
-      "titel": "Nutswerken met een hoogtewerker – Gijzelaarsstraat 6",
-      "straten": [
-        "Gijzelaarsstraat 6"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024579",
-      "titel": "Nutswerken met een hoogtewerker – Jacob Jordaensstraat 89",
-      "straten": [
-        "Jacob Jordaensstraat 89"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024550",
-      "titel": "Nutswerken met een hoogtewerker – Jan Van Rijswijcklaan 225",
-      "straten": [
-        "Jan Van Rijswijcklaan 225"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024529",
-      "titel": "Nutswerken met een hoogtewerker – Kipdorpvest 35",
-      "straten": [
-        "Kipdorpvest 35"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024571",
-      "titel": "Nutswerken met een hoogtewerker – Koningin Astridplein 37",
-      "straten": [
-        "Koningin Astridplein 37"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024526",
-      "titel": "Nutswerken met een hoogtewerker – Lange Beeldekensstraat 290",
-      "straten": [
-        "Lange Beeldekensstraat 290"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024378",
-      "titel": "Nutswerken met een hoogtewerker – Lange Noordstraat 10",
-      "straten": [
-        "Lange Noordstraat 10"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024533",
-      "titel": "Nutswerken met een hoogtewerker – Londenstraat 23",
-      "straten": [
-        "Londenstraat 23"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024552",
-      "titel": "Nutswerken met een hoogtewerker – Pothoekstraat 116A",
-      "straten": [
-        "Pothoekstraat 116A"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024532",
-      "titel": "Nutswerken met een hoogtewerker – Pothoekstraat 59",
-      "straten": [
-        "Pothoekstraat 59"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024582",
-      "titel": "Nutswerken met een hoogtewerker – Quinten Matsijslei 14",
-      "straten": [
-        "Quinten Matsijslei 14"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:20981582",
-      "titel": "Nutswerken met een hoogtewerker – Sint-Laureisstraat 69",
-      "straten": [
-        "Sint-Laureisstraat 69"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:21024357",
-      "titel": "Nutswerken met een hoogtewerker – Teichmannstraat 4",
-      "straten": [
-        "Teichmannstraat 4"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024563",
-      "titel": "Nutswerken met een hoogtewerker – Terninckstraat 13",
-      "straten": [
-        "Terninckstraat 13"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024585",
-      "titel": "Nutswerken met een hoogtewerker – Verschansingstraat 3",
-      "straten": [
-        "Verschansingstraat 3"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:21024410",
-      "titel": "Nieuwe aansluiting op het telecomnet – Viaduct-Dam 11",
-      "straten": [
-        "Viaduct-Dam 11"
-      ],
-      "begin": "2026-11-24T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
-    {
-      "id": "work:20972149",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Albrecht Dürerstraat 22",
-      "straten": [
-        "Albrecht Dürerstraat 22"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:20972150",
-      "titel": "Nieuwe aansluiting op het gasnet – Albrecht Dürerstraat 22",
-      "straten": [
-        "Albrecht Dürerstraat 22"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:20799915",
-      "titel": "2000 ANTWERPEN, AMBTMANSTRAAT 2RO",
-      "straten": [
-        "Ambtmanstraat 2"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-21"
-    },
-    {
-      "id": "work:21031398",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Arthur Goemaerelei 41",
-      "straten": [
-        "Arthur Goemaerelei 41"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-22"
-    },
-    {
-      "id": "work:21031400",
-      "titel": "Nieuwe aansluiting op het gasnet – Arthur Goemaerelei 41",
-      "straten": [
-        "Arthur Goemaerelei 41"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-22"
-    },
-    {
-      "id": "work:20855916",
-      "titel": "Nieuwe aansluiting op het gasnet – Baltimorestraat 53",
-      "straten": [
-        "Baltimorestraat 53"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:20729247",
-      "titel": "2050 ANTWERPEN, HALEWIJNLAAN 57RO",
-      "straten": [
-        "Halewijnlaan 57"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-08"
-    },
-    {
-      "id": "work:20729083",
-      "titel": "2060 ANTWERPEN, KORTE DIJKSTRAAT 13",
-      "straten": [
-        "Korte Dijkstraat 13"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-25"
-    },
-    {
-      "id": "work:20729087",
-      "titel": "2060 ANTWERPEN, KORTE DIJKSTRAAT 13",
-      "straten": [
-        "Korte Dijkstraat 13"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-25"
-    },
-    {
-      "id": "work:20962950",
-      "titel": "Nieuwe aansluiting op het gasnet – Limburgstraat 24",
-      "straten": [
-        "Limburgstraat 24"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-07"
-    },
-    {
-      "id": "work:20841584",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Pandstraat 1",
-      "straten": [
-        "Pandstraat 1"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:19376872",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Van Stralenstraat 12",
-      "straten": [
-        "Van Stralenstraat 12"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-02T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-03"
-    },
-    {
-      "id": "work:21003762",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Wandeldijk 17",
-      "straten": [
-        "Wandeldijk 17"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-18"
-    },
-    {
-      "id": "work:21003763",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Wandeldijk 22",
-      "straten": [
-        "Wandeldijk 22"
-      ],
-      "begin": "2026-11-25T01:00:00Z",
-      "einde": "2026-12-01T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-18"
-    },
-    {
-      "id": "work:20911612",
-      "titel": "Werk in openbaar domein – Sint-Rochusstraat 30–41",
-      "straten": [
-        "Sint-Rochusstraat 30–41"
-      ],
-      "begin": "2026-11-25T06:00:00Z",
-      "einde": "2026-12-09T16:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-19"
-    },
-    {
-      "id": "work:21024578",
-      "titel": "Nutswerken met een hoogtewerker – Antoon van Dyckstraat 21",
-      "straten": [
-        "Antoon van Dyckstraat 21"
-      ],
-      "begin": "2026-11-25T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
-    },
     {
       "id": "work:21030993",
       "titel": "Nutswerken met een hoogtewerker – Beschavingstraat 25",
@@ -4354,28 +4073,6 @@
       "eersteKeer": "2026-10-01"
     },
     {
-      "id": "work:20831311",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Aalmoezenierstraat 1",
-      "straten": [
-        "Aalmoezenierstraat 1"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-01"
-    },
-    {
-      "id": "work:19966499",
-      "titel": "2000 ANTWERPEN, AMERIKALEI 11",
-      "straten": [
-        "Amerikalei 11"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-01"
-    },
-    {
       "id": "work:20317833",
       "titel": "2000 ANTWERPEN, AMERIKALEI 166",
       "straten": [
@@ -4407,72 +4104,6 @@
       "einde": "2026-12-02T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-22"
-    },
-    {
-      "id": "work:20676555",
-      "titel": "2018 ANTWERPEN, BRESSTRAAT 2",
-      "straten": [
-        "Bresstraat 2"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-01"
-    },
-    {
-      "id": "work:19966431",
-      "titel": "2000 ANTWERPEN, BRITSELEI 29",
-      "straten": [
-        "Britselei 29"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-13"
-    },
-    {
-      "id": "work:20613798",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Britselei 44",
-      "straten": [
-        "Britselei 44"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-18"
-    },
-    {
-      "id": "work:20613819",
-      "titel": "Nieuwe aansluiting op het gasnet – Britselei 44",
-      "straten": [
-        "Britselei 44"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-18"
-    },
-    {
-      "id": "work:19922546",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – De Waghemakerestraat 20",
-      "straten": [
-        "De Waghemakerestraat 20"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-02T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-29"
-    },
-    {
-      "id": "work:19922740",
-      "titel": "Nieuwe aansluiting op het gasnet – De Waghemakerestraat 20",
-      "straten": [
-        "De Waghemakerestraat 20"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-02T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-29"
     },
     {
       "id": "work:21031471",
@@ -4552,28 +4183,6 @@
       "eersteKeer": "2026-10-08"
     },
     {
-      "id": "work:20935183",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Meirbrug 8",
-      "straten": [
-        "Meirbrug 8"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-14"
-    },
-    {
-      "id": "work:20841967",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Sint-Katelijnevest 41",
-      "straten": [
-        "Sint-Katelijnevest 41"
-      ],
-      "begin": "2026-11-26T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-13"
-    },
-    {
       "id": "work:20218102",
       "titel": "2060 ANTWERPEN, VAN KERCKHOVENSTRAAT 82",
       "straten": [
@@ -4594,6 +4203,17 @@
       "einde": "2026-12-02T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-24"
+    },
+    {
+      "id": "work:20119082",
+      "titel": "2030 Antwerpen - (Antwerpen) - Singaporestraat - 99 - werken aan nutsleiding - 20m.",
+      "straten": [
+        "Singaporestraat 99"
+      ],
+      "begin": "2026-11-26T06:00:00Z",
+      "einde": "2028-05-26T15:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20896425",
@@ -4627,17 +4247,6 @@
       "einde": "2026-12-03T23:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-22"
-    },
-    {
-      "id": "work:21024492",
-      "titel": "Nutswerken met een hoogtewerker – Belegstraat 44",
-      "straten": [
-        "Belegstraat 44"
-      ],
-      "begin": "2026-11-26T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
     },
     {
       "id": "work:21032610",
@@ -4682,17 +4291,6 @@
       "einde": "2026-12-03T23:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-22"
-    },
-    {
-      "id": "work:21024547",
-      "titel": "Nutswerken met een hoogtewerker – Gemeentestraat 5",
-      "straten": [
-        "Gemeentestraat 5"
-      ],
-      "begin": "2026-11-26T23:00:00Z",
-      "einde": "2026-12-01T23:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-11-20"
     },
     {
       "id": "work:21032513",
@@ -5079,26 +4677,6 @@
       "eersteKeer": "2026-10-06"
     },
     {
-      "id": "work:20645273",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet",
-      "straten": [],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-02T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-10"
-    },
-    {
-      "id": "work:18279509",
-      "titel": "2060 ANTWERPEN, BREDASTRAAT 57: 2 putten dus heb ineens hele gevel aangeduid want is ook zone om zand te leggen + parkeerverbod",
-      "straten": [
-        "Bredastraat 57"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-03T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-05"
-    },
-    {
       "id": "work:21011464",
       "titel": "Nieuwe aansluiting op het elektriciteitsnet – Dennenlaan",
       "straten": [
@@ -5273,17 +4851,6 @@
       "einde": "2026-12-02T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-10"
-    },
-    {
-      "id": "work:20777249",
-      "titel": "2020 ANTWERPEN, VIIDE-OLYMPIADELAAN 135001",
-      "straten": [
-        "VIIde-Olympiadelaan"
-      ],
-      "begin": "2026-11-27T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-05"
     },
     {
       "id": "work:20777260",
@@ -5493,6 +5060,28 @@
       "eersteKeer": "2026-11-22"
     },
     {
+      "id": "work:21040894",
+      "titel": "Nieuwe aansluiting op het gasnet – Van Schoonhovenstraat 72",
+      "straten": [
+        "Van Schoonhovenstraat 72"
+      ],
+      "begin": "2026-11-28T01:00:00Z",
+      "einde": "2026-12-04T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21040895",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Van Schoonhovenstraat 72",
+      "straten": [
+        "Van Schoonhovenstraat 72"
+      ],
+      "begin": "2026-11-28T01:00:00Z",
+      "einde": "2026-12-04T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-25"
+    },
+    {
       "id": "work:20878964",
       "titel": "2020 ANTWERPEN, VUURKRUISENPLEIN 6",
       "straten": [
@@ -5546,17 +5135,6 @@
       "einde": "2026-12-05T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-14"
-    },
-    {
-      "id": "work:20025290",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – De Bosschaertstraat 250",
-      "straten": [
-        "De Bosschaertstraat 250"
-      ],
-      "begin": "2026-11-29T01:00:00Z",
-      "einde": "2026-12-04T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-10-29"
     },
     {
       "id": "work:20386667",
@@ -5614,13 +5192,48 @@
       "eersteKeer": "2026-10-23"
     },
     {
-      "id": "work:20718750",
-      "titel": "Werk in openbaar domein",
-      "straten": [],
-      "begin": "2026-11-29T05:00:00Z",
-      "einde": "2026-12-01T16:00:00Z",
+      "id": "work:21047508",
+      "titel": "Nutswerken met een hoogtewerker – Abdijstraat 240",
+      "straten": [
+        "Abdijstraat 240"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
       "status": "In uitvoering",
-      "eersteKeer": "2026-10-08"
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047570",
+      "titel": "Nutswerken met een hoogtewerker – August Michielsstraat 14",
+      "straten": [
+        "August Michielsstraat 14"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047582",
+      "titel": "Nutswerken met een hoogtewerker – Bisschopstraat 14",
+      "straten": [
+        "Bisschopstraat 14"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047526",
+      "titel": "Nutswerken met een hoogtewerker – Blindestraat 12",
+      "straten": [
+        "Blindestraat 12"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20995934",
@@ -5634,6 +5247,39 @@
       "eersteKeer": "2026-11-15"
     },
     {
+      "id": "work:21047579",
+      "titel": "Nutswerken met een hoogtewerker – Breydelstraat 26",
+      "straten": [
+        "Breydelstraat 26"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047449",
+      "titel": "Nutswerken met een hoogtewerker – Cuylitsstraat 14",
+      "straten": [
+        "Cuylitsstraat 14"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047454",
+      "titel": "Nutswerken met een hoogtewerker – De Pretstraat 45",
+      "straten": [
+        "De Pretstraat 45"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
       "id": "work:20703022",
       "titel": "2060 - Antwerpen - De Pretstraat 82; 5204: Cassierstraat 2A; 5206: De Pretstraat 28; 5209: Geulincxstraat 27; 5212: Van Aerdtstraat 31/33; 5213: De Waeghemakerstraat 41A ; 5219: Van de Wervestraat 2A; 5420: Van de Wervestraat 8; 5641: Van de Wervestraat 22 (9 koppelputten gas in 1 wijk)",
       "straten": [
@@ -5643,6 +5289,39 @@
       "einde": "2026-12-11T23:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:21047376",
+      "titel": "Nutswerken met een hoogtewerker – Grotebeerstraat 72",
+      "straten": [
+        "Grotebeerstraat 72"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047420",
+      "titel": "Nieuwe aansluiting op het telecomnet – Gustaaf Wappersstraat 1",
+      "straten": [
+        "Gustaaf Wappersstraat 1"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047576",
+      "titel": "Nutswerken met een hoogtewerker – Henri Evenepoelstraat 6",
+      "straten": [
+        "Henri Evenepoelstraat 6"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20988184",
@@ -5656,6 +5335,28 @@
       "eersteKeer": "2026-11-13"
     },
     {
+      "id": "work:21047556",
+      "titel": "Nutswerken met een hoogtewerker – Jef Lambeauxstraat 6",
+      "straten": [
+        "Jef Lambeauxstraat 6"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047472",
+      "titel": "Nutswerken met een hoogtewerker – Karel Rogierstraat 1",
+      "straten": [
+        "Karel Rogierstraat 1"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
       "id": "work:20922136",
       "titel": "Locatie: Tramhalte & oversteek thv 4 septemberpad en kruishofstraat 232 Aard van de werken: Herstellingswerken op de voetgangersoversteek Periode: 30/11/2026 tem 28/02/2027",
       "straten": [
@@ -5665,6 +5366,116 @@
       "einde": "2027-02-28T23:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-10-30"
+    },
+    {
+      "id": "work:21047533",
+      "titel": "Nutswerken met een hoogtewerker – Leopoldstraat 20",
+      "straten": [
+        "Leopoldstraat 20"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047552",
+      "titel": "Nutswerken met een hoogtewerker – Leopoldstraat 20",
+      "straten": [
+        "Leopoldstraat 20"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047457",
+      "titel": "Nutswerken met een hoogtewerker – Offerandestraat 94",
+      "straten": [
+        "Offerandestraat 94"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047527",
+      "titel": "Nutswerken met een hoogtewerker – Olijftakstraat 25",
+      "straten": [
+        "Olijftakstraat 25"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047573",
+      "titel": "Nutswerken met een hoogtewerker – Oranjestraat 54",
+      "straten": [
+        "Oranjestraat 54"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047557",
+      "titel": "Nutswerken met een hoogtewerker – Oudemansstraat 6",
+      "straten": [
+        "Oudemansstraat 6"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047574",
+      "titel": "Nutswerken met een hoogtewerker – Paardenmarkt 1",
+      "straten": [
+        "Paardenmarkt 1"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047542",
+      "titel": "Nutswerken met een hoogtewerker – Politeshofstraat 46",
+      "straten": [
+        "Politeshofstraat 46"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047575",
+      "titel": "Nutswerken met een hoogtewerker – Provinciestraat 105",
+      "straten": [
+        "Provinciestraat 105"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047528",
+      "titel": "Nutswerken met een hoogtewerker – Rudolfstraat 48",
+      "straten": [
+        "Rudolfstraat 48"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20994839",
@@ -5678,6 +5489,61 @@
       "eersteKeer": "2026-11-14"
     },
     {
+      "id": "work:21047565",
+      "titel": "Nutswerken met een hoogtewerker – Sint-Laureisstraat 138",
+      "straten": [
+        "Sint-Laureisstraat 138"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047532",
+      "titel": "Nutswerken met een hoogtewerker – Sint-Paulusplaats 24",
+      "straten": [
+        "Sint-Paulusplaats 24"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047561",
+      "titel": "Nutswerken met een hoogtewerker – Stadswaag 20",
+      "straten": [
+        "Stadswaag 20"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047545",
+      "titel": "Nutswerken met een hoogtewerker – Suikerrui 14",
+      "straten": [
+        "Suikerrui 14"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21047536",
+      "titel": "Nutswerken met een hoogtewerker – Van Breestraat 19",
+      "straten": [
+        "Van Breestraat 19"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
       "id": "work:20940327",
       "titel": "herstel kabelmantelfout 70 kV-kabel",
       "straten": [
@@ -5687,6 +5553,17 @@
       "einde": "2026-12-04T23:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-04"
+    },
+    {
+      "id": "work:21047523",
+      "titel": "Nutswerken met een hoogtewerker – VIIde-Olympiadelaan 20",
+      "straten": [
+        "VIIde-Olympiadelaan 20"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20995724",
@@ -5711,6 +5588,17 @@
       "eersteKeer": "2026-11-04"
     },
     {
+      "id": "work:21047577",
+      "titel": "Nutswerken met een hoogtewerker – Zandvlietstraat 58",
+      "straten": [
+        "Zandvlietstraat 58"
+      ],
+      "begin": "2026-11-29T23:00:00Z",
+      "einde": "2026-12-06T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-25"
+    },
+    {
       "id": "work:20472044",
       "titel": "2020 ANTWERPEN BESCHAVINGSTRAAT E, OV Klantaansluiting, LV uitbreiding net (lengte: 275m)",
       "straten": [
@@ -5722,13 +5610,13 @@
       "eersteKeer": "2026-10-15"
     },
     {
-      "id": "work:18026483",
-      "titel": "2018 ANTWERPEN KONINGIN ELISABETHLEI E, OV, Initiatief Regio (lengte: 243m)",
+      "id": "work:19785478",
+      "titel": "2000 ANTWERPEN NASSAUSTRAAT - WERKEN AAN DRINKWATERLEIDING",
       "straten": [
-        "Koningin Elisabethlei"
+        "Nassaustraat"
       ],
-      "begin": "2026-11-29T23:01:00Z",
-      "einde": "2026-12-03T22:59:00Z",
+      "begin": "2026-11-30T00:00:00Z",
+      "einde": "2026-12-11T00:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-10-01"
     },
@@ -5841,17 +5729,6 @@
       "einde": "2026-12-07T21:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-13"
-    },
-    {
-      "id": "work:20990300",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Ordamdijkweg 13",
-      "straten": [
-        "Ordamdijkweg 13"
-      ],
-      "begin": "2026-11-30T01:00:00Z",
-      "einde": "2026-12-07T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-17"
     },
     {
       "id": "work:20841596",
@@ -6035,28 +5912,6 @@
       "eersteKeer": "2026-10-01"
     },
     {
-      "id": "work:18179049",
-      "titel": "R1 - Ringpark Zuid - Antwerpen",
-      "straten": [
-        "Jan De Voslei"
-      ],
-      "begin": "2026-11-30T20:00:00Z",
-      "einde": "2027-06-03T04:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-10-01"
-    },
-    {
-      "id": "work:18179051",
-      "titel": "R1 - Ringpark Zuid - Antwerpen",
-      "straten": [
-        "Jan De Voslei"
-      ],
-      "begin": "2026-11-30T20:00:00Z",
-      "einde": "2027-06-03T04:00:00Z",
-      "status": "In uitvoering",
-      "eersteKeer": "2026-10-01"
-    },
-    {
       "id": "work:20757756",
       "titel": "R0010001 - R1 - langsvoegen - NGCS - Antwerpen",
       "straten": [
@@ -6074,7 +5929,7 @@
         "Blancefloerlaan"
       ],
       "begin": "2026-11-30T21:00:00Z",
-      "einde": "2026-12-03T05:00:00Z",
+      "einde": "2026-12-02T05:00:00Z",
       "status": "In uitvoering",
       "eersteKeer": "2026-11-18"
     },
@@ -6185,6 +6040,17 @@
       "eersteKeer": "2026-10-20"
     },
     {
+      "id": "work:18026483",
+      "titel": "2018 ANTWERPEN KONINGIN ELISABETHLEI E, OV, Initiatief Regio (lengte: 243m)",
+      "straten": [
+        "Koningin Elisabethlei"
+      ],
+      "begin": "2026-11-30T23:01:00Z",
+      "einde": "2026-12-04T22:59:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
       "id": "work:16458410",
       "titel": "2030 ANTWERPEN NOORDERLAAN E Klantaansluiting, ZHV uitbreiding net",
       "straten": [
@@ -6238,48 +6104,15 @@
       "eersteKeer": "2026-10-01"
     },
     {
-      "id": "work:20025276",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Beerschotstraat 29",
+      "id": "work:20847504",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Beatrijslaan 96",
       "straten": [
-        "Beerschotstraat 29"
+        "Beatrijslaan 96"
       ],
       "begin": "2026-12-01T01:00:00Z",
       "einde": "2026-12-08T21:00:00Z",
       "status": "Concreet gepland",
-      "eersteKeer": "2026-11-14"
-    },
-    {
-      "id": "work:20410215",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Constant Permekestraat 1",
-      "straten": [
-        "Constant Permekestraat 1"
-      ],
-      "begin": "2026-12-01T01:00:00Z",
-      "einde": "2026-12-08T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-14"
-    },
-    {
-      "id": "work:20280654",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Landbouwstraat 22",
-      "straten": [
-        "Landbouwstraat 22"
-      ],
-      "begin": "2026-12-01T01:00:00Z",
-      "einde": "2026-12-08T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-14"
-    },
-    {
-      "id": "work:20025293",
-      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Landbouwstraat 701",
-      "straten": [
-        "Landbouwstraat 701"
-      ],
-      "begin": "2026-12-01T01:00:00Z",
-      "einde": "2026-12-08T21:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-14"
+      "eersteKeer": "2026-11-25"
     },
     {
       "id": "work:20591679",
@@ -6348,32 +6181,12 @@
       "eersteKeer": "2026-11-07"
     },
     {
-      "id": "work:21035610",
-      "titel": "R0010001 - Ring park zuid - Antwerpen",
-      "straten": [],
-      "begin": "2026-12-01T07:00:00Z",
-      "einde": "2026-12-01T16:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-24"
-    },
-    {
-      "id": "work:20969292",
-      "titel": "R1 - elektrische keuring HS-installatie - Antwerpen",
-      "straten": [
-        "Zoomse Weg"
-      ],
-      "begin": "2026-12-01T07:00:00Z",
-      "einde": "2026-12-01T12:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-10"
-    },
-    {
       "id": "work:20790113",
       "titel": "N1840111 - Structureel onderhoud verharding TNB - Antwerpen",
       "straten": [],
       "begin": "2026-12-01T08:00:00Z",
       "einde": "2026-12-02T14:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-06"
     },
     {
@@ -6382,7 +6195,7 @@
       "straten": [],
       "begin": "2026-12-01T08:00:00Z",
       "einde": "2026-12-02T14:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-10-06"
     },
     {
@@ -6408,15 +6221,6 @@
       "eersteKeer": "2026-11-18"
     },
     {
-      "id": "work:21035608",
-      "titel": "R0010001 - Ring park zuid - Antwerpen",
-      "straten": [],
-      "begin": "2026-12-01T09:00:00Z",
-      "einde": "2026-12-01T14:00:00Z",
-      "status": "Concreet gepland",
-      "eersteKeer": "2026-11-24"
-    },
-    {
       "id": "work:21036140",
       "titel": "2060 Antwerpen De Marbaixstraat 48 werken distributieleiding)",
       "straten": [
@@ -6426,6 +6230,444 @@
       "einde": "2026-12-01T16:00:00Z",
       "status": "Concreet gepland",
       "eersteKeer": "2026-11-24"
+    },
+    {
+      "id": "work:18179049",
+      "titel": "R1 - Ringpark Zuid - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2026-12-01T20:00:00Z",
+      "einde": "2027-06-04T04:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:18179051",
+      "titel": "R1 - Ringpark Zuid - Antwerpen",
+      "straten": [
+        "Jan De Voslei"
+      ],
+      "begin": "2026-12-01T20:00:00Z",
+      "einde": "2027-06-04T04:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:21030946",
+      "titel": "Nutswerken met een hoogtewerker – Londenstraat 30",
+      "straten": [
+        "Londenstraat 30"
+      ],
+      "begin": "2026-12-01T23:00:00Z",
+      "einde": "2026-12-02T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-21"
+    },
+    {
+      "id": "work:21024488",
+      "titel": "Nutswerken met een hoogtewerker – Oranjestraat 7",
+      "straten": [
+        "Oranjestraat 7"
+      ],
+      "begin": "2026-12-01T23:00:00Z",
+      "einde": "2026-12-02T11:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-20"
+    },
+    {
+      "id": "work:21020664",
+      "titel": "Nutswerken met een hoogtewerker – Raapstraat 4",
+      "straten": [
+        "Raapstraat 4"
+      ],
+      "begin": "2026-12-01T23:00:00Z",
+      "einde": "2026-12-02T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-19"
+    },
+    {
+      "id": "work:21017926",
+      "titel": "Nieuwe aansluiting op het telecomnet – Verbindingsdok-Westkaai 29",
+      "straten": [
+        "Verbindingsdok-Westkaai 29"
+      ],
+      "begin": "2026-12-01T23:00:00Z",
+      "einde": "2026-12-10T23:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-11-19"
+    },
+    {
+      "id": "work:19781500",
+      "titel": "2030 ANTWERPEN ARGENTINIËLAAN G Klantaansluiting, ZHV uitbreiding net (lengte: 4m)",
+      "straten": [],
+      "begin": "2026-12-01T23:01:00Z",
+      "einde": "2026-12-02T22:59:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:19462234",
+      "titel": "2020 ANTWERPEN OLMENLAAN E, Initiatief Regio (lengte: 149m)",
+      "straten": [
+        "Olmenlaan"
+      ],
+      "begin": "2026-12-01T23:01:00Z",
+      "einde": "2026-12-03T22:59:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:20831311",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Aalmoezenierstraat 1",
+      "straten": [
+        "Aalmoezenierstraat 1"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-01"
+    },
+    {
+      "id": "work:20025311",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Beerschotstraat 7",
+      "straten": [
+        "Beerschotstraat 7"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-14"
+    },
+    {
+      "id": "work:20831195",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Belgiëlei 129",
+      "straten": [
+        "Belgiëlei 129"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-01"
+    },
+    {
+      "id": "work:20025299",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Berendrechtstraat 7",
+      "straten": [
+        "Berendrechtstraat 7"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-14"
+    },
+    {
+      "id": "work:20860891",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Boomgaardstraat 99",
+      "straten": [
+        "Boomgaardstraat 99"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-01"
+    },
+    {
+      "id": "work:20676555",
+      "titel": "2018 ANTWERPEN, BRESSTRAAT 2",
+      "straten": [
+        "Bresstraat 2"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:20613798",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Britselei 44",
+      "straten": [
+        "Britselei 44"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-18"
+    },
+    {
+      "id": "work:20613819",
+      "titel": "Nieuwe aansluiting op het gasnet – Britselei 44",
+      "straten": [
+        "Britselei 44"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-18"
+    },
+    {
+      "id": "work:19966481",
+      "titel": "2000 ANTWERPEN, BRITSELEI 74",
+      "straten": [
+        "Britselei 74"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:20317885",
+      "titel": "2000 ANTWERPEN, FRANKRIJKLEI 127",
+      "straten": [
+        "Frankrijklei 127"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:19841635",
+      "titel": "Nieuwe aansluiting op het gasnet – Herderstraat 48",
+      "straten": [
+        "Herderstraat 48"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-20"
+    },
+    {
+      "id": "work:20317877",
+      "titel": "2000 ANTWERPEN, ITALIËLEI 103",
+      "straten": [
+        "Italiëlei 103"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:20317729",
+      "titel": "2000 ANTWERPEN, ITALIËLEI 88",
+      "straten": [
+        "Italiëlei 88"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-01"
+    },
+    {
+      "id": "work:20410223",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Jan Frans Van de Gaerstraat 101",
+      "straten": [
+        "Jan Frans Van de Gaerstraat 101"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-14"
+    },
+    {
+      "id": "work:20712454",
+      "titel": "2018 ANTWERPEN, JOZEF DE BOMSTRAAT 71",
+      "straten": [
+        "Jozef De Bomstraat 71"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-10"
+    },
+    {
+      "id": "work:20450873",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Komedieplaats 14",
+      "straten": [
+        "Komedieplaats 14"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-13"
+    },
+    {
+      "id": "work:20280657",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Landbouwstraat 27",
+      "straten": [
+        "Landbouwstraat 27"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-14"
+    },
+    {
+      "id": "work:20086315",
+      "titel": "2000 ANTWERPEN, LEOPOLDPLAATS 11",
+      "straten": [
+        "Leopoldplaats 11"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-02"
+    },
+    {
+      "id": "work:20312967",
+      "titel": "2018 ANTWERPEN, MECHELSESTEENWEG 247",
+      "straten": [
+        "Mechelsesteenweg 247"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-20"
+    },
+    {
+      "id": "work:20935183",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Meirbrug 8",
+      "straten": [
+        "Meirbrug 8"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-08T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-14"
+    },
+    {
+      "id": "work:20990300",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Ordamdijkweg 13",
+      "straten": [
+        "Ordamdijkweg 13"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-17"
+    },
+    {
+      "id": "work:20456361",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Plantin en Moretuslei 87",
+      "straten": [
+        "Plantin en Moretuslei 87"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-13"
+    },
+    {
+      "id": "work:20841967",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Sint-Katelijnevest 41",
+      "straten": [
+        "Sint-Katelijnevest 41"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-13"
+    },
+    {
+      "id": "work:20029367",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Stadionstraat 44",
+      "straten": [
+        "Stadionstraat 44"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:20025280",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Stadionstraat 66",
+      "straten": [
+        "Stadionstraat 66"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-31"
+    },
+    {
+      "id": "work:20025300",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Stadionstraat 76",
+      "straten": [
+        "Stadionstraat 76"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-07T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-10-29"
+    },
+    {
+      "id": "work:20760616",
+      "titel": "Nieuwe aansluiting op het elektriciteitsnet – Steenbergstraat 38",
+      "straten": [
+        "Steenbergstraat 38"
+      ],
+      "begin": "2026-12-02T01:00:00Z",
+      "einde": "2026-12-09T21:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-21"
+    },
+    {
+      "id": "work:20981018",
+      "titel": "2018 Antwerpen - (Antwerpen) - Schulstraat - 50 - werken aan nutsleiding - 8m.",
+      "straten": [
+        "Schulstraat 50"
+      ],
+      "begin": "2026-12-02T06:00:00Z",
+      "einde": "2026-12-11T16:00:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-25"
+    },
+    {
+      "id": "work:21016848",
+      "titel": "2000 Antwerpen Graanmarkt 6 werken distributieleiding)",
+      "straten": [
+        "Graanmarkt 6"
+      ],
+      "begin": "2026-12-02T08:00:00Z",
+      "einde": "2026-12-02T16:12:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-19"
+    },
+    {
+      "id": "work:20973926",
+      "titel": "2060 Antwerpen Lange Lobroekstraat 3 werken distributieleiding)",
+      "straten": [
+        "Lange Lobroekstraat 3"
+      ],
+      "begin": "2026-12-02T08:00:00Z",
+      "einde": "2026-12-02T12:12:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-13"
+    },
+    {
+      "id": "work:20973932",
+      "titel": "2060 Antwerpen Lange Lobroekstraat 9 werken distributieleiding)",
+      "straten": [
+        "Lange Lobroekstraat 9"
+      ],
+      "begin": "2026-12-02T08:00:00Z",
+      "einde": "2026-12-02T12:12:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-13"
+    },
+    {
+      "id": "work:20973930",
+      "titel": "2060 Antwerpen Lange Lobroekstraat 7 werken distributieleiding)",
+      "straten": [
+        "Lange Lobroekstraat 7"
+      ],
+      "begin": "2026-12-02T12:00:00Z",
+      "einde": "2026-12-02T16:18:00Z",
+      "status": "Concreet gepland",
+      "eersteKeer": "2026-11-13"
     }
   ]
 }

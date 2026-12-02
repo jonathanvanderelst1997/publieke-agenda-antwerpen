@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "baselineInitializedAt": "2026-10-01T11:42:02.040Z",
-  "lastObservedAt": "2026-12-01T04:40:41.644Z",
+  "lastObservedAt": "2026-12-02T04:30:14.186Z",
   "days": [
     {
       "date": "2026-10-02",
@@ -338,6 +338,12 @@
       "file": "site/history/archive/2026-12-01.json",
       "count": 752,
       "digest": "4990d1bbd26b4314273fc556d3435d046df0fbe729fed077e050fc431fe84e63"
+    },
+    {
+      "date": "2026-12-02",
+      "file": "site/history/archive/2026-12-02.json",
+      "count": 669,
+      "digest": "57995aab897e7ae84639f803efec30ef70663987e87737810ee8f17105b8eeff"
     }
   ]
 }
