@@ -93,6 +93,22 @@ staat het erop; de dag erna is het gedaan.
   Niemand hoeft een handmatig item met de hand te herbevestigen.
 - Donker en licht volgen het toestel; de knop in de kop onthoudt een eigen keuze in deze browser.
 
+## Rubriek Nieuws (oproepen zonder vaste plaats of dag)
+
+Wens van de eigenaar (1 en 4 december 2026): een oproep die niet op één plaats doorgaat, zoals de Burgerbegroting,
+staat niet in de agenda maar in de rubriek "Nieuws" op de startpagina, net onder "Dit weekend" (`site/nieuws.js`,
+`site/nieuws.css`). Met een gekozen plek is ze verborgen, zoals "Dit weekend".
+
+- De berichten staan in `site/nieuws.json`, **één regel per bericht**: `id`, `titel`, `tekst` (één of twee korte
+  zinnen in gewone taal), `link` (de officiële bron, https, zonder querystring), `tot` (de laatste dag, `JJJJ-MM-DD`)
+  en `nagekeken` (waar en wanneer de feiten nagekeken zijn; staat niet op de site). Een nieuw bericht is één regel
+  erbij in `berichten`.
+- Een bericht staat erop tot en met `tot` en verdwijnt de dag erna vanzelf ("vandaag" is de kalenderdag in
+  `Europe/Brussels`). Zijn er geen berichten, dan is de rubriek weg.
+- Een bericht met een fout komt er nooit op: geen https-bronlink, geen geldige dag, een onbekend veld, meer dan twee
+  zinnen, te lang of een e-mailadres. `tests/nieuws.test.mjs` keurt het bestand, ook op partijpolitiek
+  (`lib/politiek.mjs`): niets van een partij en geen politiek.
+
 ## Weergave: zoek op plek (straat, wijk of postcode)
 
 Eén zoekbalk bovenaan (`site/place-view.js`, `site/place-core.js`, `site/place-view.css`):
