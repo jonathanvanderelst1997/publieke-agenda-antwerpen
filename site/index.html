@@ -69,6 +69,7 @@
     <link rel="stylesheet" href="/week-pulse.css" />
     <link rel="stylesheet" href="/neighborhood-map.css" />
     <link rel="stylesheet" href="/agenda-uitgaan.css" />
+    <link rel="stylesheet" href="/nieuws.css" />
     <link rel="stylesheet" href="/place-view.css" />
     <link rel="stylesheet" href="/buurt-info.css" />
   </head>
@@ -100,6 +101,9 @@
       </header>
 
       <section id="dit-weekend" class="dit-weekend" aria-labelledby="dit-weekend-titel" hidden></section>
+
+      <!-- Nieuws: oproepen zonder vaste plaats of dag (site/nieuws.json, site/nieuws.js); verborgen als er geen is. -->
+      <section id="nieuws" class="nieuws" aria-labelledby="nieuws-titel" hidden></section>
 
       <section class="agenda-controls" aria-label="Agenda filteren">
         <div class="agenda-controls-group">
@@ -185,6 +189,7 @@
       </section>
     </main>
 
+    <script type="module" src="/nieuws.js"></script>
     <script type="module" src="/werven-nieuw.js"></script>
     <script type="module" src="/works-live.js"></script>
     <script type="module" src="/public-space-live.js"></script>

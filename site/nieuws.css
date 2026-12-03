@@ -1,0 +1,87 @@
+/* Rubriek "Nieuws" op de startpagina (site/nieuws.js). Zelfde kleuren als de rest (--pa-* uit agenda-uitgaan.css,
+   donker en licht volgen mee) en de kleur van de soort "Oproepen & deadlines" (.cat-calls). Alleen presentatie. */
+.nieuws { margin: 0; }
+.nieuws[hidden] { display: none; }
+/* Met een gekozen plek is het overzicht van die plek de hoofdzaak, net zoals bij "Dit weekend". */
+.has-place .nieuws { display: none; }
+
+.nieuws-kop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin: 0 0 10px;
+}
+.nieuws-kop h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  letter-spacing: -0.03em;
+  color: var(--pa-ink-strong);
+}
+.nieuws-kop p { margin: 0; color: var(--pa-muted); font-size: 0.9rem; }
+
+.nieuws-lijst {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 14px;
+}
+.nieuws-bericht {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 14px 16px 12px;
+  border: 1px solid var(--pa-line);
+  border-left: 5px solid var(--cat);
+  border-radius: 16px;
+  background: var(--pa-surface);
+  color: var(--pa-ink);
+  box-shadow: var(--pa-shadow);
+}
+.nieuws-tot {
+  justify-self: start;
+  margin: 0;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--cat-soft);
+  color: var(--cat-ink);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.nieuws-bericht-titel {
+  margin: 0;
+  font-size: 1.06rem;
+  line-height: 1.32;
+  color: var(--pa-ink-strong);
+  overflow-wrap: break-word;
+}
+.nieuws-tekst {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--pa-ink);
+  overflow-wrap: break-word;
+}
+/* De link is een ruim tikvlak (44 px hoog), zonder de kaart zelf klikbaar te maken. */
+.nieuws-link {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: var(--cat-ink);
+  font-size: 0.92rem;
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: break-word;
+}
+.nieuws-link:hover { color: var(--pa-ink-strong); }
+
+@media (max-width: 640px) {
+  .nieuws-bericht { padding: 12px 14px 8px; }
+  .nieuws-kop p { font-size: 0.84rem; }
+}
