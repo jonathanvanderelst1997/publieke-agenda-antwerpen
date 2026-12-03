@@ -13,32 +13,11 @@
   ],
   "officialPublic": true,
   "method": "pers.antwerpen.be: robots.txt, de RSS-feed met de tien laatste persberichten en elk persbericht, 5 s ertussen; alleen de activiteiten die een persbericht zelf aankondigt, met één datum, een plaats en een district, zonder politiek of persoonsgegevens",
-  "retrievedAt": "2026-12-02T04:28:41.711Z",
+  "retrievedAt": "2026-12-03T03:54:35.908Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": null,
   "items": [
-    {
-      "id": "stad-pers-93a038d699-berchem-2026-12-02",
-      "externalId": "hij-komt-hij-komt-in-de-antwerpse-districten-lk9vfr",
-      "title": "Hij komt, hij komt in de Antwerpse districten (Berchem)",
-      "theme": "Activiteit",
-      "className": "activity",
-      "date": "2026-12-02",
-      "endDate": null,
-      "timeSlot": "15:00",
-      "timeText": "van 15 tot 16.30 uur",
-      "location": "Winterbar Park West, Rooiplein 6, Berchem",
-      "postcodes": [
-        "2600"
-      ],
-      "info": "Aangekondigd in een persbericht van stad Antwerpen van 16-11-2026.",
-      "kind": "activity",
-      "sourceUrl": "https://pers.antwerpen.be/hij-komt-hij-komt-in-de-antwerpse-districten-lk9vfr",
-      "retrievedAt": "2026-11-25T04:25:05.291Z",
-      "reviewRequired": false,
-      "inDistrict": false
-    },
     {
       "id": "stad-pers-93a038d699-berendrecht-zandvliet-lillo-2026-12-06",
       "externalId": "hij-komt-hij-komt-in-de-antwerpse-districten-lk9vfr",

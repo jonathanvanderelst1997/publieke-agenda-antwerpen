@@ -1,4 +1,6 @@
 {"schemaVersion":1,"maand":"2027-03","items":[
+{"id":"parking:2026-068336|1205958","location":"Korte Gasthuisstraat, 2000 Antwerpen","start":"2027-02-08","end":"2027-03-01"},
+{"id":"parking:2026-068336|1205957","location":"Oudaan, 2000 Antwerpen","start":"2027-02-08","end":"2027-03-01"},
 {"id":"parking:2026-075537|1218268","location":"Arsenaalstraat 5, 2000 Antwerpen","start":"2027-02-22","end":"2027-03-02"},
 {"id":"parking:2025-079916|1092844","location":"Nationalestraat 95–110A, 2000 Antwerpen","start":"2027-03-01","end":"2027-03-02"},
 {"id":"parking:2026-030794|1146175","location":"Scheldestraat 72, 2000 Antwerpen","start":"2027-03-01","end":"2027-03-02"},
@@ -58,6 +60,7 @@
 {"id":"parking:2026-074521|1216801","location":"Drukkerijstraat 26, 2000 Antwerpen","start":"2027-02-05","end":"2027-03-24"},
 {"id":"parking:2026-029955|1144438","location":"Boudewijnsstraat 25A, 2018 Antwerpen","start":"2026-05-04","end":"2027-03-25"},
 {"id":"parking:2026-076934|1220213","location":"Lange Kongostraat 6–14, 2060 Antwerpen","start":"2027-03-25","end":"2027-03-25"},
+{"id":"parking:2026-077028|1220318","location":"August Vermeylenlaan 2–20, 2050 Antwerpen","start":"2027-03-26","end":"2027-03-26"},
 {"id":"parking:2026-022077|1131550","location":"Boudewijnsstraat 25A, 2018 Antwerpen","start":"2027-03-26","end":"2027-03-26"},
 {"id":"parking:2026-022077|1131551","location":"Boudewijnsstraat 25A, 2018 Antwerpen","start":"2027-03-26","end":"2027-03-26"},
 {"id":"parking:2026-067558|1204700","location":"Klapdorp, 2000 Antwerpen","start":"2026-11-09","end":"2027-03-26"},

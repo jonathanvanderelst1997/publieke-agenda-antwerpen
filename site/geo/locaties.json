@@ -155,6 +155,16 @@
    "postcode": "2060",
    "checkedOn": "2026-11-07"
   },
+  "constitutiestraat huybrechtsstraat kerkstraat en 15 andere straten": {
+   "point": [
+    4.42712,
+    51.22001
+   ],
+   "precision": "straat",
+   "street": "Constitutiestraat",
+   "postcode": "2060",
+   "checkedOn": "2026-12-03"
+  },
   "dageraadplaats": {
    "point": [
     4.42971,
@@ -455,16 +465,6 @@
    "postcode": "2060",
    "checkedOn": "2026-12-01"
   },
-  "kerkstraat lange beeldekensstraat willibrordusplein pothoekstraat lange kongostraat korte kongostraat en andere straten 2060 antwerpen": {
-   "point": [
-    4.43162,
-    51.21881
-   ],
-   "precision": "straat",
-   "street": "Kerkstraat",
-   "postcode": "2060",
-   "checkedOn": "2026-12-02"
-  },
   "kioskplaats 2660 hoboken": {
    "point": [
     4.35035,
@@ -495,6 +495,16 @@
    "postcode": "2018",
    "checkedOn": "2026-10-21"
   },
+  "koningin astridplein appelmansstraat breydelstraat en 20 andere straten": {
+   "point": [
+    4.42075,
+    51.219
+   ],
+   "precision": "straat",
+   "street": "Koningin Astridplein",
+   "postcode": "2018",
+   "checkedOn": "2026-12-03"
+  },
   "kristus koningplein 2180 ekeren": {
    "point": [
     4.41954,
@@ -524,26 +534,6 @@
    "street": "Lamorinièrestraat",
    "postcode": "2018",
    "checkedOn": "2026-10-26"
-  },
-  "lange beeldekensstraat boerhaavestraat constitutiestraat en 15 andere straten": {
-   "point": [
-    4.43018,
-    51.22125
-   ],
-   "precision": "straat",
-   "street": "Lange Beeldekensstraat",
-   "postcode": "2060",
-   "checkedOn": "2026-10-26"
-  },
-  "lange lobroekstraat pieter densplein twee stierenstraat en 2 andere straten": {
-   "point": [
-    4.43116,
-    51.23049
-   ],
-   "precision": "straat",
-   "street": "Lange Lobroekstraat",
-   "postcode": "2060",
-   "checkedOn": "2026-11-29"
   },
   "lange riddersstraat 2000 antwerpen": {
    "point": [
@@ -625,7 +615,7 @@
    "postcode": "2000",
    "checkedOn": "2026-11-26"
   },
-  "multatuliplein": {
+  "multatuliplein juul persijnstraat en prosper van langendonckstraat": {
    "point": [
     4.38416,
     51.22282
@@ -633,7 +623,7 @@
    "precision": "straat",
    "street": "Multatuliplein",
    "postcode": "2050",
-   "checkedOn": "2026-11-28"
+   "checkedOn": "2026-12-03"
   },
   "nova schijfstraat 105 2020 antwerpen": {
    "point": [
@@ -934,16 +924,6 @@
    "street": "Wim Saerensplein",
    "postcode": "2100",
    "checkedOn": "2026-10-05"
-  },
-  "winterbar park west rooiplein 6 berchem": {
-   "point": [
-    4.43624,
-    51.18538
-   ],
-   "precision": "adres",
-   "street": "Rooiplein",
-   "postcode": "2600",
-   "checkedOn": "2026-11-17"
   },
   "wzc nottebohm biartstraat 2 2018 antwerpen": {
    "point": [

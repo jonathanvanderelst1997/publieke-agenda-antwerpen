@@ -1,64 +1,64 @@
 {
   "schemaVersion": 2,
   "state": "published-release",
-  "candidateGeneratedAt": "2026-12-02T04:30:14.168Z",
-  "classificationAsOf": "2026-12-02",
+  "candidateGeneratedAt": "2026-12-03T03:56:13.436Z",
+  "classificationAsOf": "2026-12-03",
   "sourceCount": 952,
   "count": 794,
   "eventPageCount": 794,
-  "archivedEventPageCount": 463,
+  "archivedEventPageCount": 467,
   "classifications": {
     "expired": 158,
-    "current": 33,
-    "future": 761,
+    "current": 32,
+    "future": 762,
     "review_required": 0
   },
   "scopeCounts": {
-    "district": 141,
-    "stad": 653
+    "district": 142,
+    "stad": 652
   },
-  "feedGeneratedAt": "2026-12-02T04:30:14.168Z",
+  "feedGeneratedAt": "2026-12-03T03:56:13.436Z",
   "feedSources": [
     {
       "sourceId": "district-asign-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:32:05.708Z",
+      "retrievedAt": "2026-12-03T03:58:43.507Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-ebesluit",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:21:10.716Z",
+      "retrievedAt": "2026-12-03T03:46:35.335Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-ebesluit-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:30:00.279Z",
+      "retrievedAt": "2026-12-03T03:56:00.020Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-foren",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:28:15.884Z",
+      "retrievedAt": "2026-12-03T03:54:09.699Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-gipod-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:21:04.510Z",
+      "retrievedAt": "2026-12-03T03:46:18.966Z",
       "state": "empty"
     },
     {
       "sourceId": "district-kalender",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:20:53.535Z",
+      "retrievedAt": "2026-12-03T03:46:05.905Z",
       "state": "fresh"
     },
     {
@@ -79,28 +79,28 @@
       "sourceId": "district-schoolstraten",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:28:16.555Z",
+      "retrievedAt": "2026-12-03T03:54:10.696Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-vergaderingen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:20:55.324Z",
+      "retrievedAt": "2026-12-03T03:46:09.116Z",
       "state": "fresh"
     },
     {
       "sourceId": "mail-district",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:29:46.055Z",
+      "retrievedAt": "2026-12-03T03:55:46.531Z",
       "state": "empty"
     },
     {
       "sourceId": "mail-stad",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:29:46.055Z",
+      "retrievedAt": "2026-12-03T03:55:46.531Z",
       "state": "empty"
     },
     {
@@ -114,7 +114,7 @@
       "sourceId": "stad-ebesluit-evenementen",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:30:00.279Z",
+      "retrievedAt": "2026-12-03T03:56:00.020Z",
       "state": "fresh"
     },
     {
@@ -128,14 +128,14 @@
       "sourceId": "stad-markten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:29:41.769Z",
+      "retrievedAt": "2026-12-03T03:55:38.034Z",
       "state": "fresh"
     },
     {
       "sourceId": "stad-persberichten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-02T04:28:41.711Z",
+      "retrievedAt": "2026-12-03T03:54:35.908Z",
       "state": "fresh"
     },
     {
@@ -146,7 +146,7 @@
       "state": "inactive"
     }
   ],
-  "digest": "c76b5f0a683c47cecb69e0d3c12ae08f08d08d80eda4ca6743ca09867928cc76",
+  "digest": "65cb858cab905c03de6d3d8023f09865ad2d5143bdc2443899e6011a86daa7bb",
   "publicUrl": "https://mijn-publieke-agenda-voor-district.onrender.com/",
   "rollback": {
     "baseCommit": "36ea97332e1742d0ed1650a1226c2276733a34f3",
@@ -185,10 +185,6 @@
     "Najaarsfoor Sint-Jansplein",
     "The Next Move",
     "Holly doet dienst",
-    "Gemengde markt Sint-Jansplein",
-    "Gemengde markt Kristus-Koningplein",
-    "Woensdagmarkt Vosstraat",
-    "Hij komt, hij komt in de Antwerpse districten (Berchem)",
     "Gemengde markt Gallifortlei",
     "Gemengde markt Frederik van Eedenplein",
     "Gemengde markt Dageraadplaats",
@@ -434,6 +430,7 @@
     "Gemengde markt De Villegasstraat",
     "Schatzi",
     "Vermoedelijk een buurtfeest op het Multatuliplein",
+    "Vermoedelijk een buurtfeest in de Lovelingstraat",
     "Biomarkt Falconplein",
     "Markt voor klein antiek Sint-Jansvliet",
     "Gemengde markt, vogelenmarkt Oudevaartplaats - Blauwtorenplein",
@@ -920,6 +917,9 @@
     "Gemengde markt Sint-Jansplein",
     "Gemengde markt Kristus-Koningplein",
     "Woensdagmarkt Vosstraat",
+    "Gemengde markt Gallifortlei",
+    "Gemengde markt Frederik van Eedenplein",
+    "Gemengde markt Dageraadplaats",
     "Raadscommissie Antwerpen",
     "Bijzondere raadscommissie lokale economie, markten en foren, toerisme, jeugd, senioren, wijkwerking, dierenwelzijn, participatie en Burgerbegroting",
     "Bijzondere raadscommissie cultuur, sport, financiën, communicatie, evenementen en feestelijkheden, veiligheid en erfgoed",
