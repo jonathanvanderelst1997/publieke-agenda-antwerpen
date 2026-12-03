@@ -3,8 +3,8 @@
   "counts": {
     "events": 952,
     "errors": 0,
-    "warnings": 127,
-    "unconfirmedStart": 127
+    "warnings": 128,
+    "unconfirmedStart": 128
   },
   "errors": [],
   "warnings": [
@@ -340,262 +340,267 @@
     },
     {
       "code": "unconfirmed_start",
-      "index": 204,
+      "index": 200,
       "id": "asign-ev-et2025006728-2026-12-04"
     },
     {
       "code": "unconfirmed_start",
-      "index": 205,
+      "index": 201,
       "id": "asign-ev-et2026000222-2026-12-04"
     },
     {
       "code": "unconfirmed_start",
-      "index": 210,
+      "index": 206,
       "id": "asign-ev-et2026006201-2026-12-05"
     },
     {
       "code": "unconfirmed_start",
-      "index": 211,
+      "index": 207,
       "id": "asign-ev-et2026006315-2026-12-05"
     },
     {
       "code": "unconfirmed_start",
-      "index": 216,
+      "index": 212,
       "id": "asign-ev-et2026005821-2026-12-06"
     },
     {
       "code": "unconfirmed_start",
-      "index": 217,
+      "index": 213,
       "id": "asign-ev-et2026006616-2026-12-06"
     },
     {
       "code": "unconfirmed_start",
-      "index": 218,
+      "index": 214,
       "id": "koopzondag-2026-12-06"
     },
     {
       "code": "unconfirmed_start",
-      "index": 227,
+      "index": 223,
       "id": "asign-ev-et2026006174-2026-12-16"
     },
     {
       "code": "unconfirmed_start",
-      "index": 231,
+      "index": 227,
       "id": "asign-ev-et2026006685-2026-12-09"
     },
     {
       "code": "unconfirmed_start",
-      "index": 237,
+      "index": 233,
       "id": "asign-ev-et2026006044-2026-12-10"
     },
     {
       "code": "unconfirmed_start",
-      "index": 238,
+      "index": 234,
       "id": "asign-ev-et2026006061-2026-12-10"
     },
     {
       "code": "unconfirmed_start",
-      "index": 239,
+      "index": 235,
       "id": "asign-ev-et2026006095-2026-12-10"
     },
     {
       "code": "unconfirmed_start",
-      "index": 247,
+      "index": 243,
       "id": "stad-news-borgerhout-66d6eef576ce660545139265-t0r15-2026-12-11"
     },
     {
       "code": "unconfirmed_start",
-      "index": 252,
+      "index": 248,
       "id": "asign-ev-et2026006226-2026-12-12"
     },
     {
       "code": "unconfirmed_start",
-      "index": 257,
+      "index": 253,
       "id": "koopzondag-2026-12-13"
     },
     {
       "code": "unconfirmed_start",
-      "index": 270,
+      "index": 266,
       "id": "asign-ev-et2026005967-2026-12-17"
     },
     {
       "code": "unconfirmed_start",
-      "index": 271,
+      "index": 267,
       "id": "ebesluit-ev-2026-cbs-08112-2026-12-17"
     },
     {
       "code": "unconfirmed_start",
-      "index": 285,
+      "index": 281,
       "id": "asign-ev-et2026004247-2026-12-19"
     },
     {
       "code": "unconfirmed_start",
-      "index": 286,
+      "index": 282,
       "id": "asign-ev-et2026004671-2026-12-19"
     },
     {
       "code": "unconfirmed_start",
-      "index": 287,
+      "index": 283,
       "id": "asign-ev-et2026005880-2026-12-19"
     },
     {
       "code": "unconfirmed_start",
-      "index": 288,
+      "index": 284,
       "id": "asign-ev-et2026006124-2026-12-19"
     },
     {
       "code": "unconfirmed_start",
-      "index": 292,
+      "index": 288,
       "id": "asign-ev-et2025006109-2026-12-20"
     },
     {
       "code": "unconfirmed_start",
-      "index": 293,
+      "index": 289,
       "id": "koopzondag-2026-12-20"
     },
     {
       "code": "unconfirmed_start",
-      "index": 314,
+      "index": 310,
       "id": "asign-ev-et2026006785-2026-12-26"
     },
     {
       "code": "unconfirmed_start",
-      "index": 318,
+      "index": 314,
       "id": "asign-ev-et2026004301-2026-12-27"
     },
     {
       "code": "unconfirmed_start",
-      "index": 319,
+      "index": 315,
       "id": "koopzondag-2026-12-27"
     },
     {
       "code": "unconfirmed_start",
-      "index": 331,
+      "index": 327,
       "id": "asign-ev-et2025007265-2026-12-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 332,
+      "index": 328,
       "id": "asign-ev-et2026005091-2026-12-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 333,
+      "index": 329,
       "id": "ebesluit-ev-2026-cbs-07835-2026-12-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 334,
+      "index": 330,
       "id": "ebesluit-ev-2026-cbs-08113-2026-12-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 335,
+      "index": 331,
       "id": "ebesluit-ev-2026-cbs-08114-2026-12-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 336,
+      "index": 332,
       "id": "ebesluit-ev-2026-cbs-08115-2026-12-31"
     },
     {
       "code": "unconfirmed_start",
-      "index": 342,
+      "index": 338,
       "id": "asign-ev-et2025007265-2027-01-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 343,
+      "index": 339,
       "id": "asign-ev-et2026005091-2027-01-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 344,
+      "index": 340,
       "id": "asign-ev-et2026006605-2027-01-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 345,
+      "index": 341,
       "id": "project-608fe3749dc6b9660910da8b-fase-3-2027-01-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 346,
+      "index": 342,
       "id": "project-65af88d5bcb6dfe17b56eb18-fase-3-2027-01-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 347,
+      "index": 343,
       "id": "project-69d4e01eff0ca8b3330b381c-fase-3-2027-01-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 363,
+      "index": 359,
       "id": "asign-ev-et2026006274-2027-01-06"
     },
     {
       "code": "unconfirmed_start",
-      "index": 378,
+      "index": 374,
       "id": "asign-ev-et2026006478-2027-01-09"
     },
     {
       "code": "unconfirmed_start",
-      "index": 379,
+      "index": 375,
       "id": "asign-ev-et2026006647-2027-01-09"
     },
     {
       "code": "unconfirmed_start",
-      "index": 386,
+      "index": 382,
       "id": "asign-ev-et2026006635-2027-01-11"
     },
     {
       "code": "unconfirmed_start",
-      "index": 408,
+      "index": 404,
       "id": "asign-ev-et2026006557-2027-01-16"
     },
     {
       "code": "unconfirmed_start",
-      "index": 438,
+      "index": 434,
       "id": "asign-ev-et2026006646-2027-01-23"
     },
     {
       "code": "unconfirmed_start",
-      "index": 465,
+      "index": 435,
+      "id": "asign-ev-et2026006811-2027-01-23"
+    },
+    {
+      "code": "unconfirmed_start",
+      "index": 462,
       "id": "asign-ev-et2026003210-2027-01-30"
     },
     {
       "code": "unconfirmed_start",
-      "index": 542,
+      "index": 539,
       "id": "district-kal-f77653bdc54fcd2ccd84e092-2027-02-19"
     },
     {
       "code": "unconfirmed_start",
-      "index": 579,
+      "index": 576,
       "id": "project-69d4e01eff0ca8b3330b381c-fase-0-2027-03-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 580,
+      "index": 577,
       "id": "project-69d4e01eff0ca8b3330b381c-fase-4-2027-03-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 679,
+      "index": 676,
       "id": "ebesluit-2026-dcan-00733-2027-03-27-7bacf75e"
     },
     {
       "code": "unconfirmed_start",
-      "index": 694,
+      "index": 691,
       "id": "project-5ebcee18901c1f55f320daf0-fase-6c-2027-04-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 695,
+      "index": 692,
       "id": "project-65af88d5bcb6dfe17b56eb18-fase-4-2027-04-01"
     },
     {
       "code": "unconfirmed_start",
-      "index": 916,
+      "index": 913,
       "id": "ebesluit-ev-2026-dcan-00656-2027-05-30"
     },
     {

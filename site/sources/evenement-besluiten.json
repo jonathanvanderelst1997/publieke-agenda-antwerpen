@@ -3,10 +3,10 @@
   "bron": "https://ebesluit.antwerpen.be/",
   "methode": "eBesluit Antwerpen: besluiten over evenementen, muziekactiviteiten en het Districtsfonds, gelezen met vaste zinpatronen (lib/ebesluit-evenementen.mjs)",
   "leesversie": 3,
-  "generatedAt": "2026-12-02T04:30:00.279Z",
+  "generatedAt": "2026-12-03T03:56:00.020Z",
   "venster": {
-    "van": "2026-10-03",
-    "tot": "2027-04-01"
+    "van": "2026-10-04",
+    "tot": "2027-04-02"
   },
   "zoektermen": [
     "Evenementen",
