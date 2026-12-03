@@ -13,6 +13,7 @@ import { mergeEvents } from "../lib/merge-events.mjs";
 import { CITY_POSTCODES, DISTRICT_POSTCODES } from "../lib/postcodes.mjs";
 import { FORBIDDEN_KEYS, sourceDocument, validateSourceDocument } from "../lib/source-feed.mjs";
 import { FETCHERS } from "../lib/source-registry.mjs";
+import { ontbrekendeHuisnummers, plaatsKennis, plaatsSoort } from "../lib/vaste-adressen.mjs";
 import { run as runMarkets } from "../scripts/fetch-sources-markten.mjs";
 import { CHANNEL_GAP_MS, run as runDistricts } from "../scripts/fetch-sources-stad-districten.mjs";
 import { checkHealth } from "../scripts/sources-health.mjs";
@@ -270,6 +271,29 @@ test("markttitels en plaatsnamen", () => {
   assert.equal(placeName("FREDERIK VAN EEDENPLEIN"), "Frederik van Eedenplein");
   assert.equal(placeName("OUDEVAARTPLAATS - BLAUWTORENPLEIN"), "Oudevaartplaats - Blauwtorenplein");
   assert.equal(placeName("Laar (Borgerhout)"), "Laar (Borgerhout)");
+});
+
+test("GIPOD 21016653 op twee regels: de wekelijkse veiling staat op het plein Vrijdagmarkt, zonder huisnummermelding (#296)", () => {
+  // Zo schrijft GIPOD ze nu: de soort in gewone tekst, het plein in hoofdletters eronder. De eigenaar, 03-12-2026: "Ja, als plein".
+  const omschrijving = "Wekelijkse openbare veiling\nVRIJDAGMARKT";
+  assert.deepEqual(marketTitle(omschrijving), { title: "Wekelijkse openbare veiling Vrijdagmarkt", place: "Vrijdagmarkt" });
+  const basis = gipod.features[0];
+  const veiling = {
+    ...basis,
+    id: "INNAME_PUNT.21016653-2610020530",
+    geometry: { type: "Point", coordinates: [4.39867301, 51.2183471] },
+    properties: { ...basis.properties, GipodId: 21016653, Reference: "MA32", Description: omschrijving, Start: "2026-10-02T05:30:00Z", End: "2026-10-02T12:00:00Z" },
+  };
+  const marketList = parseMarketList({ features: [{ attributes: { id: "MA32", type: "Openbare markt", locatie: "VRIJDAGMARKT", postcode: "2000", district: "ANTWERPEN" } }] });
+  const { items } = marketsFromGipod({ features: [veiling] }, { now: NOW, marketList });
+  assert.deepEqual(items.map((item) => [item.id, item.title, item.location, item.inDistrict]), [["markt-ma32-2026-10-02", "Wekelijkse openbare veiling Vrijdagmarkt", "Vrijdagmarkt, 2000 Antwerpen", true]]);
+  // Een plein heeft geen huisnummer: de veiling komt niet op de lijst "Huisnummer ontbreekt" (scripts/sources-health.mjs).
+  const geo = (naam) => JSON.parse(fs.readFileSync(new URL(`../site/geo/${naam}`, import.meta.url), "utf8"));
+  const kennis = plaatsKennis({ straten: geo("straten.json"), stratenStad: geo("straten-stad.json"), wijken: geo("wijken.geo.json") });
+  assert.equal(plaatsSoort(items[0].location, kennis), "openbare_ruimte");
+  assert.deepEqual(ontbrekendeHuisnummers(items.map((item) => ({ ...item, sourceId: "stad-markten" })), TODAY, { kennis }), []);
+  // Zonder de splitsing stond "Wekelijkse openbare veiling" als plek, en dat telde als een gebouw zonder nummer.
+  assert.equal(plaatsSoort("Wekelijkse openbare veiling, 2000 Antwerpen", kennis), "gebouw");
 });
 
 test("GIPOD: één verzoek met filter, venster en bbox van de stad", () => {
