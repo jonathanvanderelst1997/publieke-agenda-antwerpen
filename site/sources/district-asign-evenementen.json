@@ -13,7 +13,7 @@
   ],
   "officialPublic": true,
   "method": "A-Sign laag 22 en 23: evenementendossiers in district Antwerpen, niet geweigerd of afgelast, één item per evenementdag; naam uit de handfiche, de automatische herkenning of een besluit, anders de soort, of wat en waar met 'naam onbekend'",
-  "retrievedAt": "2026-12-04T04:32:00.935Z",
+  "retrievedAt": "2026-12-04T21:16:28.890Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": null,
@@ -36,7 +36,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.2336.8360/agendapunten/26.1019.6710.2511",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -144,7 +144,7 @@
       "info": "Evenement van zaterdag 21 november tot zondag 13 december. Afbraak tot maandag 14 december. Naam automatisch herkend via de foorlijst van de stad (zelfde plein en periode). Evenementendossier ET2025006985 van de stad (A-Sign), laatst gewijzigd op 20 augustus 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -222,7 +222,7 @@
       "info": "Evenement van vrijdag 4 december 2026 tot zondag 3 januari 2027. Opbouw vanaf maandag 30 november, afbraak tot maandag 4 januari 2027. Naam automatisch herkend via de foorlijst van de stad (zelfde plein en periode). Evenementendossier ET2025006728 van de stad (A-Sign), laatst gewijzigd op 19 november 2025: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -310,7 +310,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.0234.7934/agendapunten/26.0630.3532.1854",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -419,7 +419,7 @@
       "info": "Parcours door 2 straten: Floraliënlaan en Middelheimlaan. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006201 van de stad (A-Sign), laatst gewijzigd op 12 november 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -472,7 +472,7 @@
       "info": "Parcours door 59 straten: onder meer Adriaan Brouwerstraat, Bataviastraat, Bonapartedok, Brouwersvliet. Evenement van zaterdag 5 december tot zondag 27 december. Opbouw vanaf maandag 30 november, afbraak tot zondag 3 januari 2027. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Evenementendossier ET2026006315 van de stad (A-Sign), laatst gewijzigd op 27 november 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -669,7 +669,7 @@
       "info": "Parcours door 26 straten: onder meer Argentiniëlaan, Belfaststraat, Bostonstraat, Canadalaan. Opbouw vanaf zaterdag 5 december. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026005821 van de stad (A-Sign), laatst gewijzigd op 21 oktober 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -777,7 +777,7 @@
       "info": "Parcours door 3 straten: Ankerrui, Tunnelplaats en Zwedenstraat. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006616 van de stad (A-Sign), laatst gewijzigd op 24 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -834,7 +834,7 @@
       "infoUrl": "https://www.fabiantua.com/activiteiten",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -881,7 +881,7 @@
       "info": "Parcours door 8 straten: onder meer De Keyserlei, Koningin Astridplein, Leysstraat, Meir. Evenement van woensdag 9 december 2026 tot maandag 11 januari 2027. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006470 van de stad (A-Sign), laatst gewijzigd op 2 december 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -979,7 +979,7 @@
       "info": "Soort vermoed via dezelfde route als een vorige keer; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006685 van de stad (A-Sign), laatst gewijzigd op 27 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1006,7 +1006,7 @@
       "stratenVolledig": true,
       "feiten": {
         "dossier": "ET2026006685",
-        "status": "technisch_advies_wordt_gevraagd",
+        "status": "technisch_advies_ontvangen",
         "bijgewerkt": "2026-11-27",
         "dagen": [
           "2026-12-09"
@@ -1037,7 +1037,7 @@
       "info": "Parcours door 7 straten: onder meer Artsen zonder Grenzenstraat, Jules Bordetstraat, Lamorinièrestraat, Lange Leemstraat. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006044 van de stad (A-Sign), laatst gewijzigd op 22 oktober 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1099,7 +1099,7 @@
       "info": "Parcours door 27 straten: onder meer Antoon van Dyckstraat, Belgiëlei, Breughelstraat, Charlottalei. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006061 van de stad (A-Sign), laatst gewijzigd op 21 oktober 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1203,7 +1203,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0730.8281/agendapunten/26.1116.5212.2300",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1280,8 +1280,8 @@
         "kern": [
           5,
           2,
-          13,
-          14
+          14,
+          13
         ],
         "routeMeter": 2540,
         "besluit": "2026_DCAN_00761"
@@ -1301,10 +1301,10 @@
       "postcodes": [
         "2060"
       ],
-      "info": "Soort vermoed via dezelfde route als een vorige keer; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006226 van de stad (A-Sign), laatst gewijzigd op 20 november 2026: aanvraag goedgekeurd.",
+      "info": "Soort vermoed via dezelfde route als een vorige keer; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006226 van de stad (A-Sign), laatst gewijzigd op 20 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1317,10 +1317,11 @@
       "straten": [
         "De Coninckplein"
       ],
+      "nietGoedgekeurd": true,
       "stratenVolledig": true,
       "feiten": {
         "dossier": "ET2026006226",
-        "status": "toelating_gegenereerd",
+        "status": "toelating_wordt_geverifieerd",
         "bijgewerkt": "2026-11-20",
         "dagen": [
           "2026-12-12"
@@ -1352,7 +1353,7 @@
       "infoUrl": "https://oudebadhuis.antwerpen.be/winter-plein-plezier-26",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1400,11 +1401,11 @@
       "postcodes": [
         "2020"
       ],
-      "info": "Verkeersvrije zone in de Schijfstraat. Organisatie: SAAMO Antwerpen vzw. Naam uit een goedgekeurd besluit in eBesluit (zelfde dag en plaats). Evenementendossier ET2026006174 van de stad (A-Sign), laatst gewijzigd op 9 november 2026: aanvraag goedgekeurd.",
+      "info": "Verkeersvrije zone in de Schijfstraat. Organisatie: SAAMO Antwerpen vzw. Naam uit een goedgekeurd besluit in eBesluit (zelfde dag en plaats). Evenementendossier ET2026006174 van de stad (A-Sign), laatst gewijzigd op 3 december 2026: aanvraag goedgekeurd.",
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0848.6954/agendapunten/26.1116.2667.0849",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1434,7 +1435,7 @@
       "feiten": {
         "dossier": "ET2026006174",
         "status": "aanvraag_goedgekeurd",
-        "bijgewerkt": "2026-11-09",
+        "bijgewerkt": "2026-12-03",
         "dagen": [
           "2026-12-16"
         ],
@@ -1467,7 +1468,7 @@
       "info": "Parcours door 30 straten: onder meer Bataviastraat, Bonapartedok, Entrepotkaai, Entrepotplaats. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026005967 van de stad (A-Sign), laatst gewijzigd op 14 oktober 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1578,7 +1579,7 @@
       "info": "Parcours door 25 straten: onder meer Ankerrui, Bataviastraat, Bonapartedok, Entrepotkaai. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026004247 van de stad (A-Sign), laatst gewijzigd op 7 oktober 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1678,7 +1679,7 @@
       "info": "Verkeersvrije zone in 5 straten: August Vermeylenlaan, Esmoreitlaan, Gloriantlaan, Thomas Morusplein en Thonetlaan. Opbouw vanaf vrijdag 4 december, afbraak tot woensdag 23 december. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026004671 van de stad (A-Sign), laatst gewijzigd op 13 november 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1757,7 +1758,7 @@
       "info": "Parcours door 20 straten: onder meer Appelmansstraat, Blauwmoezelstraat, Breydelstraat, De Keyserlei. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026005880 van de stad (A-Sign), laatst gewijzigd op 9 oktober 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1845,7 +1846,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.0482.4469/agendapunten/26.1102.2794.3302",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1898,7 +1899,7 @@
       "info": "Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2025006109 van de stad (A-Sign), laatst gewijzigd op 10 september 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -1954,7 +1955,7 @@
       "info": "Parcours door 23 straten: onder meer Appelmansstraat, Breydelstraat, De Keyserlei, Eiermarkt. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006785 van de stad (A-Sign), laatst gewijzigd op 30 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2052,7 +2053,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0902.4086.9111/agendapunten/26.0817.0256.1639",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2114,7 +2115,7 @@
       "info": "Verkeersvrije zone in 59 straten: onder meer Arsenaalstraat, Augustijnenstraat, Bergstraat, Cockerillkaai. Evenement op donderdag 31 december 2026 en vrijdag 1 januari 2027. Opbouw vanaf zaterdag 26 december, afbraak tot dinsdag 5 januari 2027. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Evenementendossier ET2025007265 van de stad (A-Sign), laatst gewijzigd op 28 september 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2296,7 +2297,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.2599.1753/agendapunten/26.1027.4878.2099",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2359,7 +2360,7 @@
       "info": "Verkeersvrije zone in 59 straten: onder meer Arsenaalstraat, Augustijnenstraat, Bergstraat, Cockerillkaai. Evenement op donderdag 31 december 2026 en vrijdag 1 januari 2027. Opbouw vanaf zaterdag 26 december, afbraak tot dinsdag 5 januari 2027. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Evenementendossier ET2025007265 van de stad (A-Sign), laatst gewijzigd op 28 september 2026: aanvraag goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2541,7 +2542,7 @@
       "infoUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.2599.1753/agendapunten/26.1027.4878.2099",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2601,7 +2602,7 @@
       "info": "Parcours door 16 straten: onder meer Blauwtorenplein, Bourlastraat, Drukkerijstraat, Frankrijklei. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006605 van de stad (A-Sign), laatst gewijzigd op 2 december 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2684,7 +2685,7 @@
       "info": "Parcours door 5 straten: Cockerillkaai, De Gerlachekaai, Gentplaats, Jan van Gentstraat en Van der Sweepstraat. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006274 van de stad (A-Sign), laatst gewijzigd op 7 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2744,7 +2745,7 @@
       "info": "Verkeersvrije zone in de Montebellostraat. Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006478 van de stad (A-Sign), laatst gewijzigd op 18 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2794,7 +2795,7 @@
       "info": "Verkeersvrije zone in de Dendermondestraat. Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006647 van de stad (A-Sign), laatst gewijzigd op 25 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2841,10 +2842,10 @@
       "postcodes": [
         "2020"
       ],
-      "info": "Parcours door 3 straten: Auguste Oleffestraat, Sint-Bernardsesteenweg en Sint-Catharinaplein. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006635 van de stad (A-Sign), laatst gewijzigd op 24 november 2026: aanvraag nog niet goedgekeurd.",
+      "info": "Parcours door 3 straten: Auguste Oleffestraat, Sint-Bernardsesteenweg en Sint-Catharinaplein. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026006635 van de stad (A-Sign), laatst gewijzigd op 3 december 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2870,7 +2871,7 @@
       "feiten": {
         "dossier": "ET2026006635",
         "status": "technisch_advies_wordt_gevraagd",
-        "bijgewerkt": "2026-11-24",
+        "bijgewerkt": "2026-12-03",
         "dagen": [
           "2027-01-11"
         ],
@@ -2907,7 +2908,7 @@
       "info": "Verkeersvrije zone in de Pol de Montstraat. Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006557 van de stad (A-Sign), laatst gewijzigd op 25 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -2957,7 +2958,7 @@
       "info": "Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026004820 van de stad (A-Sign), laatst gewijzigd op 19 augustus 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -3018,7 +3019,7 @@
       "info": "Verkeersvrije zone in 3 straten: Juul Persijnstraat, Multatuliplein en Prosper van Langendonckstraat. Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006646 van de stad (A-Sign), laatst gewijzigd op 30 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -3072,7 +3073,7 @@
       "info": "Verkeersvrije zone in de Lovelingstraat. Soort vermoed via de omschrijving in het dossier, wat vroeger op dezelfde plek gebeurde en het studentencharter; niet bevestigd. Een naam komt er pas als een besluit, een kalender of de organisator hem noemt. Evenementendossier ET2026006811 van de stad (A-Sign), laatst gewijzigd op 1 december 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [
@@ -3122,7 +3123,7 @@
       "info": "Parcours door 9 straten: onder meer Appelmansstraat, Breydelstraat, De Keyserlei, Franklin Rooseveltplaats. Het dossier noemt geen naam, en geen besluit, kalender, nieuwsbericht of organisatoragenda die we nakijken, zegt met zekerheid welk evenement er die dag op die plek is. Komt er een besluit (meestal 2 tot 6 weken vooraf) of een aankondiging, dan verschijnt de naam hier vanzelf. Evenementendossier ET2026003210 van de stad (A-Sign), laatst gewijzigd op 12 november 2026: aanvraag nog niet goedgekeurd.",
       "kind": "activity",
       "sourceUrl": "https://geodata.antwerpen.be/arcgissql/rest/services/P_ASign/ASign/MapServer/22",
-      "retrievedAt": "2026-12-04T04:32:00.935Z",
+      "retrievedAt": "2026-12-04T21:16:28.890Z",
       "reviewRequired": false,
       "inDistrict": true,
       "fasen": [

@@ -1,20 +1,20 @@
 {
  "schema": "vaagheid/1",
  "vandaag": "2026-12-04",
- "invoer": "e9faba21e0f9c309",
- "code": "aa75761efeab53af",
+ "invoer": "6b4f6851e46bddc3",
+ "code": "ae7aa221a61e4254",
  "agenda": {
   "items": 795,
   "vaag": 44,
   "aandeel": 5.5,
   "perPatroon": {
-   "wie-onbekend": 42,
+   "wie-onbekend": 45,
    "uur-onbekend": 40,
    "generieke-titel": 18,
    "uren-periode-onbekend": 16,
    "datum-bij-benadering": 14,
+   "info-leeg": 12,
    "vermoedelijk": 9,
-   "info-leeg": 8,
    "plek-via-bron": 2
   },
   "perGroep": {
@@ -49,8 +49,17 @@
      "uren-periode-onbekend": 3
     }
    },
+   "district-kalender": {
+    "items": 11,
+    "vaag": 0,
+    "patronen": {
+     "info-leeg": 11,
+     "wie-onbekend": 11,
+     "uren-periode-onbekend": 1
+    }
+   },
    "stad-markten": {
-    "items": 652,
+    "items": 649,
     "vaag": 0,
     "patronen": {}
    },
@@ -86,15 +95,6 @@
     "vaag": 0,
     "patronen": {}
    },
-   "district-kalender": {
-    "items": 8,
-    "vaag": 0,
-    "patronen": {
-     "wie-onbekend": 8,
-     "info-leeg": 7,
-     "uren-periode-onbekend": 1
-    }
-   },
    "district-ebesluit": {
     "items": 8,
     "vaag": 4,
@@ -112,11 +112,11 @@
   },
   "verboden": {},
   "zonderMarkten": {
-   "items": 143,
+   "items": 146,
    "vaag": 44
   },
   "district": {
-   "items": 139,
+   "items": 142,
    "vaag": 42
   }
  },
@@ -162,8 +162,15 @@
      "uur-niet-in-bron": 10
     }
    },
+   "district-kalender": {
+    "items": 11,
+    "vaag": 1,
+    "patronen": {
+     "uur-niet-in-bron": 1
+    }
+   },
    "stad-markten": {
-    "items": 652,
+    "items": 649,
     "vaag": 0,
     "patronen": {}
    },
@@ -197,13 +204,6 @@
     "vaag": 0,
     "patronen": {}
    },
-   "district-kalender": {
-    "items": 8,
-    "vaag": 1,
-    "patronen": {
-     "uur-niet-in-bron": 1
-    }
-   },
    "district-ebesluit": {
     "items": 8,
     "vaag": 8,
@@ -221,12 +221,12 @@
   "verboden": {}
  },
  "straten": {
-  "items": 492,
-  "vaag": 270,
-  "aandeel": 54.9,
+  "items": 491,
+  "vaag": 273,
+  "aandeel": 55.6,
   "perPatroon": {
    "periode-onbekend": 162,
-   "wat-zegt-stad-niet": 71,
+   "wat-zegt-stad-niet": 75,
    "uur-onbekend": 66,
    "start-werken-onbekend": 50,
    "generieke-titel": 47,
@@ -238,15 +238,15 @@
    "straten-niet-bekend": 11,
    "doel-onbekend": 6,
    "vermoedelijk": 6,
-   "werf-zonder-doel": 6,
-   "naam-stad-niet": 2
+   "werf-zonder-doel": 5,
+   "naam-stad-niet": 1
   },
   "perGroep": {
    "publicSpace:event": {
-    "items": 51,
-    "vaag": 49,
+    "items": 50,
+    "vaag": 48,
     "patronen": {
-     "uur-onbekend": 49,
+     "uur-onbekend": 48,
      "wat-zegt-dossier-niet": 44,
      "wat-zegt-stad-niet": 44,
      "generieke-titel": 32,
@@ -254,32 +254,32 @@
      "plek-verspreid": 14,
      "uren-parkeerverbod-onbekend": 14,
      "straten-niet-bekend": 11,
-     "vermoedelijk": 4,
-     "naam-stad-niet": 2
+     "vermoedelijk": 3,
+     "naam-stad-niet": 1
     },
-    "meerDanEen": 51,
-    "losse": 34,
-    "losseVaag": 32
+    "meerDanEen": 50,
+    "losse": 33,
+    "losseVaag": 31
    },
    "works": {
-    "items": 61,
-    "vaag": 8,
+    "items": 58,
+    "vaag": 7,
     "patronen": {
-     "werf-zonder-doel": 6,
+     "werf-zonder-doel": 5,
      "generieke-titel": 2
     },
-    "meerDanEen": 60,
-    "losse": 61,
-    "losseVaag": 8
+    "meerDanEen": 57,
+    "losse": 58,
+    "losseVaag": 7
    },
    "publicSpace:sgw": {
-    "items": 34,
-    "vaag": 27,
+    "items": 37,
+    "vaag": 31,
     "patronen": {
-     "wat-zegt-stad-niet": 27
+     "wat-zegt-stad-niet": 31
     },
-    "losse": 20,
-    "losseVaag": 13
+    "losse": 21,
+    "losseVaag": 15
    },
    "terraces": {
     "items": 162,
@@ -291,23 +291,23 @@
     "losseVaag": 1
    },
    "agenda:stad-markten": {
-    "items": 79,
+    "items": 78,
     "vaag": 0,
     "patronen": {},
-    "losse": 79,
+    "losse": 78,
     "losseVaag": 0
    },
    "agenda:district-asign-evenementen": {
-    "items": 16,
-    "vaag": 16,
+    "items": 17,
+    "vaag": 17,
     "patronen": {
-     "uur-onbekend": 15,
+     "uur-onbekend": 16,
      "generieke-titel": 13,
-     "vermoedelijk": 2
+     "vermoedelijk": 3
     },
     "meerDanEen": 12,
-    "losse": 16,
-    "losseVaag": 16
+    "losse": 17,
+    "losseVaag": 17
    },
    "publicSpace:parking": {
     "items": 32,
@@ -352,29 +352,29 @@
    }
   },
   "detail": {
-   "metOntbreekt": 318,
-   "meerDanEen": 123,
-   "zinnen": 594,
+   "metOntbreekt": 319,
+   "meerDanEen": 119,
+   "zinnen": 584,
    "perPatroon": {
-    "niet-in-de-bron": 111,
-    "huisnummers-niet-gepubliceerd": 42,
-    "beheerder-geen-omschrijving": 9,
-    "organisator-niet-gepubliceerd": 7,
-    "uren-niet-gepubliceerd": 5
+    "niet-in-de-bron": 107,
+    "huisnummers-niet-gepubliceerd": 41,
+    "beheerder-geen-omschrijving": 8,
+    "organisator-niet-gepubliceerd": 6,
+    "uren-niet-gepubliceerd": 4
    }
   },
   "verboden": {},
   "uniek": {
-   "kaarten": 457,
-   "vaag": 241
+   "kaarten": 456,
+   "vaag": 244
   },
   "losse": {
-   "kaarten": 292,
-   "vaag": 74
+   "kaarten": 289,
+   "vaag": 75
   },
   "ingeklapt": {
    "regels": 31,
-   "kaarten": 200,
+   "kaarten": 202,
    "perSoort": {
     "aanvragen": {
      "regels": 3,
@@ -390,7 +390,7 @@
     },
     "werfzones": {
      "regels": 7,
-     "kaarten": 14
+     "kaarten": 16
     }
    }
   },
@@ -410,9 +410,9 @@
     "ingeklapt": 2
    },
    "Vrijdagmarkt": {
-    "kaarten": 45,
+    "kaarten": 44,
     "vaag": 15,
-    "losseKaarten": 36,
+    "losseKaarten": 35,
     "losseVaag": 6,
     "ingeklapt": 1
    },
@@ -439,8 +439,8 @@
    },
    "Kloosterstraat": {
     "kaarten": 34,
-    "vaag": 20,
-    "losseKaarten": 16,
+    "vaag": 21,
+    "losseKaarten": 15,
     "losseVaag": 2,
     "ingeklapt": 2
    },
@@ -460,9 +460,9 @@
    },
    "Kammenstraat": {
     "kaarten": 24,
-    "vaag": 13,
+    "vaag": 14,
     "losseKaarten": 16,
-    "losseVaag": 5,
+    "losseVaag": 6,
     "ingeklapt": 2
    },
    "Isabella Brantstraat": {
@@ -508,8 +508,8 @@
     "ingeklapt": 0
    },
    "Pieter Coeckelaan": {
-    "kaarten": 4,
-    "vaag": 2,
+    "kaarten": 5,
+    "vaag": 3,
     "losseKaarten": 2,
     "losseVaag": 0,
     "ingeklapt": 1
@@ -564,9 +564,9 @@
     "ingeklapt": 1
    },
    "Van Kerckhovenstraat": {
-    "kaarten": 17,
+    "kaarten": 16,
     "vaag": 6,
-    "losseKaarten": 12,
+    "losseKaarten": 11,
     "losseVaag": 1,
     "ingeklapt": 1
    },
@@ -688,23 +688,35 @@
  },
  "vergelijking": {
   "vorige": {
-   "invoer": "c73a7ba50861530a",
-   "code": "d28f4704509cfacf"
+   "invoer": "e9faba21e0f9c309",
+   "code": "aa75761efeab53af"
   },
   "agenda": {
-   "ok": true,
-   "stijging": 0.1,
-   "gestegen": []
+   "ok": false,
+   "stijging": 0,
+   "gestegen": [
+    {
+     "id": "info-leeg",
+     "van": 8,
+     "naar": 12
+    }
+   ]
   },
   "eventpaginas": {
    "ok": true,
-   "stijging": 0.1,
+   "stijging": 0,
    "gestegen": []
   },
   "straten": {
-   "ok": true,
-   "stijging": -2,
-   "gestegen": []
+   "ok": false,
+   "stijging": 0.7,
+   "gestegen": [
+    {
+     "id": "wat-zegt-stad-niet",
+     "van": 71,
+     "naar": 75
+    }
+   ]
   },
   "buiten": {
    "ok": true,
