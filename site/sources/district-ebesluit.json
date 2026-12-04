@@ -14,9 +14,14 @@
   "officialPublic": true,
   "method": "eBesluit Antwerpen: gepubliceerde districtsbesluiten voor foren en feestdagmarkten",
   "retrievedAt": "2026-12-03T03:46:35.335Z",
-  "fetchStatus": "ok",
+  "fetchStatus": "error",
   "maxAgeHours": 48,
   "contentVersion": "ebesluit-v2|2026-2027|8|8",
+  "lastSuccessAt": "2026-12-03T03:46:35.335Z",
+  "lastError": {
+    "code": "source_timeout",
+    "at": "2026-12-04T04:19:37.824Z"
+  },
   "items": [
     {
       "id": "ebesluit-2026-dcan-00002-2026-04-05-018b14f7",

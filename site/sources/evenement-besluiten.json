@@ -3,10 +3,10 @@
   "bron": "https://ebesluit.antwerpen.be/",
   "methode": "eBesluit Antwerpen: besluiten over evenementen, muziekactiviteiten en het Districtsfonds, gelezen met vaste zinpatronen (lib/ebesluit-evenementen.mjs)",
   "leesversie": 3,
-  "generatedAt": "2026-12-03T03:56:00.020Z",
+  "generatedAt": "2026-12-04T04:29:44.912Z",
   "venster": {
-    "van": "2026-10-04",
-    "tot": "2027-04-02"
+    "van": "2026-10-05",
+    "tot": "2027-04-03"
   },
   "zoektermen": [
     "Evenementen",
@@ -1610,7 +1610,7 @@
       "status": "goedkeuring",
       "orgaan": "districtscollege Hoboken",
       "zitting": "2026-12-02",
-      "gepubliceerd": false,
+      "gepubliceerd": true,
       "gelezen": false,
       "naam": "15 januari 2027. Programma",
       "organisator": null,
