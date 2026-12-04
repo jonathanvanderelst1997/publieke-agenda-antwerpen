@@ -8,7 +8,13 @@
 // item met een officiële pagina (een ontmoetingscentrum van het district of een persbericht van het district) wordt
 // op die pagina zelf opnieuw nagekeken: titel, dag en adres. Lukt dat niet, dan valt het item weg.
 //
+// Daarnaast, in dezelfde ronde: wat Brain uit de nieuwsbrief van het district in de postbus van de eigenaar als zeker
+// las (contract C7, lib/districtsnieuwsbrief-brain.mjs). Dezelfde activiteit op dezelfde dag staat er één keer. Heeft
+// de Gateway die levering even niet (een herstart), dan blijven de activiteiten uit de vorige nieuwsbrief die nog
+// komen.
+//
 //   DISTRICTSKALENDER_BRAIN_URL overschrijft de standaard-URL van de Gateway.
+//   DISTRICTSNIEUWSBRIEF_BRAIN_URL overschrijft die van de nieuwsbrief.
 //
 //   node scripts/fetch-sources-district.mjs            schrijft het bronbestand
 //   node scripts/fetch-sources-district.mjs --dry-run  toont alleen aantallen, schrijft niets
@@ -17,6 +23,7 @@ import { fileURLToPath } from "node:url";
 
 import { DISTRICT_PAGE_UUID, parseDistrictPage } from "../lib/district-parser.mjs";
 import { DEFAULT_DISTRICTSKALENDER_URL, adresOpPagina, isKalenderPagina, itemFromKalender, titelOpPagina, validateDistrictskalenderFeed } from "../lib/districtskalender-brain.mjs";
+import { DEFAULT_DISTRICTSNIEUWSBRIEF_URL, NIEUWSBRIEF_ID_PREFIX, itemFromNieuwsbrief, sleutel, validateDistrictsnieuwsbriefFeed } from "../lib/districtsnieuwsbrief-brain.mjs";
 import { FetchError, USER_AGENT, errorCodeOf, fetchWithTimeout, guardShrink, isMainModule, isWeigeringCode, keepPreviousOnError, readSourceDocument, screenItems, statusEntry, suspiciousDrop, upcomingCount, writeSourceDocument } from "../lib/fetch-util.mjs";
 import { dateOnPage, pageText } from "../lib/mail-signals.mjs";
 import { brusselsDate } from "../lib/html-text.mjs";
@@ -78,9 +85,37 @@ async function officielePagina(fetchImpl, startUrl) {
   throw new FetchError("too_many_redirects");
 }
 
+// De nieuwsbrief van het district via de Brain Gateway (C7). Geeft { items, version }, of null als de Gateway niets
+// bruikbaars had. Werpt nooit.
+async function nieuwsbriefVanBrain({ fetchImpl, env, retrievedAt, today, log }) {
+  const endpoint = String(env.DISTRICTSNIEUWSBRIEF_BRAIN_URL || DEFAULT_DISTRICTSNIEUWSBRIEF_URL);
+  try {
+    if (!/^https:\/\//.test(endpoint)) throw new FetchError("invalid_endpoint");
+    const response = await fetchWithTimeout(fetchImpl, endpoint, { headers: { "user-agent": USER_AGENT, accept: "application/json" }, redirect: "error" });
+    if (response.status !== 200) {
+      log(JSON.stringify({ source: SOURCE_ID, via: "brain-nieuwsbrief", fetchStatus: "error", errorCode: `brain_http_${response.status}` }));
+      return null;
+    }
+    const text = await response.text();
+    const payload = JSON.parse(text);
+    const validation = validateDistrictsnieuwsbriefFeed(payload, { byteLength: Buffer.byteLength(text, "utf8") });
+    if (!validation.ok) {
+      log(JSON.stringify({ source: SOURCE_ID, via: "brain-nieuwsbrief", fetchStatus: "error", errorCode: "brain_invalid_payload", violations: validation.errors.length }));
+      return null;
+    }
+    const items = payload.items
+      .filter((entry) => (entry.end ?? entry.start).slice(0, 10) >= today)
+      .map((entry) => itemFromNieuwsbrief(entry, { retrievedAt }));
+    return { items, version: payload.generated_on };
+  } catch (error) {
+    log(JSON.stringify({ source: SOURCE_ID, via: "brain-nieuwsbrief", fetchStatus: "error", errorCode: `brain_${errorCodeOf(error)}` }));
+    return null;
+  }
+}
+
 // De districtskalender via de Brain Gateway, als www.antwerpen.be weigert. Geeft het statusitem, of null als de
 // Gateway niets bruikbaars had: dan blijft de vorige stand staan met de weigering als reden.
-async function vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryRun }) {
+async function vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryRun, previous = null }) {
   const endpoint = String(env.DISTRICTSKALENDER_BRAIN_URL || DEFAULT_DISTRICTSKALENDER_URL);
   let payload;
   try {
@@ -121,6 +156,15 @@ async function vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryR
     }
     items.push(itemFromKalender(entry, { retrievedAt }));
   }
+  // De nieuwsbrief van het district (C7): alleen wat de kalender van Brain nog niet heeft.
+  const nieuwsbrief = await nieuwsbriefVanBrain({ fetchImpl, env, retrievedAt, today, log });
+  const nieuwsbriefItems = nieuwsbrief?.items
+    ?? (previous?.items ?? []).filter((one) => String(one.id).startsWith(NIEUWSBRIEF_ID_PREFIX) && (one.endDate ?? one.date) >= today);
+  const alInDeKalender = new Set(items.map((one) => sleutel(one.title, one.date)));
+  for (const one of nieuwsbriefItems) {
+    if (alInDeKalender.has(sleutel(one.title, one.date))) { count("al_in_de_kalender"); continue; }
+    items.push(one);
+  }
   const screened = screenItems(items);
   if (dryRun) {
     log(JSON.stringify({ source: SOURCE_ID, via: "brain", dryRun: true, items: screened.items.length, reasons }));
@@ -131,9 +175,9 @@ async function vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryR
   const document = writeSourceDocument(
     rootDir,
     SOURCE_ID,
-    sourceDocument(SOURCE_ID, { retrievedAt, fetchStatus: "ok", contentVersion: `brain|${payload.generated_on}`, items: screened.items })
+    sourceDocument(SOURCE_ID, { retrievedAt, fetchStatus: "ok", contentVersion: `brain|${payload.generated_on}|nb-${nieuwsbrief?.version ?? "vorige"}`, items: screened.items })
   );
-  log(JSON.stringify({ source: SOURCE_ID, via: "brain", fetchStatus: "ok", items: document.items.length, reasons, rejected: screened.rejected }));
+  log(JSON.stringify({ source: SOURCE_ID, via: "brain", fetchStatus: "ok", items: document.items.length, nieuwsbrief: nieuwsbrief ? "ok" : "vorige", reasons, rejected: screened.rejected }));
   return statusEntry(SOURCE_ID, { fetchStatus: "ok", retrievedAt, itemCount: document.items.length });
 }
 
@@ -150,7 +194,7 @@ export async function run({ fetch: fetchImpl = globalThis.fetch, clock = () => n
     log(JSON.stringify({ source: SOURCE_ID, fetchStatus: "error", errorCode: code }));
     // De site weigert automatische lezers: dan wat de eigenaar op zijn tik liet lezen, via Brain (zie boven).
     if (isWeigeringCode(code)) {
-      const viaBrain = await vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryRun });
+      const viaBrain = await vanBrain({ fetchImpl, env, rootDir, retrievedAt, today, log, dryRun, previous });
       if (viaBrain) return [viaBrain];
     }
     return [keepPreviousOnError(rootDir, SOURCE_ID, previous, code, { dryRun })];
