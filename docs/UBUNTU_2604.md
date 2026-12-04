@@ -54,6 +54,15 @@ breuk.
 
 ## Faalt het oordeel
 
+0. **Kijk eerst of het aan de data lag.** De controle op 24.04 draait pas nadat de
+   proef klaar is, dus een kwartier later en met andere live data. Een bron die
+   tijdens de proef even niets of te weinig gaf, lijkt dan een breuk van 26.04.
+   Vergelijk in beide logboeken de regels met aantallen (bv. `parkeerHuisnummers`,
+   `publicSpaceCount`, `straatSnapshots`) en kijk of de echte verversing van die
+   ochtend (die al op 26.04 draait) groen was. Zo was het op 04-12-2026 (#304):
+   A-Sign gaf tijdens de proef geen enkel parkeerverbod, de historiek nam dat over,
+   en de toets `de historiek bevat weer parkeerverboden` faalde. Hersteld in de code
+   (`publiekeRuimteKrimp` in `lib/live-history.mjs`), niet door iets vast te zetten.
 1. **Meteen, als voorzorg:** zet `ubuntu-24.04` vast in plaats van
    `ubuntu-latest`, in `.github/workflows/refresh.yml` (alle jobs) en in
    `.github/workflows/ci.yml` (alle jobs behalve `ubuntu-26.04-proef` en
