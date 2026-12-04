@@ -14,10 +14,10 @@
   ],
   "officialPublic": true,
   "method": "AWV WFS Werf_Innames en Werf_Lokale_omleidingen: bevestigde innames met GIPOD-id die de districtsgrens raken en vandaag nog lopen of komen; vaste velden, tekst alleen via een woordenlijst",
-  "retrievedAt": "2026-12-04T04:29:08.694Z",
+  "retrievedAt": "2026-12-04T21:14:09.715Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
-  "contentVersion": "2026-12-03",
+  "contentVersion": "2026-12-04",
   "items": [
     {
       "gipodId": 12329796,
@@ -2044,116 +2044,6 @@
       "innames": 1
     },
     {
-      "gipodId": 20717466,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Volledige rijbaan"
-      ],
-      "doorgang": [],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [
-        "alle verkeer"
-      ],
-      "lokaleOmleidingen": 1,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
-      "gipodId": 20717468,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Volledige rijbaan"
-      ],
-      "doorgang": [],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [
-        "alle verkeer"
-      ],
-      "lokaleOmleidingen": 1,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
-      "gipodId": 20741882,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Mobiele werf",
-        "Pechstrook"
-      ],
-      "doorgang": [
-        "1 rijstrook"
-      ],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [],
-      "lokaleOmleidingen": 0,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
-      "gipodId": 20757756,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Rijstrook 1",
-        "Mobiele werf"
-      ],
-      "doorgang": [
-        "2 rijstroken"
-      ],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [],
-      "lokaleOmleidingen": 0,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
       "gipodId": 20853985,
       "werfId": 56337,
       "afdeling": "TO",
@@ -3129,7 +3019,7 @@
       ],
       "lokaleOmleidingen": 2,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-29",
+      "gewijzigd": "2026-12-04",
       "innames": 1
     },
     {
@@ -3160,7 +3050,7 @@
       ],
       "lokaleOmleidingen": 1,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-29",
+      "gewijzigd": "2026-12-04",
       "innames": 1
     },
     {
@@ -3190,7 +3080,7 @@
       "omleidingVoor": [],
       "lokaleOmleidingen": 0,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-29",
+      "gewijzigd": "2026-12-04",
       "innames": 1
     },
     {
@@ -3220,7 +3110,7 @@
       "omleidingVoor": [],
       "lokaleOmleidingen": 0,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-29",
+      "gewijzigd": "2026-12-04",
       "innames": 1
     },
     {
@@ -3250,7 +3140,7 @@
       "omleidingVoor": [],
       "lokaleOmleidingen": 0,
       "opUvRoute": false,
-      "gewijzigd": "2026-11-29",
+      "gewijzigd": "2026-12-04",
       "innames": 1
     },
     {
@@ -5811,124 +5701,6 @@
       "innames": 1
     },
     {
-      "gipodId": 21059764,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [
-        "Fase 34"
-      ],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Volledige rijbaan"
-      ],
-      "doorgang": [],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [
-        "alle verkeer"
-      ],
-      "lokaleOmleidingen": 1,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
-      "gipodId": 21059766,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [
-        "Fase 34"
-      ],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Volledige rijbaan"
-      ],
-      "doorgang": [],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [
-        "alle verkeer"
-      ],
-      "lokaleOmleidingen": 1,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
-      "gipodId": 21059768,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [
-        "Fase 34"
-      ],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Mobiele werf",
-        "Pechstrook"
-      ],
-      "doorgang": [
-        "1 rijstrook"
-      ],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [],
-      "lokaleOmleidingen": 0,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
-      "gipodId": 21059770,
-      "werfId": 52105,
-      "afdeling": "Antwerpen",
-      "soort": [
-        "Structureel onderhoud",
-        "Rijbaan excl. riolering",
-        "Signalisatie"
-      ],
-      "fasen": [
-        "Fase 34"
-      ],
-      "date": "2026-11-30",
-      "endDate": "2026-12-05",
-      "innametypes": [
-        "Rijstrook 1",
-        "Mobiele werf"
-      ],
-      "doorgang": [
-        "2 rijstroken"
-      ],
-      "snelheidsbeperking": false,
-      "doorsteek": false,
-      "bypass": [],
-      "omleidingVoor": [],
-      "lokaleOmleidingen": 0,
-      "opUvRoute": false,
-      "gewijzigd": "2026-11-26",
-      "innames": 1
-    },
-    {
       "gipodId": 21080533,
       "werfId": 56675,
       "afdeling": "Antwerpen",
@@ -7114,6 +6886,37 @@
       "lokaleOmleidingen": 0,
       "opUvRoute": false,
       "gewijzigd": "2026-12-03",
+      "innames": 1
+    },
+    {
+      "gipodId": 21100248,
+      "werfId": 56777,
+      "afdeling": "Antwerpen",
+      "soort": [
+        "Structureel onderhoud",
+        "Signalisatie",
+        "Mobiel"
+      ],
+      "fasen": [
+        "Fase 1"
+      ],
+      "date": "2026-12-01",
+      "endDate": "2027-01-31",
+      "innametypes": [
+        "Mobiele werf",
+        "Middenberm",
+        "Zijberm"
+      ],
+      "doorgang": [
+        "1 rijstrook"
+      ],
+      "snelheidsbeperking": false,
+      "doorsteek": false,
+      "bypass": [],
+      "omleidingVoor": [],
+      "lokaleOmleidingen": 0,
+      "opUvRoute": false,
+      "gewijzigd": "2026-12-04",
       "innames": 1
     }
   ]

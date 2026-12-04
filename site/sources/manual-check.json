@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T04:31:53.323Z",
+  "checkedAt": "2026-12-04T21:16:24.060Z",
   "sources": [
     {
       "sourceId": "bloc2030-wintermagie",
@@ -14,17 +14,6 @@
       "since": null
     },
     {
-      "sourceId": "bloc2030-wintermarkt",
-      "url": "https://bloc2030.antwerpen.be/wintermarkt",
-      "status": "ok",
-      "httpStatus": 200,
-      "missing": [],
-      "items": [
-        "wintermarkt-bloc-2030-2026-12-15"
-      ],
-      "since": null
-    },
-    {
       "sourceId": "muhka-inbox-s-w-2",
       "url": "https://www.muhka.be/exhibitions/inbox-s-w-2/",
       "status": "ok",
@@ -32,17 +21,6 @@
       "missing": [],
       "items": [
         "tentoonstelling-s-w-2-muhka-2026-11-27-2027-01-10"
-      ],
-      "since": null
-    },
-    {
-      "sourceId": "oudebadhuis-kopcert-bando",
-      "url": "https://oudebadhuis.antwerpen.be/bando",
-      "status": "ok",
-      "httpStatus": 200,
-      "missing": [],
-      "items": [
-        "kopcert-xl-bando-het-oude-badhuis-2026-12-04"
       ],
       "since": null
     }

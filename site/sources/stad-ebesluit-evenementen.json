@@ -13,7 +13,7 @@
   ],
   "officialPublic": true,
   "method": "eBesluit Antwerpen: goedgekeurde collegebesluiten over evenementen en muziekactiviteiten met een plaats in een ander district van de stad, gelezen met vaste zinpatronen",
-  "retrievedAt": "2026-12-04T04:29:44.912Z",
+  "retrievedAt": "2026-12-04T21:14:12.886Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": "ebesluit-evenementen-v3|2026-10-05|32|1",
@@ -35,7 +35,7 @@
       "info": "Toelating voor een muziekactiviteit door het college van burgemeester en schepenen (zitting van 27 november). Organisatie: Wijkcomité Willibrordus vzw.",
       "kind": "activity",
       "sourceUrl": "https://ebesluit.antwerpen.be/zittingen/25.0918.4137.8891/agendapunten/26.1116.7863.4727",
-      "retrievedAt": "2026-12-04T04:29:44.912Z",
+      "retrievedAt": "2026-12-04T21:14:12.886Z",
       "reviewRequired": false,
       "inDistrict": false
     }
