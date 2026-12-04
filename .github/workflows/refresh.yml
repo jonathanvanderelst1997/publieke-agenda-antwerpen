@@ -723,17 +723,23 @@ jobs:
           set -euo pipefail
           # Eerst de meldingen (geen fout), in een eigen issue: een website die ons weigert (sinds 23-10-2026
           # www.antwerpen.be) en een komende activiteit in een gebouw zonder huisnummer. Elke regel komt maar één keer:
-          # alleen regels die nog nergens in het issue staan (body of een reactie), gaan in een nieuwe reactie. De regels
-          # hebben geen tijdstippen; dezelfde toestand geeft dus geen nieuwe reactie.
+          # alleen regels die nog nergens in een meldingsissue staan (body of een reactie), gaan in een nieuwe reactie. De
+          # regels hebben geen tijdstippen; dezelfde toestand geeft dus geen nieuwe reactie. Ook een gesloten meldingsissue
+          # telt mee (#296, 04-12-2026): wie een melding afhandelt en sluit, krijgt dezelfde bekende toestand (de weigering
+          # van www.antwerpen.be) niet de volgende ochtend als nieuw issue terug; alleen een nieuwe regel opent er weer een.
           melding=$(printf '%s\n' "${MELDING:-}" | LC_ALL=C.UTF-8 tr -d '`@<>[]|' | sed -n '1,40p')
           if [ -n "${melding//[[:space:]]/}" ]; then
             mtitel="Melding: publieke agenda"
             mnum=$(gh issue list --state open --search "\"${mtitel}\" in:title" --json number,title \
               --jq "map(select(.title == \"${mtitel}\")) | .[0].number // empty")
+            malle=$(gh issue list --state all --limit 30 --search "\"${mtitel}\" in:title" --json number,title \
+              --jq "map(select(.title == \"${mtitel}\")) | .[].number" 2>/dev/null || true)
             mvorige=""
-            if [ -n "$mnum" ]; then
-              mvorige=$(gh issue view "$mnum" --json body,comments --jq '([.body] + [.comments[].body]) | join("\n")' 2>/dev/null || true)
-            fi
+            for mn in $mnum $malle; do
+              [[ "$mn" =~ ^[0-9]+$ ]] || continue
+              mvorige+=$(gh issue view "$mn" --json body,comments --jq '([.body] + [.comments[].body]) | join("\n")' 2>/dev/null || true)
+              mvorige+=$'\n'
+            done
             nieuw=""
             while IFS= read -r zin; do
               [ -z "$zin" ] && continue

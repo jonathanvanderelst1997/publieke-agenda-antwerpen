@@ -328,3 +328,48 @@ test("alarm: de reactie noemt de falende bronnen en lagen met hun foutcode, zoda
     fs.rmSync(temp, { recursive: true, force: true });
   }
 });
+
+// Issue #296 (04-12-2026): een afgehandeld en gesloten meldingsissue kwam de volgende ochtend als nieuw issue terug, met
+// dezelfde bekende weigering van www.antwerpen.be. Nu telt ook de tekst van een gesloten meldingsissue: een bekende regel
+// opent geen nieuw issue; een nieuwe regel wel, alleen die. Een nagebootste gh, geen netwerk; verzonnen data.
+test("melding: een regel uit een gesloten meldingsissue opent geen nieuw issue; een nieuwe regel wel", { skip: spawnSync("bash", ["-c", "command -v jq"]).status === 0 ? false : "bash of jq ontbreekt" }, () => {
+  const alarm = leesWerkstroom(workflow).get("alarm").steps.find((s) => s.name === "Alarm-issue openen of aanvullen");
+  assert.ok(alarm?.run);
+  assert.match(alarm.run, /gh issue list --state all --limit 30 --search "\\"\$\{mtitel\}\\" in:title"/);
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), "melding-gesloten-"));
+  try {
+    const bin = path.join(temp, "bin");
+    fs.mkdirSync(bin);
+    // Geen open meldingsissue; issue 7 is gesloten en bevat GH_GESLOTEN. "issue create" schrijft de tekst weg.
+    fs.writeFileSync(path.join(bin, "gh"), [
+      "#!/usr/bin/env bash",
+      'case "$1 $2 $3 $4" in',
+      '  "issue list --state open") echo "" ;;',
+      '  "issue list --state all") echo 7 ;;',
+      '  "issue view 7 --json") cat "$GH_GESLOTEN" ;;',
+      '  "issue create --title"*) printf "%s" "$6" > "$GH_UIT" ;;',
+      "  *) exit 3 ;;",
+      "esac",
+      "",
+    ].join("\n"), { mode: 0o755 });
+    const zin = "www.antwerpen.be weigert ons sinds 23-10-2026; de agenda toont de laatst bekende activiteiten (laatste goede lezing 22-10-2026) tot hun eigen datum voorbij is. Bronnen: district-kalender.";
+    const huis = "Huisnummer ontbreekt: 18-11-2026, Lezing: Zaal Proef (district-kalender)";
+    const gesloten = path.join(temp, "gesloten.txt");
+    fs.writeFileSync(gesloten, `${zin}\n\nGeen fout: de agenda toont alles.`);
+    const draai = (naam, melding) => {
+      const uit = path.join(temp, `${naam}.txt`);
+      const env = { ...process.env, PATH: `${bin}:${process.env.PATH}`, GH_UIT: uit, GH_GESLOTEN: gesloten, GH_TOKEN: "proef", GH_REPO: "proef/agenda", RUN_URL: "https://github.com/proef/agenda/actions/runs/1", EVENT: "schedule", REASON: "", R_REFRESH: "success", R_PUBLISH: "success", R_HEALTH: "success", R_FRESH: "success", BRON: "", MELDING: melding };
+      const r = spawnSync("bash", ["-c", alarm.run], { env, encoding: "utf8" });
+      assert.equal(r.status, 0, r.stderr);
+      return { tekst: fs.existsSync(uit) ? fs.readFileSync(uit, "utf8") : null, stdout: r.stdout };
+    };
+    const bekend = draai("bekend", zin);
+    assert.equal(bekend.tekst, null, "de bekende weigering opent geen nieuw issue");
+    assert.match(bekend.stdout, /Elke melding staat al in issue/);
+    const nieuw = draai("nieuw", `${zin}\n${huis}`);
+    assert.ok(nieuw.tekst && nieuw.tekst.startsWith(`${huis}\n`), nieuw.tekst);
+    assert.ok(!nieuw.tekst.includes(zin), "niet opnieuw de bekende weigering");
+  } finally {
+    fs.rmSync(temp, { recursive: true, force: true });
+  }
+});
