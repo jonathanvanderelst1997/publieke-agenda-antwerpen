@@ -3,10 +3,10 @@
   "bron": "https://ebesluit.antwerpen.be/",
   "methode": "eBesluit Antwerpen: besluiten over evenementen, muziekactiviteiten en het Districtsfonds, gelezen met vaste zinpatronen (lib/ebesluit-evenementen.mjs)",
   "leesversie": 3,
-  "generatedAt": "2026-12-04T21:14:12.886Z",
+  "generatedAt": "2026-12-04T23:11:21.990Z",
   "venster": {
-    "van": "2026-10-05",
-    "tot": "2027-04-03"
+    "van": "2026-10-06",
+    "tot": "2027-04-04"
   },
   "zoektermen": [
     "Evenementen",
@@ -17,12 +17,12 @@
     "feestelijkheden"
   ],
   "samenvatting": {
-    "besluiten": 58,
-    "gelezen": 32,
+    "besluiten": 57,
+    "gelezen": 31,
     "teLezen": 0,
-    "metDag": 25,
-    "inDistrict": 27,
-    "agendapunten": 22
+    "metDag": 24,
+    "inDistrict": 26,
+    "agendapunten": 21
   },
   "besluiten": [
     {
@@ -53,36 +53,6 @@
       "wijziging": null,
       "vervangt": [],
       "bron": "https://ebesluit.antwerpen.be/zittingen/25.0902.4086.9111/agendapunten/26.0817.0256.1639"
-    },
-    {
-      "id": "26.0925.1112.0562",
-      "code": "2026_DCAN_00637",
-      "soort": "districtsfonds",
-      "status": "goedkeuring",
-      "orgaan": "districtscollege Antwerpen",
-      "zitting": "2026-10-05",
-      "gepubliceerd": true,
-      "gelezen": true,
-      "naam": "Heropening Anselmostraat",
-      "organisator": "Winkeliersvereniging de Anselmostraat vzw",
-      "dagen": [
-        "2026-10-17"
-      ],
-      "uren": null,
-      "plaats": "Anselmostraat, 2018 Antwerpen",
-      "straten": [
-        "Anselmostraat"
-      ],
-      "postcodes": [
-        "2018"
-      ],
-      "inDistrict": true,
-      "opbouw": null,
-      "afbouw": null,
-      "wijziging": null,
-      "vervangt": [],
-      "bron": "https://ebesluit.antwerpen.be/zittingen/25.0902.5468.3473/agendapunten/26.0925.1112.0562",
-      "leesversie": 3
     },
     {
       "id": "26.0924.6469.7679",

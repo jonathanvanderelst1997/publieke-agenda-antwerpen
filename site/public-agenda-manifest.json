@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
   "state": "published-release",
-  "candidateGeneratedAt": "2026-12-04T21:14:36.099Z",
-  "classificationAsOf": "2026-12-04",
-  "sourceCount": 955,
-  "count": 797,
-  "eventPageCount": 797,
-  "archivedEventPageCount": 479,
+  "candidateGeneratedAt": "2026-12-04T23:11:42.129Z",
+  "classificationAsOf": "2026-12-05",
+  "sourceCount": 954,
+  "count": 795,
+  "eventPageCount": 795,
+  "archivedEventPageCount": 481,
   "classifications": {
-    "expired": 158,
-    "current": 32,
-    "future": 765,
+    "expired": 159,
+    "current": 36,
+    "future": 759,
     "review_required": 0
   },
   "scopeCounts": {
-    "district": 144,
+    "district": 142,
     "stad": 653
   },
-  "feedGeneratedAt": "2026-12-04T21:14:36.099Z",
+  "feedGeneratedAt": "2026-12-04T23:11:42.129Z",
   "feedSources": [
     {
       "sourceId": "district-asign-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:16:28.890Z",
+      "retrievedAt": "2026-12-04T23:14:04.213Z",
       "state": "fresh"
     },
     {
@@ -37,20 +37,20 @@
       "sourceId": "district-ebesluit-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:14:12.886Z",
+      "retrievedAt": "2026-12-04T23:11:21.990Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-foren",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:12:39.832Z",
+      "retrievedAt": "2026-12-04T23:09:32.897Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-gipod-evenementen",
       "scope": "district",
-      "fetchStatus": "ok",
+      "fetchStatus": "error",
       "retrievedAt": "2026-12-04T21:04:33.807Z",
       "state": "empty"
     },
@@ -58,7 +58,7 @@
       "sourceId": "district-kalender",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "state": "fresh"
     },
     {
@@ -79,28 +79,28 @@
       "sourceId": "district-schoolstraten",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:12:40.455Z",
+      "retrievedAt": "2026-12-04T23:09:33.742Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-vergaderingen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:04:24.501Z",
+      "retrievedAt": "2026-12-04T23:01:02.713Z",
       "state": "fresh"
     },
     {
       "sourceId": "mail-district",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:14:09.514Z",
+      "retrievedAt": "2026-12-04T23:11:06.294Z",
       "state": "empty"
     },
     {
       "sourceId": "mail-stad",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:14:09.514Z",
+      "retrievedAt": "2026-12-04T23:11:06.294Z",
       "state": "empty"
     },
     {
@@ -114,7 +114,7 @@
       "sourceId": "stad-ebesluit-evenementen",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:14:12.886Z",
+      "retrievedAt": "2026-12-04T23:11:21.990Z",
       "state": "fresh"
     },
     {
@@ -128,14 +128,14 @@
       "sourceId": "stad-markten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:14:05.443Z",
+      "retrievedAt": "2026-12-04T23:11:01.606Z",
       "state": "fresh"
     },
     {
       "sourceId": "stad-persberichten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T21:13:05.619Z",
+      "retrievedAt": "2026-12-04T23:09:58.976Z",
       "state": "fresh"
     },
     {
@@ -146,7 +146,7 @@
       "state": "inactive"
     }
   ],
-  "digest": "f98f32381bb13629e12394a916e20c3449004a4f18d429b73c5cf50bd032c5f4",
+  "digest": "0d7c2abcdb16324163a387e54cb3aec12a28acab97a49293f47bb5724e09b83e",
   "publicUrl": "https://mijn-publieke-agenda-voor-district.onrender.com/",
   "rollback": {
     "baseCommit": "36ea97332e1742d0ed1650a1226c2276733a34f3",
@@ -178,12 +178,10 @@
     "Schoolstraat Begijnenstraat",
     "Schoolstraat Lange Riddersstraat",
     "Schoolstraat Jan Vanhoenackerstraat",
-    "100Y - NMBS",
     "Futsal Project Seefhoek",
     "Najaarsfoor Sint-Jansplein",
     "The Next Move",
     "Holly doet dienst",
-    "Kopcert XL: Bando",
     "Winterkermis Koningin Astridplein",
     "Winter in Antwerpen",
     "Gemengde markt Wim Saerensplein",
