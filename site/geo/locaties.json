@@ -565,6 +565,16 @@
    "postcode": "2018",
    "checkedOn": "2026-11-07"
   },
+  "lovelingstraat": {
+   "point": [
+    4.43191,
+    51.22002
+   ],
+   "precision": "straat",
+   "street": "Lovelingstraat",
+   "postcode": "2060",
+   "checkedOn": "2026-12-04"
+  },
   "maria henriettalei blauwtorenplein bourlastraat en 14 andere straten": {
    "point": [
     4.40931,
@@ -905,6 +915,16 @@
    "postcode": "2140",
    "checkedOn": "2026-10-05"
   },
+  "vrijdagmarkt 2000 antwerpen": {
+   "point": [
+    4.39837,
+    51.2185
+   ],
+   "precision": "straat",
+   "street": "Vrijdagmarkt",
+   "postcode": "2000",
+   "checkedOn": "2026-12-04"
+  },
   "vrijetijdscentrum de schelde de keyserhoeve 66 zandvliet": {
    "point": [
     4.31168,
@@ -976,7 +996,6 @@
   "tampicopark luchtbal 2030 antwerpen": "2026-11-26",
   "toeristisch centrum antwerpen": "2026-11-30",
   "van maerlantstraat vondelstraat 2060 antwerpen": "2026-11-21",
-  "wekelijkse openbare veiling 2000 antwerpen": "2026-11-20",
   "wolf food market te godefriduskaai 30 2000 antwerpen": "2026-11-24"
  }
 }
