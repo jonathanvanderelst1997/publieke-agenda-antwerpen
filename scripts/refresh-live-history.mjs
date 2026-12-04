@@ -3,7 +3,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { brusselsDate } from "../lib/html-text.mjs";
-import { updateLiveHistory, validateLiveHistory } from "../lib/live-history.mjs";
+import { publiekeRuimteKrimp, updateLiveHistory, validateLiveHistory } from "../lib/live-history.mjs";
+import { KRIMP_MAX_VERLIES, KRIMP_MINIMUM } from "../lib/straat-bestanden.mjs";
 import {
   LIVE_HISTORY_ARCHIVE_BASELINE_FILE,
   LIVE_HISTORY_ARCHIVE_INDEX_FILE,
@@ -338,7 +339,7 @@ export async function refreshLiveHistory({
     const previousErrors = validateLiveHistory(previous);
     if (previousErrors.length) throw new Error(`bestaande live historiek ongeldig: ${previousErrors[0]}`);
   }
-  let streets; let streetErrorCode=null; try{streets=await streetIndex(fetchImpl)}catch(error){streetErrorCode=errorCode(error,"street_axis_fetch_failed")} const [worksResult,publicSpaceResult]=streetErrorCode?[{ok:false,items:[],errorCode:streetErrorCode},{ok:false,items:[],errorCode:streetErrorCode}]:await Promise.all([fetchWorksHistory({fetch:fetchImpl,streets,werkVorm}),fetchPublicSpaceHistory({fetch:fetchImpl,clock,streets})]);
+  let streets; let streetErrorCode=null; try{streets=await streetIndex(fetchImpl)}catch(error){streetErrorCode=errorCode(error,"street_axis_fetch_failed")} let [worksResult,publicSpaceResult]=streetErrorCode?[{ok:false,items:[],errorCode:streetErrorCode},{ok:false,items:[],errorCode:streetErrorCode}]:await Promise.all([fetchWorksHistory({fetch:fetchImpl,streets,werkVorm}),fetchPublicSpaceHistory({fetch:fetchImpl,clock,streets})]);
   // De vaste vorm van elk nieuw werk, vóór de historiek, kaart-uitleg.json en de straatbestanden, en elk werk-id dat al
   // gepubliceerd was en nog in geen lijst stond (bij gewoon: vormNaVerversing). Faalt de werkenlaag, dan komen alleen die
   // gepubliceerde id's erbij; staan ze er al, dan blijft het bestand ongewijzigd.
@@ -348,7 +349,18 @@ export async function refreshLiveHistory({
   // plaats van een parkeerverbod, regel van de eigenaar van 26 oktober 2026), vóór het
   // vergelijken en het schrijven. Ook de vorige stand, zodat er geen massa wijzigingen ontstaat.
   const worksVoorHistoriek = resultaatVoorHistoriek(werkenMetRegisterNummers(rootDir, worksResult));
-  const publicSpaceVoorHistoriek = resultaatVoorHistoriek(publicSpaceResult);
+  let publicSpaceVoorHistoriek = resultaatVoorHistoriek(publicSpaceResult);
+  // Verdachte krimp (publiekeRuimteKrimp in lib/live-history.mjs, #304): de laag geldt als niet geladen, voor de historiek,
+  // de telling van de huisnummers, kaart-uitleg.json en de straatbestanden. Zo blijft overal de vorige stand staan, en
+  // meldt source-health de laag als stale tot A-Sign weer gewoon antwoordt. In de log alleen aantallen.
+  const krimp = publicSpaceVoorHistoriek?.ok
+    ? publiekeRuimteKrimp(previous?.layers?.publicSpace, publicSpaceVoorHistoriek.items, { minimum: KRIMP_MINIMUM, maxVerlies: KRIMP_MAX_VERLIES })
+    : null;
+  if (krimp) {
+    log(JSON.stringify({ publiekeRuimteKrimp: krimp, errorCode: "suspicious_drop" }));
+    publicSpaceResult = { ok: false, items: [], errorCode: "suspicious_drop" };
+    publicSpaceVoorHistoriek = resultaatVoorHistoriek(publicSpaceResult);
+  }
   log(JSON.stringify({ historiekPrivacy: { parkeerverbodenBuitenDistrict: publicSpaceVoorHistoriek?.buitenDistrict ?? 0 } }));
   const history = updateLiveHistory(historiekVoorPubliek(previous), { observedAt, worksResult: worksVoorHistoriek, publicSpaceResult: publicSpaceVoorHistoriek });
   const errors = validateLiveHistory(history);
