@@ -8,7 +8,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { datePhrase, judgePage, manualCheckTargets, nextEntry, validateManualCheck } from "../lib/manual-check.mjs";
-import { loadExpandedAgendaItems, loadRefreshEngine } from "../scripts/agenda-source.mjs";
+import { loadAgendaFeed, loadHandAgendaItems, loadRefreshEngine } from "../scripts/agenda-source.mjs";
 import { buildFeed, readSources } from "../scripts/build-sources.mjs";
 import { run } from "../scripts/check-manual-sources.mjs";
 
@@ -62,17 +62,27 @@ test("sinds wanneer: blijft staan zolang de status gelijk blijft, ok wist het", 
 // toetsen stonden er honderden in /tmp en liep de schijf vol. De map verdwijnt nu na de toets, ook bij een fout.
 const TEMP_ROOT_FILES = ["site/agenda.js", "site/agenda-refresh.js", "site/agenda-feed.js", "site/sources"];
 
-function tempRoot(t) {
+// De handmatige items zoals ze in site/agenda.js staan, zonder dat een feed-item er een vervangt. Welke de
+// verversing laat vervangen (`supersedes` in site/agenda-feed.js), verandert met de data van die dag; een toets die
+// daarop leunt, breekt de verversing (04-12-2026: Bando en Wintermarkt kwamen ook uit een feed, de controle sloeg ze
+// terecht over, en `npm run check` na de verversing faalde). Wat vervangen doet, toetst een eigen toets hieronder.
+function zetVervangen(root, supersedes) {
+  const feed = loadAgendaFeed(root);
+  feed.supersedes = supersedes;
+  fs.writeFileSync(path.join(root, "site", "agenda-feed.js"), `window.PUBLIC_AGENDA_FEED = ${JSON.stringify(feed)};\n`);
+}
+
+function tempRoot(t, { supersedes = [] } = {}) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "manual-check-"));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   for (const file of TEMP_ROOT_FILES) fs.cpSync(path.join(rootDir, file), path.join(root, file), { recursive: true });
+  zetVervangen(root, supersedes);
   return root;
 }
 
-test("het script kijkt elke zichtbare handmatige bron na, volgt een doorverwijzing en raakt nooit de rest", async (t) => {
-  const root = tempRoot(t);
-  const asked = [];
-  const fetch = async (url) => {
+// Een nagemaakte site: per bron de pagina zoals ze er staat. `asked` krijgt elke opgevraagde url.
+function nepSite(asked) {
+  return async (url) => {
     asked.push(String(url));
     if (String(url).includes("publiekeruimte")) return { status: 302, headers: { get: () => "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/openbare-werken" }, text: async () => "" };
     if (String(url).includes("maandvandevoetganger.be")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Wandelen met woorden – Poëtische Rimpelingen</h1><p>10 oktober om 14 uur</p>" };
@@ -85,21 +95,42 @@ test("het script kijkt elke zichtbare handmatige bron na, volgt een doorverwijzi
     if (String(url).includes("wintermarkt")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Wintermarkt | BLOC 2030</h1><p>Op dinsdag 15 december 2026 van 14 tot en met 20 uur</p>" };
     return { status: 200, headers: { get: () => null }, text: async () => "<p>Openbare werken</p>" };
   };
-  const doc = await run({ rootDir: root, fetch, clock: () => new Date("2026-10-06T03:20:00Z"), log: () => {}, sleep: async () => {} });
+}
+
+const ALLE_HANDMATIGE_BRONNEN = {
+  "poetische-rimpelingen-regatta": "ok",
+  "city-gaston-buurtfeest": "ok",
+  "muhka-preview-s-w-2": "ok",
+  "muhka-inbox-s-w-2": "ok",
+  "oudebadhuis-kopcert-bando": "ok",
+  "bloc2030-wintermagie": "ok",
+  "bloc2030-wintermarkt": "ok",
+  "publiekeruimte-schoolstraat-vanhoenacker": "niet_controleerbaar",
+};
+
+test("het script kijkt elke zichtbare handmatige bron na, volgt een doorverwijzing en raakt nooit de rest", async (t) => {
+  const root = tempRoot(t);
+  const asked = [];
+  const doc = await run({ rootDir: root, fetch: nepSite(asked), clock: () => new Date("2026-10-06T03:20:00Z"), log: () => {}, sleep: async () => {} });
   const byId = Object.fromEntries(doc.sources.map((entry) => [entry.sourceId, entry.status]));
-  assert.deepEqual(byId, {
-    "poetische-rimpelingen-regatta": "ok",
-    "city-gaston-buurtfeest": "ok",
-    "muhka-preview-s-w-2": "ok",
-    "muhka-inbox-s-w-2": "ok",
-    "oudebadhuis-kopcert-bando": "ok",
-    "bloc2030-wintermagie": "ok",
-    "bloc2030-wintermarkt": "ok",
-    "publiekeruimte-schoolstraat-vanhoenacker": "niet_controleerbaar",
-  });
+  assert.deepEqual(byId, ALLE_HANDMATIGE_BRONNEN);
   assert.ok(asked.some((url) => url.endsWith("/openbare-werken")), "doorverwijzing gevolgd");
   const written = JSON.parse(fs.readFileSync(path.join(root, "site", "sources", "manual-check.json"), "utf8"));
   assert.deepEqual(validateManualCheck(written), []);
+});
+
+test("een handmatig item dat een feed-item vervangt, kijkt het script niet meer na; de rest wel", async (t) => {
+  // Zo ging het op 04-12-2026: de feed bracht Bando en Wintermarkt zelf, de controle sloeg die twee over.
+  const { publicItems } = loadRefreshEngine(rootDir).reconcileAgendaItems(loadHandAgendaItems(rootDir), "2026-10-06", { ignoreManualCheck: true });
+  const vervangen = publicItems
+    .filter((item) => ["oudebadhuis-kopcert-bando", "bloc2030-wintermarkt"].includes(item.sourceId))
+    .map((item) => item.id);
+  assert.equal(vervangen.length, 2);
+  const root = tempRoot(t, { supersedes: vervangen });
+  const doc = await run({ rootDir: root, fetch: nepSite([]), clock: () => new Date("2026-10-06T03:20:00Z"), log: () => {}, sleep: async () => {} });
+  const byId = Object.fromEntries(doc.sources.map((entry) => [entry.sourceId, entry.status]));
+  const { "oudebadhuis-kopcert-bando": _bando, "bloc2030-wintermarkt": _markt, ...rest } = ALLE_HANDMATIGE_BRONNEN;
+  assert.deepEqual(byId, rest);
 });
 
 test("een weigering aan de rand van de site is onbereikbaar, met httpStatus 403", async (t) => {
@@ -114,7 +145,7 @@ test("een weigering aan de rand van de site is onbereikbaar, met httpStatus 403"
 });
 
 test("gewijzigd of weg haalt het handmatige item van de site; onbereikbaar niet", (t) => {
-  const items = loadExpandedAgendaItems(rootDir).filter((item) => !item.feed);
+  const items = loadHandAgendaItems(rootDir);
   const feest = items.find((item) => item.id === "buurtfeest-gaston-burssenslaan-hanegraefstraat-2026-10-10");
   assert.ok(feest);
   const engineWith = (status) => {
