@@ -13,31 +13,11 @@
   ],
   "officialPublic": true,
   "method": "antwerpen.be page-content-by-uuid (publieke portaal-API)",
-  "retrievedAt": "2026-12-04T21:04:23.306Z",
+  "retrievedAt": "2026-12-04T23:01:00.688Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": "brain|2026-12-04",
   "items": [
-    {
-      "id": "district-kal-04a77410b72d6f69fbbcf1d6-2026-12-04",
-      "externalId": "04a77410b72d6f69fbbcf1d6",
-      "title": "Kopcert XL: Bando",
-      "theme": "Activiteit",
-      "className": "activity",
-      "date": "2026-12-04",
-      "endDate": null,
-      "timeSlot": "20:00",
-      "timeText": "20 uur",
-      "location": "Het Oude Badhuis, Stuivenbergplein 38, 2060 Antwerpen",
-      "postcodes": [
-        "2060"
-      ],
-      "info": "",
-      "kind": "activity",
-      "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
-      "reviewRequired": false
-    },
     {
       "id": "district-kal-60388d09c17659b257fb49df-2026-12-13",
       "externalId": "60388d09c17659b257fb49df",
@@ -56,7 +36,7 @@
       "infoUrl": "https://oudebadhuis.antwerpen.be/winter-plein-plezier-26",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -76,7 +56,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -96,7 +76,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -116,7 +96,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -136,7 +116,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -156,7 +136,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -176,7 +156,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -196,7 +176,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -213,10 +193,10 @@
       "postcodes": [
         "2000"
       ],
-      "info": "",
+      "info": "Activiteit in de buurt Schipperskwartier.",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     },
     {
@@ -236,7 +216,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "retrievedAt": "2026-12-04T23:01:00.688Z",
       "reviewRequired": false
     }
   ]

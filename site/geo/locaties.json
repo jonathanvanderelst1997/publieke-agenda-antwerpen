@@ -405,16 +405,6 @@
    "postcode": "2018",
    "checkedOn": "2026-11-07"
   },
-  "het oude badhuis stuivenbergplein 38 2060 antwerpen": {
-   "point": [
-    4.43234,
-    51.22708
-   ],
-   "precision": "adres",
-   "street": "Stuivenbergplein",
-   "postcode": "2060",
-   "checkedOn": "2026-11-26"
-  },
   "jacob jordaensstraat 2018 antwerpen": {
    "point": [
     4.41526,
@@ -994,18 +984,18 @@
   "districtshuis harmonie harmoniepark 1 2018 antwerpen": "2026-12-01",
   "huidevetterstraat 58 2000 antwerpen": "2026-12-01",
   "kastanjedreef 2050 antwerpen": "2026-11-27",
-  "korte scholierstraat antwerpen": "2026-11-21",
-  "lange elzenstraat van de beuckerstraat tot het kruispunt met de balansstraat 2018 antwerpen": "2026-11-21",
-  "lange elzenstraat van de desguinlei tot en met het kruispunt met de coebergerstraat 2018 antwerpen": "2026-11-21",
-  "ondergrondse persing lange elzenstraat 2018 antwerpen": "2026-11-21",
+  "korte scholierstraat antwerpen": "2026-12-05",
+  "lange elzenstraat van de beuckerstraat tot het kruispunt met de balansstraat 2018 antwerpen": "2026-12-05",
+  "lange elzenstraat van de desguinlei tot en met het kruispunt met de coebergerstraat 2018 antwerpen": "2026-12-05",
+  "ondergrondse persing lange elzenstraat 2018 antwerpen": "2026-12-05",
   "scheldekaaien zuid 2000 antwerpen": "2026-11-27",
-  "schijnpoortwegtunnel noord 2060 antwerpen": "2026-11-21",
-  "schijnpoortwegtunnel zuid 2060 antwerpen": "2026-11-21",
+  "schijnpoortwegtunnel noord 2060 antwerpen": "2026-12-05",
+  "schijnpoortwegtunnel zuid 2060 antwerpen": "2026-12-05",
   "seefhoek 2060 antwerpen": "2026-11-27",
-  "sint jansplein van de wervestraat tot aan cassiersstraat 2060 antwerpen": "2026-11-21",
+  "sint jansplein van de wervestraat tot aan cassiersstraat 2060 antwerpen": "2026-12-05",
   "tampicopark luchtbal 2030 antwerpen": "2026-11-26",
   "toeristisch centrum antwerpen": "2026-11-30",
-  "van maerlantstraat vondelstraat 2060 antwerpen": "2026-11-21",
+  "van maerlantstraat vondelstraat 2060 antwerpen": "2026-12-05",
   "wolf food market te godefriduskaai 30 2000 antwerpen": "2026-11-24"
  }
 }
