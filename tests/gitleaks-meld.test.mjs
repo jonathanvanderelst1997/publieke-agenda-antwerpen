@@ -12,7 +12,7 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { RAPPORT_SJABLOON, main, meldTekst, telVondsten } from "../scripts/gitleaks-meld.mjs";
-import { runnerFouten } from "../scripts/refresh-droog.mjs";
+import { macCheckFouten, runnerFouten } from "../scripts/refresh-droog.mjs";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const lees = (pad) => fs.readFileSync(path.join(rootDir, pad), "utf8");
@@ -218,10 +218,14 @@ function gitleaksJobFouten(ci) {
 }
 
 const WERKSTROMEN = [".github/workflows/ci.yml", ".github/workflows/refresh.yml"];
+// Alleen `check` in ci.yml mag op de Mac, met zijn eigen toets (macCheckFouten); refresh.yml nooit.
+const opDeMac = (pad) => (pad.endsWith("ci.yml") ? { overslaan: ["check"] } : {});
 
-test("ci.yml: gitleaks meldt alleen, vaste versie met sha256, geen artefact, nergens self-hosted", () => {
+test("ci.yml: gitleaks meldt alleen, vaste versie met sha256, geen artefact; alleen check mag op de Mac", () => {
   assert.deepEqual(gitleaksJobFouten(lees(".github/workflows/ci.yml")), []);
-  for (const pad of WERKSTROMEN) assert.deepEqual(runnerFouten(lees(pad)), [], `${pad}: publieke repo, nooit de Mac`);
+  for (const pad of WERKSTROMEN) assert.deepEqual(runnerFouten(lees(pad), opDeMac(pad)), [], `${pad}: op GitHub`);
+  assert.deepEqual(macCheckFouten(lees(".github/workflows/ci.yml")), []);
+  assert.notDeepEqual(runnerFouten(lees(".github/workflows/ci.yml")), [], "zonder overslaan ziet de toets de Mac in check");
 });
 
 test("het noodplan uit docs/UBUNTU_2604.md (ubuntu-24.04 vastzetten) houdt de toetsen in check groen", () => {
@@ -232,7 +236,7 @@ test("het noodplan uit docs/UBUNTU_2604.md (ubuntu-24.04 vastzetten) houdt de to
   for (const pad of WERKSTROMEN) {
     const vast = lees(pad).replace(/^( {4}runs-on: )ubuntu-latest$/gm, `$1${label}`);
     assert.doesNotMatch(vast, /^ {4}runs-on: ubuntu-latest$/m);
-    assert.deepEqual(runnerFouten(vast), [], `${pad} met ${label}`);
+    assert.deepEqual(runnerFouten(vast, opDeMac(pad)), [], `${pad} met ${label}`);
     if (pad.endsWith("ci.yml")) assert.deepEqual(gitleaksJobFouten(vast), [], `job gitleaks met ${label}`);
   }
 });

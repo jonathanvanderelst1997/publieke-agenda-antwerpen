@@ -76,8 +76,10 @@ breuk.
 3. **Haal het vastzetten weer weg** zodra het oordeel groen is. Een vast label
    stelt het probleem alleen uit.
 
-Gebruik nooit een self-hosted runner voor deze repo: ze is publiek, en elke fork
-kan een PR openen.
+Sinds 5 december 2026 is de repo privé, en dan slaan de vier jobs van de proef
+over (elke minuut telt; de overstap naar 26.04 is voorbij, de verversing draait
+er elke dag). Ze draaien weer als de repo ooit publiek wordt. Op de Mac draait
+alleen `check` van de codelaan; refresh.yml, de proef en de datalaan nooit.
 
 ## Lokaal
 

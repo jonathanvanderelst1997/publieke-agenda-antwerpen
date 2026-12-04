@@ -6,6 +6,8 @@ name: Public Agenda Validate
 
 on:
   pull_request:
+    # labeled: het label mac-ci-vrijgeven start meteen een run op de Mac (zie check).
+    types: [opened, synchronize, reopened, ready_for_review, labeled]
   push:
     branches: [main]
 
@@ -18,12 +20,40 @@ concurrency:
 
 jobs:
   check:
-    # Deze repo is publiek: GitHub-gehoste runners kosten hier geen minuten.
-    # Laat deze job nooit naar een self-hosted runner verhuizen. Bij een
-    # publieke repo kan elke fork een PR openen, en die code zou dan op de Mac
-    # van de eigenaar draaien.
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Waar deze job draait. Sinds 05-12-2026 is de repo privé; dan telt elke
+    # minuut op een runner van GitHub. De code blijft van de eigenaar, de data
+    # staat publiek op de site.
+    #
+    # - Een datatak (data/refresh-*): altijd op GitHub (ubuntu-latest). De
+    #   datalaan van de Gateway (op Render) merget pas als `check` en
+    #   `data-only` groen zijn op de kop. Zo gaat de ochtendverversing ook live
+    #   als de Mac dicht is.
+    # - Zolang de repo publiek is: alles op GitHub, zoals vroeger. Dat kost
+    #   niets, en een vork krijgt zo nooit de Mac.
+    # - Al de rest in de privé-repo: op de Mac van de eigenaar
+    #   ([self-hosted, macOS, ARM64, publieke-agenda-mac]), zoals de Gateway.
+    #   Een PR draait daar alleen met het label `mac-ci-vrijgeven` (de eigenaar
+    #   zet het, of een chat via `gh` of Brain, add_mac_ci_label): anders draait
+    #   code uit een PR niet op de Mac met zijn sleutelhanger. Zonder label slaat
+    #   de job over, en overgeslagen is nooit groen: de datalaan en de
+    #   mergeronde van de Gateway eisen `success`.
+    # - Een push naar main met een dataverversing (titel "Dataverversing ...",
+    #   zoals de datalaan squasht): niets. Die boom was als datatak al groen op
+    #   GitHub, en zo wacht er niets op een Mac die slaapt.
+    if: >-
+      ${{ !github.event.repository.private
+          || (github.event_name == 'pull_request' && startsWith(github.head_ref, 'data/refresh-'))
+          || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'Dataverversing '))
+          || (github.event_name == 'pull_request'
+              && github.event.pull_request.head.repo.full_name == github.repository
+              && contains(github.event.pull_request.labels.*.name, 'mac-ci-vrijgeven')) }}
+    runs-on: >-
+      ${{ (github.event.repository.private
+           && !(github.event_name == 'pull_request' && startsWith(github.head_ref, 'data/refresh-')))
+          && fromJSON('["self-hosted","macOS","ARM64","publieke-agenda-mac"]')
+          || 'ubuntu-latest' }}
+    # Op de Mac duurt npm run check ±2 minuten, onder belasting langer.
+    timeout-minutes: 20
     steps:
       # v6 en niet v4: v4 draait op Node.js 20, dat GitHub afbouwt; de eerste
       # run gaf daar een waarschuwing voor. v6 draait op node24.
@@ -35,6 +65,23 @@ jobs:
         with:
           # package.json vraagt node >=20; 22 is de LTS waarmee lokaal getest is.
           node-version: 22
+
+      # Alleen op de Mac: GNU date, zoals op ubuntu. De toetsen draaien stappen
+      # van refresh.yml na, en die rekenen met `date -u -d`; de date van macOS
+      # kent dat niet (vier toetsen rood op 05-12-2026). coreutils van Homebrew
+      # zet de GNU-versies in gnubin; dat pad gaat vooraan voor de stappen
+      # hierna. Eén keer installeren, daarna alleen het pad.
+      - name: GNU-gereedschap op de Mac
+        if: runner.os == 'macOS'
+        run: |
+          set -euo pipefail
+          brew_bin=$(command -v brew || echo /opt/homebrew/bin/brew)
+          gnubin="$("$brew_bin" --prefix)/opt/coreutils/libexec/gnubin"
+          if [ ! -x "$gnubin/date" ]; then
+            HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 "$brew_bin" install coreutils
+          fi
+          "$gnubin/date" -u -d 2026-01-01T00:00:00Z +%s > /dev/null
+          echo "$gnubin" >> "$GITHUB_PATH"
 
       - name: Afhankelijkheden (lockfile, zonder scripts)
         run: npm ci --ignore-scripts
@@ -113,6 +160,8 @@ jobs:
   # Een spiegel, geen bewijs: een commit-e-mailadres kan iedereen met
   # schrijfrechten zetten. Het bewijs is het artefact data-lane-binding van
   # refresh.yml, dat de Gateway toetst.
+  # Altijd op GitHub, ook in de privé-repo: de datalaan heeft hem nodig als de
+  # Mac dicht is, en de codelaan duurt een paar seconden (één minuut per run).
   data-only:
     name: data-only
     runs-on: ubuntu-latest
@@ -312,9 +361,16 @@ jobs:
   # oordeel (wat breekt alleen op 26.04) en alarm (een issue, alleen op main).
   # continue-on-error: rood hier maakt de run niet rood, en de Gateway kijkt
   # alleen naar 'check' en 'data-only'. Faalt het oordeel: docs/UBUNTU_2604.md.
-  # Net als check: nooit op een self-hosted runner (publieke repo, forks).
+  # Altijd op GitHub: de proef gaat over de images van GitHub zelf.
+  #
+  # Alleen in een publieke repo (05-12-2026). De overstap is voorbij:
+  # ubuntu-latest is 26.04 (de refresh van 04-12 draaide op "Image:
+  # ubuntu-26.04") en de echte verversing loopt daar elke dag. In de privé-repo
+  # kost de proef minuten (±13 per push naar main, ±900 per maand), dus slaan
+  # deze vier jobs daar over. Wordt de repo weer publiek, dan draaien ze weer.
   ubuntu-2604-proef:
     name: ubuntu-26.04-proef
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-26.04
     continue-on-error: true
     timeout-minutes: 25
@@ -383,7 +439,7 @@ jobs:
   ubuntu-2404-controle:
     name: ubuntu-24.04-controle
     needs: ubuntu-2604-proef
-    if: ${{ !cancelled() && needs.ubuntu-2604-proef.outputs.breuken != '[]' }}
+    if: ${{ !cancelled() && !github.event.repository.private && needs.ubuntu-2604-proef.outputs.breuken != '[]' }}
     runs-on: ubuntu-24.04
     continue-on-error: true
     timeout-minutes: 25
@@ -443,7 +499,7 @@ jobs:
   ubuntu-2604-oordeel:
     name: ubuntu-26.04-oordeel
     needs: [ubuntu-2604-proef, ubuntu-2404-controle]
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && !github.event.repository.private }}
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 5
@@ -475,7 +531,7 @@ jobs:
   ubuntu-2604-alarm:
     name: ubuntu-26.04-alarm
     needs: ubuntu-2604-oordeel
-    if: ${{ !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.ubuntu-2604-oordeel.outputs.echt != '0' }}
+    if: ${{ !cancelled() && !github.event.repository.private && github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.ubuntu-2604-oordeel.outputs.echt != '0' }}
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 3
@@ -513,8 +569,10 @@ jobs:
   # Faalt nooit de run: --exit-code 0 in scripts/gitleaks-meld.mjs en
   # continue-on-error hier. Het logboek en de samenvatting tonen alleen
   # aantallen per regel en bestandsnamen; het rapport zelf blijft in
-  # RUNNER_TEMP en wordt niet opgeladen (dit is een publieke repo).
+  # RUNNER_TEMP en wordt niet opgeladen (de site en haar data zijn publiek).
   # De CLI en geen gitleaks-action: geen licentiesleutel, geen schrijfrechten.
+  # Op GitHub, ook in de privé-repo: een linux-binaire met vaste sha256, ±1
+  # minuut per run.
   gitleaks:
     name: gitleaks (meldt)
     runs-on: ubuntu-latest
