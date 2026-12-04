@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-03T03:56:13.460Z",
-  "totaal": 2480,
-  "metNummer": 2138,
-  "zonderNummer": 342,
+  "observedAt": "2026-12-04T04:30:06.455Z",
+  "totaal": 2564,
+  "metNummer": 2217,
+  "zonderNummer": 347,
   "redenen": {
-    "bron_zonder_nummer": 342,
+    "bron_zonder_nummer": 347,
     "vorm_niet_herkend": 0,
     "straat_niet_officieel": 0,
     "verboden_woord": 0,
