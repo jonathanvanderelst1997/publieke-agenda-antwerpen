@@ -13,11 +13,31 @@
   ],
   "officialPublic": true,
   "method": "antwerpen.be page-content-by-uuid (publieke portaal-API)",
-  "retrievedAt": "2026-12-04T04:19:18.514Z",
+  "retrievedAt": "2026-12-04T21:04:23.306Z",
   "fetchStatus": "ok",
   "maxAgeHours": 48,
   "contentVersion": "brain|2026-12-04",
   "items": [
+    {
+      "id": "district-kal-04a77410b72d6f69fbbcf1d6-2026-12-04",
+      "externalId": "04a77410b72d6f69fbbcf1d6",
+      "title": "Kopcert XL: Bando",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2026-12-04",
+      "endDate": null,
+      "timeSlot": "20:00",
+      "timeText": "20 uur",
+      "location": "Het Oude Badhuis, Stuivenbergplein 38, 2060 Antwerpen",
+      "postcodes": [
+        "2060"
+      ],
+      "info": "",
+      "kind": "activity",
+      "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "reviewRequired": false
+    },
     {
       "id": "district-kal-60388d09c17659b257fb49df-2026-12-13",
       "externalId": "60388d09c17659b257fb49df",
@@ -36,7 +56,47 @@
       "infoUrl": "https://oudebadhuis.antwerpen.be/winter-plein-plezier-26",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "reviewRequired": false
+    },
+    {
+      "id": "district-kal-459a214809241f481d60c3c5-2026-12-15",
+      "externalId": "459a214809241f481d60c3c5",
+      "title": "Wintermarkt",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2026-12-15",
+      "endDate": null,
+      "timeSlot": "14:00",
+      "timeText": "14 tot 20 uur",
+      "location": "BLOC2030, Columbiastraat 110, 2030 Antwerpen",
+      "postcodes": [
+        "2030"
+      ],
+      "info": "",
+      "kind": "activity",
+      "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
+      "reviewRequired": false
+    },
+    {
+      "id": "district-kal-f3d2b49b4b928aedd107f3f2-2027-01-03",
+      "externalId": "f3d2b49b4b928aedd107f3f2",
+      "title": "Nieuwjaarsrun",
+      "theme": "Activiteit",
+      "className": "activity",
+      "date": "2027-01-03",
+      "endDate": null,
+      "timeSlot": "14:00",
+      "timeText": "14 tot 17 uur",
+      "location": "Wandeldijk 20, 2050 Antwerpen",
+      "postcodes": [
+        "2050"
+      ],
+      "info": "",
+      "kind": "activity",
+      "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -56,7 +116,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -76,7 +136,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -96,7 +156,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -109,15 +169,14 @@
       "endDate": null,
       "timeSlot": "20:15",
       "timeText": "20.15 tot 21.15 uur",
-      "location": "Nova, Schijfstraat 105, 2020 Antwerpen",
+      "location": "CO Nova, Schijfstraat 105, 2020 Antwerpen",
       "postcodes": [
         "2020"
       ],
-      "info": "Inschrijven of een ticket is nodig: zie de officiële pagina.",
-      "infoUrl": "https://nova.antwerpen.be/de-mantel",
+      "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -137,7 +196,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -157,7 +216,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     },
     {
@@ -177,7 +236,7 @@
       "info": "",
       "kind": "activity",
       "sourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
-      "retrievedAt": "2026-12-04T04:19:18.514Z",
+      "retrievedAt": "2026-12-04T21:04:23.306Z",
       "reviewRequired": false
     }
   ]
