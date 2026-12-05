@@ -15,7 +15,9 @@ export const TEKST_MAX = 300;
 
 const DAG = /^\d{4}-\d{2}-\d{2}$/;
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const SLEUTELS = new Set(["id", "titel", "tekst", "link", "tot", "nagekeken"]);
+const SLEUTELS = new Set(["id", "titel", "tekst", "link", "tot", "nagekeken", "rubriek"]);
+// Een bericht mag naar een eigen rubriek op deze site wijzen (veld "rubriek"), maar alleen naar een die bestaat.
+export const RUBRIEKEN = Object.freeze({ "/burgerbegroting/": "Alles over de Burgerbegroting" });
 const WEEKDAGEN = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
 const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
 
@@ -81,6 +83,7 @@ export function nieuwsProblemen(bericht) {
   if (!bronLink(bericht.link)) problemen.push("geen officiële bronlink (https, zonder querystring)");
   if (!geldigeDag(bericht.tot)) problemen.push("tot ontbreekt of is geen geldige dag (JJJJ-MM-DD)");
   if (!tekstVan(bericht.nagekeken)) problemen.push("nagekeken ontbreekt (waar en wanneer de feiten nagekeken zijn)");
+  if ("rubriek" in bericht && !Object.hasOwn(RUBRIEKEN, bericht.rubriek)) problemen.push("rubriek is geen bestaande rubriek van deze site");
   return problemen;
 }
 
@@ -119,6 +122,9 @@ export function berichtHtml(bericht) {
     + `<h3 class="nieuws-bericht-titel">${esc(tekstVan(bericht.titel))}</h3>`
     + `<p class="nieuws-tekst">${esc(tekstVan(bericht.tekst))}</p>`
     + `<a class="nieuws-link" href="${esc(url.href)}" target="_blank" rel="noreferrer">${esc(linkTekst(bericht.link))}<span aria-hidden="true">↗</span></a>`
+    + (Object.hasOwn(RUBRIEKEN, bericht.rubriek ?? "")
+      ? `<a class="nieuws-link nieuws-rubriek" href="${esc(bericht.rubriek)}">${esc(RUBRIEKEN[bericht.rubriek])}<span aria-hidden="true">→</span></a>`
+      : "")
     + `</li>`;
 }
 
