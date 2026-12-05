@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "state": "published-release",
-  "candidateGeneratedAt": "2026-12-04T23:11:42.129Z",
+  "candidateGeneratedAt": "2026-12-05T00:16:25.300Z",
   "classificationAsOf": "2026-12-05",
   "sourceCount": 954,
   "count": 795,
@@ -17,13 +17,13 @@
     "district": 142,
     "stad": 653
   },
-  "feedGeneratedAt": "2026-12-04T23:11:42.129Z",
+  "feedGeneratedAt": "2026-12-05T00:16:25.300Z",
   "feedSources": [
     {
       "sourceId": "district-asign-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:14:04.213Z",
+      "retrievedAt": "2026-12-05T00:17:57.011Z",
       "state": "fresh"
     },
     {
@@ -37,28 +37,28 @@
       "sourceId": "district-ebesluit-evenementen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:11:21.990Z",
+      "retrievedAt": "2026-12-05T00:16:06.743Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-foren",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:09:32.897Z",
+      "retrievedAt": "2026-12-05T00:14:32.331Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-gipod-evenementen",
       "scope": "district",
-      "fetchStatus": "error",
-      "retrievedAt": "2026-12-04T21:04:33.807Z",
+      "fetchStatus": "ok",
+      "retrievedAt": "2026-12-05T00:06:25.814Z",
       "state": "empty"
     },
     {
       "sourceId": "district-kalender",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:01:00.688Z",
+      "retrievedAt": "2026-12-05T00:06:14.782Z",
       "state": "fresh"
     },
     {
@@ -79,28 +79,28 @@
       "sourceId": "district-schoolstraten",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:09:33.742Z",
+      "retrievedAt": "2026-12-05T00:14:32.841Z",
       "state": "fresh"
     },
     {
       "sourceId": "district-vergaderingen",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:01:02.713Z",
+      "retrievedAt": "2026-12-05T00:06:16.662Z",
       "state": "fresh"
     },
     {
       "sourceId": "mail-district",
       "scope": "district",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:11:06.294Z",
+      "retrievedAt": "2026-12-05T00:16:02.029Z",
       "state": "empty"
     },
     {
       "sourceId": "mail-stad",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:11:06.294Z",
+      "retrievedAt": "2026-12-05T00:16:02.029Z",
       "state": "empty"
     },
     {
@@ -114,7 +114,7 @@
       "sourceId": "stad-ebesluit-evenementen",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:11:21.990Z",
+      "retrievedAt": "2026-12-05T00:16:06.743Z",
       "state": "fresh"
     },
     {
@@ -128,14 +128,14 @@
       "sourceId": "stad-markten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:11:01.606Z",
+      "retrievedAt": "2026-12-05T00:15:57.986Z",
       "state": "fresh"
     },
     {
       "sourceId": "stad-persberichten",
       "scope": "stad",
       "fetchStatus": "ok",
-      "retrievedAt": "2026-12-04T23:09:58.976Z",
+      "retrievedAt": "2026-12-05T00:14:57.994Z",
       "state": "fresh"
     },
     {

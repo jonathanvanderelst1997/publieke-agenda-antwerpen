@@ -8566,6 +8566,155 @@
         "streetDistanceMeters": 1,
         "hindrance": null
       }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20155623",
+      "type": "changed",
+      "fields": [
+        "end",
+        "hindrance"
+      ],
+      "before": {
+        "end": "2026-12-18T22:59:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-06-18T22:00:00Z",
+          "end": "2026-12-18T22:59:00Z"
+        }
+      },
+      "after": {
+        "end": "2027-01-29T22:59:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-06-18T22:00:00Z",
+          "end": "2027-01-29T22:59:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20472153",
+      "type": "changed",
+      "fields": [
+        "end",
+        "hindrance"
+      ],
+      "before": {
+        "end": "2026-12-18T16:00:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor voetgangers",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-09-01T05:00:00Z",
+          "end": "2026-12-18T16:00:00Z"
+        }
+      },
+      "after": {
+        "end": "2027-03-31T15:00:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor voetgangers",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-09-01T05:00:00Z",
+          "end": "2027-03-31T15:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20723597",
+      "type": "changed",
+      "fields": [
+        "title"
+      ],
+      "before": {
+        "title": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai 102–104"
+      },
+      "after": {
+        "title": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai"
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20733424",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:21027196",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:21096426",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "work:21096426",
+        "gipodId": 21096426,
+        "title": "Wegenwerken – Kastelweg",
+        "status": "In uitvoering",
+        "start": "2026-12-03T06:00:00Z",
+        "end": "2026-12-08T16:00:00Z",
+        "owner": "Stad Antwerpen",
+        "ownerGroup": "Stad Antwerpen",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Wegeniswerken"
+        ],
+        "streets": [
+          {
+            "id": "1474",
+            "name": "Kastelweg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 5,
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Vermindering van rijstroken"
+          ],
+          "start": "2026-12-03T06:00:00Z",
+          "end": "2026-12-08T16:00:00Z"
+        }
+      }
     }
   ]
 }

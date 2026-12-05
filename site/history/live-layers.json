@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-04T23:11:42.153Z",
+  "observedAt": "2026-12-05T00:16:25.315Z",
   "retentionDays": 90,
   "baselineInitializedAt": "2026-09-29T09:49:22.384Z",
   "layers": {
     "works": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-04T23:11:42.153Z",
-      "lastSuccessAt": "2026-12-04T23:11:42.153Z",
+      "lastAttemptAt": "2026-12-05T00:16:25.315Z",
+      "lastSuccessAt": "2026-12-05T00:16:25.315Z",
       "errorCode": null,
-      "count": 1368,
-      "digest": "f59d05db72a658b8217bdd03cbad72d18e6d27235c1c5454905af06e32baaa02",
+      "count": 1369,
+      "digest": "7dd8854d6975de39c2e2f5701c9db1d508f9d2ea4054db1799db0e637560bbab",
       "items": [
         {
           "id": "work:11264719",
@@ -10781,7 +10781,7 @@
           "title": "Werk in openbaar domein",
           "status": "In uitvoering",
           "start": "2026-06-18T22:00:00Z",
-          "end": "2026-12-18T22:59:00Z",
+          "end": "2027-01-29T22:59:00Z",
           "owner": "Stad Antwerpen - Stadsontwikkeling",
           "ownerGroup": "Stad Antwerpen",
           "boundaryConfidence": "exact_snapshot",
@@ -10802,7 +10802,7 @@
             "severe": false,
             "consequences": [],
             "start": "2026-06-18T22:00:00Z",
-            "end": "2026-12-18T22:59:00Z"
+            "end": "2027-01-29T22:59:00Z"
           }
         },
         {
@@ -14776,7 +14776,7 @@
           "title": "Werk in openbaar domein",
           "status": "In uitvoering",
           "start": "2026-09-01T05:00:00Z",
-          "end": "2026-12-18T16:00:00Z",
+          "end": "2027-03-31T15:00:00Z",
           "owner": "Stad Antwerpen - Stadsontwikkeling",
           "ownerGroup": "Stad Antwerpen",
           "boundaryConfidence": "exact_snapshot",
@@ -14801,7 +14801,7 @@
               "Versmalde rijstroken"
             ],
             "start": "2026-09-01T05:00:00Z",
-            "end": "2026-12-18T16:00:00Z"
+            "end": "2027-03-31T15:00:00Z"
           }
         },
         {
@@ -18530,7 +18530,7 @@
         {
           "id": "work:20723597",
           "gipodId": 20723597,
-          "title": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai 102–104",
+          "title": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai",
           "status": "In uitvoering",
           "start": "2026-12-04T00:00:00Z",
           "end": "2026-12-04T21:59:00Z",
@@ -18704,7 +18704,7 @@
           "id": "work:20733424",
           "gipodId": 20733424,
           "title": "Wegenwerken – Siberiabruggen",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-12-05T06:00:00Z",
           "end": "2027-01-31T15:00:00Z",
           "owner": "Stad Antwerpen",
@@ -26190,7 +26190,7 @@
           "id": "work:21027196",
           "gipodId": 21027196,
           "title": "Inname – Korte Riddersstraat",
-          "status": "Concreet gepland",
+          "status": "In uitvoering",
           "start": "2026-12-05T08:00:00Z",
           "end": "2026-12-05T14:00:00Z",
           "owner": "Stad Antwerpen",
@@ -35156,6 +35156,38 @@
           "hindrance": null
         },
         {
+          "id": "work:21096426",
+          "gipodId": 21096426,
+          "title": "Wegenwerken – Kastelweg",
+          "status": "In uitvoering",
+          "start": "2026-12-03T06:00:00Z",
+          "end": "2026-12-08T16:00:00Z",
+          "owner": "Stad Antwerpen",
+          "ownerGroup": "Stad Antwerpen",
+          "boundaryConfidence": "point_inside_new",
+          "workTypes": [],
+          "occupancyTypes": [
+            "Wegeniswerken"
+          ],
+          "streets": [
+            {
+              "id": "1474",
+              "name": "Kastelweg",
+              "postcode": "2030"
+            }
+          ],
+          "streetResolution": "nearest_official_axis",
+          "streetDistanceMeters": 5,
+          "hindrance": {
+            "severe": true,
+            "consequences": [
+              "Vermindering van rijstroken"
+            ],
+            "start": "2026-12-03T06:00:00Z",
+            "end": "2026-12-08T16:00:00Z"
+          }
+        },
+        {
           "id": "work:21096818",
           "gipodId": 21096818,
           "title": "Werken aan het elektriciteitsnet – Van Kerckhovenstraat",
@@ -36917,8 +36949,8 @@
     },
     "publicSpace": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-04T23:11:42.153Z",
-      "lastSuccessAt": "2026-12-04T23:11:42.153Z",
+      "lastAttemptAt": "2026-12-05T00:16:25.315Z",
+      "lastSuccessAt": "2026-12-05T00:16:25.315Z",
       "errorCode": null,
       "count": 3285,
       "digest": "a825d1000425c8e6c2574d952467f3d64f6abfeb2768d27214adb2faf4af72ea",
@@ -616157,6 +616189,155 @@
         "streetResolution": "nearest_official_axis",
         "streetDistanceMeters": 1,
         "hindrance": null
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20155623",
+      "type": "changed",
+      "fields": [
+        "end",
+        "hindrance"
+      ],
+      "before": {
+        "end": "2026-12-18T22:59:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-06-18T22:00:00Z",
+          "end": "2026-12-18T22:59:00Z"
+        }
+      },
+      "after": {
+        "end": "2027-01-29T22:59:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [],
+          "start": "2026-06-18T22:00:00Z",
+          "end": "2027-01-29T22:59:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20472153",
+      "type": "changed",
+      "fields": [
+        "end",
+        "hindrance"
+      ],
+      "before": {
+        "end": "2026-12-18T16:00:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor voetgangers",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-09-01T05:00:00Z",
+          "end": "2026-12-18T16:00:00Z"
+        }
+      },
+      "after": {
+        "end": "2027-03-31T15:00:00Z",
+        "hindrance": {
+          "severe": false,
+          "consequences": [
+            "Geen doorgang voor fietsers",
+            "Geen doorgang voor voetgangers",
+            "Versmalde rijstroken"
+          ],
+          "start": "2026-09-01T05:00:00Z",
+          "end": "2027-03-31T15:00:00Z"
+        }
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20723597",
+      "type": "changed",
+      "fields": [
+        "title"
+      ],
+      "before": {
+        "title": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai 102–104"
+      },
+      "after": {
+        "title": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai"
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:20733424",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:21027196",
+      "type": "changed",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "Concreet gepland"
+      },
+      "after": {
+        "status": "In uitvoering"
+      }
+    },
+    {
+      "observedAt": "2026-12-05T00:16:25.315Z",
+      "layer": "works",
+      "id": "work:21096426",
+      "type": "added",
+      "fields": [],
+      "before": null,
+      "after": {
+        "id": "work:21096426",
+        "gipodId": 21096426,
+        "title": "Wegenwerken – Kastelweg",
+        "status": "In uitvoering",
+        "start": "2026-12-03T06:00:00Z",
+        "end": "2026-12-08T16:00:00Z",
+        "owner": "Stad Antwerpen",
+        "ownerGroup": "Stad Antwerpen",
+        "boundaryConfidence": "point_inside_new",
+        "workTypes": [],
+        "occupancyTypes": [
+          "Wegeniswerken"
+        ],
+        "streets": [
+          {
+            "id": "1474",
+            "name": "Kastelweg",
+            "postcode": "2030"
+          }
+        ],
+        "streetResolution": "nearest_official_axis",
+        "streetDistanceMeters": 5,
+        "hindrance": {
+          "severe": true,
+          "consequences": [
+            "Vermindering van rijstroken"
+          ],
+          "start": "2026-12-03T06:00:00Z",
+          "end": "2026-12-08T16:00:00Z"
+        }
       }
     }
   ]
