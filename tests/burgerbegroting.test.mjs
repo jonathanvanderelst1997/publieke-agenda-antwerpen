@@ -33,6 +33,11 @@ test("de pagina: taal, hoofdinhoud, titel, beschrijving, canonieke link en de we
   assert.match(pagina, /<meta name="description" content="[^"]{60,}"/);
   assert.match(pagina, /<link rel="canonical" href="https:\/\/mijn-publieke-agenda-voor-district\.onrender\.com\/burgerbegroting\/" \/>/);
   assert.match(pagina, /<a class="bb-terug" href="\/">/);
+  // Gestructureerde gegevens (AccessGuard-nazicht 05-12-2026: "No structured data detected").
+  const ld = JSON.parse(pagina.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  assert.equal(ld["@type"], "WebPage");
+  assert.equal(ld.url, "https://mijn-publieke-agenda-voor-district.onrender.com/burgerbegroting/");
+  assert.equal(ld.inLanguage, "nl-BE");
   assert.match(pagina, /<link rel="stylesheet" href="\/burgerbegroting\.css" \/>/);
   assert.match(pagina, /<script type="module" src="\/burgerbegroting\.js"><\/script>/);
 });
