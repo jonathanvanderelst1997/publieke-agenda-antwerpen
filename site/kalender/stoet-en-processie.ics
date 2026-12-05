@@ -158,4 +158,26 @@ CATEGORIES:Stoet & processie
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-kielpark-2027-02-11@mijn-publieke-agenda-voor-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270211T100000
+DTEND;TZID=Europe/Brussels:20270211T160000
+SUMMARY:Carnaval in het Kielpark
+LOCATION:Kielpark\, 2020 Antwerpen
+DESCRIPTION:Carnaval in de krokusvakantie voor kinderen van 3 tot 12 jaar: 
+ knutselen\, grime\, een clown\, een photobooth en de opblaasbioscoop van J
+ eugdfilmfestival Antwerpen. Gratis\, vooraf inschrijven is niet nodig.\nWa
+ nneer: 10 tot 16 uur\nOp de publieke agenda: https://mijn-publieke-agenda-
+ voor-district.onrender.com/event/carnaval-kielpark-2027-02-11/\nOfficiële
+  bron: https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/nieuws/c
+ arnavalpret-tijdens-de-krokusvakantie-op-linkeroever-en-in-het-kielpark\nB
+ ron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis open data 
+ licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/carnaval-
+ kielpark-2027-02-11/
+CATEGORIES:Stoet & processie
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

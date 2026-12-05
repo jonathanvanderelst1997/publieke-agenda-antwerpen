@@ -3,18 +3,18 @@
   "state": "published-release",
   "candidateGeneratedAt": "2026-12-05T00:16:25.300Z",
   "classificationAsOf": "2026-12-05",
-  "sourceCount": 954,
-  "count": 795,
-  "eventPageCount": 795,
+  "sourceCount": 962,
+  "count": 803,
+  "eventPageCount": 803,
   "archivedEventPageCount": 481,
   "classifications": {
     "expired": 159,
     "current": 36,
-    "future": 759,
+    "future": 767,
     "review_required": 0
   },
   "scopeCounts": {
-    "district": 142,
+    "district": 150,
     "stad": 653
   },
   "feedGeneratedAt": "2026-12-05T00:16:25.300Z",
@@ -146,7 +146,7 @@
       "state": "inactive"
     }
   ],
-  "digest": "0d7c2abcdb16324163a387e54cb3aec12a28acab97a49293f47bb5724e09b83e",
+  "digest": "7a3b1a46cc6524397c122c95787b20c58debe26f4bd795e2e09345b38b88373f",
   "publicUrl": "https://mijn-publieke-agenda-voor-district.onrender.com/",
   "rollback": {
     "baseCommit": "36ea97332e1742d0ed1650a1226c2276733a34f3",
@@ -155,6 +155,14 @@
   "titles": [
     "Tentoonstelling S & W & … 2: kunst rond Suske & Wiske in Muhka",
     "Wintermagie",
+    "Initiatie veldrijden op het wereldbekerparcours",
+    "Strip- en boekenplein",
+    "Inhuldiging stripproject Suske & Wiske",
+    "Strip- en boekenplein",
+    "Vliegend College Historisch centrum",
+    "Carnaval in het Kielpark",
+    "Strip- en boekenplein",
+    "Lezing: Gezond ouder worden, goed eten",
     "Heraanleg Paardenmarkt: fase 4 (Paardenmarkt tussen Kleine Kauwenberg (inclusief kruispunt) en Rodestraat - Rijnpoortvest (exclusief kruispunt))",
     "Heraanleg Paardenmarkt: fase 5 (Paardenmarkt tussen Rodestraat - Rijnpoortvest (inclusief kruispunt) en Italiëlei)",
     "Heraanleg Balansstraat & Lange Elzenstraat: fase 4b (Ondergrondse persing Lange Elzenstraat)",

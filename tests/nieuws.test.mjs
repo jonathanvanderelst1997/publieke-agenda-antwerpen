@@ -61,9 +61,31 @@ test("de Burgerbegroting: de dagen uit de districtskalender, de officiële site,
   assert.equal(new URL(bb.link).hostname, "burgerbegroting.be");
   assert.equal(totTekst(bb.tot), "Tot en met zondag 14 maart 2027");
   assert.equal(totTekst("2027-02-01"), "Tot en met maandag 1 februari 2027", "1 februari 2027 is een maandag");
-  assert.deepEqual(zichtbaarNieuws(doc.berichten, "2026-12-04").map((b) => b.id), ["burgerbegroting-2027"]);
-  assert.deepEqual(zichtbaarNieuws(doc.berichten, "2027-03-14").map((b) => b.id), ["burgerbegroting-2027"]);
-  assert.deepEqual(zichtbaarNieuws(doc.berichten, "2027-03-15").map((b) => b.id), []);
+  const zichtbaar = (dag) => zichtbaarNieuws(doc.berichten, dag).map((b) => b.id).includes("burgerbegroting-2027");
+  assert.equal(zichtbaar("2026-12-04"), true);
+  assert.equal(zichtbaar("2027-03-14"), true);
+  assert.equal(zichtbaar("2027-03-15"), false);
+});
+
+// Zijn antwoorden op de kandidaten uit de districtskalender (5-12-2026): de Schrijfmarathon van Amnesty als algemeen
+// nieuws, het Vliegend College per wijk. Elk met de officiële bron, en weg na de laatste dag.
+test("de Schrijfmarathon tot eind december en het Vliegend College tot de laatste zitting van 2027", () => {
+  const amnesty = doc.berichten.find((b) => b.id === "amnesty-schrijfmarathon-2026");
+  assert.ok(amnesty, "het bericht over de Schrijfmarathon ontbreekt");
+  assert.equal(new URL(amnesty.link).hostname, "pers.districtantwerpen.be");
+  assert.equal(amnesty.tot, "2026-12-31");
+  assert.match(amnesty.tekst, /zonder inschrijving/);
+  const college = doc.berichten.find((b) => b.id === "vliegend-college-2027");
+  assert.ok(college, "het bericht over het Vliegend College ontbreekt");
+  assert.equal(new URL(college.link).hostname, "www.antwerpen.be");
+  assert.equal(college.tot, "2027-12-07");
+  for (const wijk of ["Historisch centrum", "Middelheim en Tentoonstellingswijk", "Centraal station", "Het Zuid", "Luchtbal"]) assert.match(college.tekst, new RegExp(wijk), wijk);
+  assert.match(college.tekst, /Inschrijven/);
+  assert.equal(totTekst(college.tot), "Tot en met dinsdag 7 december 2027");
+  const ids = (dag) => zichtbaarNieuws(doc.berichten, dag).map((b) => b.id);
+  assert.deepEqual(ids("2026-12-05"), ["amnesty-schrijfmarathon-2026", "burgerbegroting-2027", "vliegend-college-2027"]);
+  assert.deepEqual(ids("2027-01-01"), ["burgerbegroting-2027", "vliegend-college-2027"]);
+  assert.deepEqual(ids("2027-12-08"), []);
 });
 
 test("een bericht verdwijnt vanzelf de dag na zijn laatste dag (Brusselse kalenderdag)", () => {
@@ -141,7 +163,9 @@ test("toonNieuws: toont de rubriek met berichten, verbergt ze zonder (ook als he
   await toonNieuws({ root, fetchJson: async (url) => (url === "/nieuws.json" ? doc : null), nu: new Date("2026-12-04T09:00:00Z") });
   assert.equal(sectie.hidden, false);
   assert.match(sectie.innerHTML, /Dien je idee in voor de Burgerbegroting/);
-  await toonNieuws({ root, fetchJson: async () => doc, nu: new Date("2027-03-15T09:00:00Z") });
+  // De dag na het laatste bericht van het bestand.
+  const laatste = doc.berichten.map((b) => b.tot).sort().at(-1);
+  await toonNieuws({ root, fetchJson: async () => doc, nu: new Date(Date.parse(`${laatste}T12:00:00Z`) + 86_400_000) });
   assert.equal(sectie.hidden, true, "na de laatste dag");
   sectie.hidden = false;
   await toonNieuws({ root, fetchJson: async () => { throw new Error("weg"); } });

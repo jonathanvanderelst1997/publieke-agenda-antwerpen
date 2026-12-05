@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sinds": "2026-08-13",
   "bijgewerkt": "2026-12-05",
-  "aantal": 1276,
+  "aantal": 1284,
   "maanden": [
     {
       "maand": "2026-06",
@@ -31,18 +31,18 @@
     },
     {
       "maand": "2026-12",
-      "aantal": 176,
-      "digest": "df1ad779fee4b95c9b899b3ae96472a4e61aa989c26ab8d8dc2948b70fcf0f38"
+      "aantal": 179,
+      "digest": "402f812cf0cd15c46fd3b66aa7bd1cd41e2bab40703159fb46763e9fa431ff1e"
     },
     {
       "maand": "2027-01",
-      "aantal": 148,
-      "digest": "9afe3a954589eb7116cdfb8fbbf57c7775173fadd8d07f6fb3acf917fc1e5e83"
+      "aantal": 150,
+      "digest": "8097913f52dcb1cb03fa3419a256371ad0093c308eb96b062111f7bf5f968a14"
     },
     {
       "maand": "2027-02",
-      "aantal": 112,
-      "digest": "45c1050f1c3b257655c7ca498923d88b7c2669516822a4b51ae92e321e9cc475"
+      "aantal": 115,
+      "digest": "732d81376f63314610831753b53a0f838435e8b1028a16a1739f445079e1fede"
     },
     {
       "maand": "2027-03",

@@ -255,6 +255,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:initiatie-veldrijden-sint-annastrand-2026-12-16@mijn-publieke-agenda-vo
+ or-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20261216T133000
+DTEND;TZID=Europe/Brussels:20261216T150000
+SUMMARY:Initiatie veldrijden op het wereldbekerparcours
+LOCATION:IJssalon The Plage aan het Sint-Annastrand\, Linkeroever\, Glorian
+ tlaan 1\, 2050 Antwerpen
+DESCRIPTION:Gratis initiatie van district Antwerpen en Jespo op het parcour
+ s van de wereldbeker veldrijden van zaterdag 19 december aan het Sint-Anna
+ strand. Voor iedereen vanaf 10 jaar (geboren in 2016 of vroeger)\, in drie
+  leeftijdsgroepen\; jongere kinderen alleen met echte ervaring op een moun
+ tainbike. Breng een crossfiets of mountainbike met versnellingen mee (lene
+ n kan bij de uitleendienst van Sporting A) en een helm: die is verplicht. 
+ Inschrijven is verplicht\, via het formulier op de pagina van het district
+ . Aanmelden ter plaatse bij het tentje van het district aan ijssalon The P
+ lage.\nWanneer: 13.30 tot 15 uur\; aanmelden van 13 tot 13.30 uur\nOp de p
+ ublieke agenda: https://mijn-publieke-agenda-voor-district.onrender.com/ev
+ ent/initiatie-veldrijden-sint-annastrand-2026-12-16/\nOfficiële bron: htt
+ ps://www.antwerpen.be/nl/overzicht/district-antwerpen-1/sport/initiaties-o
+ p-het-parcours-van-de-wb-veldrijden-op-linkeroever-1\nBron: district Antwe
+ rpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/initiatie
+ -veldrijden-sint-annastrand-2026-12-16/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ebesluit-ev-2026-cbs-08112-2026-12-17@mijn-publieke-agenda-voor-distric
  t.local
 DTSTAMP:20261205T001625Z
@@ -322,6 +351,50 @@ URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/asign-ev-
  et2025006109-2026-12-20/
 CATEGORIES:Overig
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strip-en-boekenplein-2026-12-20@mijn-publieke-agenda-voor-district.loca
+ l
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20261220T100000
+DTEND;TZID=Europe/Brussels:20261220T160000
+SUMMARY:Strip- en boekenplein
+LOCATION:Bibliotheek Permeke\, De Coninckplein 26\, 2060 Antwerpen
+DESCRIPTION:Strip- en boekenmarkt op het De Coninckplein aan bibliotheek Pe
+ rmeke\, elke derde zondag van de maand: nieuwe en tweedehands boeken en st
+ rips. Gratis voor bezoekers\, geen inschrijving nodig.\nWanneer: 10 tot 16
+  uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/strip-en-boekenplein-2026-12-20/\nOfficiële bron: https:
+ //www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district
+ -antwerpen\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/strip-en-
+ boekenplein-2026-12-20/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inhuldiging-stripproject-suske-en-wiske-2026-12-20@mijn-publieke-agenda
+ -voor-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20261220T133000
+DTEND;TZID=Europe/Brussels:20261220T153000
+SUMMARY:Inhuldiging stripproject Suske & Wiske
+LOCATION:Willy Vandersteenplein\, 2060 Antwerpen
+DESCRIPTION:Feestelijke onthulling van de nieuwe panelen met striptekeninge
+ n van kinderen uit de buurt\, geïnspireerd door Suske & Wiske\, met een t
+ raktatie. Gratis\; volgens de districtskalender hoef je niet in te schrijv
+ en.\nWanneer: 13.30 tot 15.30 uur\nOp de publieke agenda: https://mijn-pub
+ lieke-agenda-voor-district.onrender.com/event/inhuldiging-stripproject-sus
+ ke-en-wiske-2026-12-20/\nOfficiële bron: https://www.antwerpen.be/info/5e
+ fb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen\nBron: district
+  Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/inhuldigi
+ ng-stripproject-suske-en-wiske-2026-12-20/
+CATEGORIES:Overig
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -428,6 +501,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:strip-en-boekenplein-2027-01-17@mijn-publieke-agenda-voor-district.loca
+ l
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270117T100000
+DTEND;TZID=Europe/Brussels:20270117T160000
+SUMMARY:Strip- en boekenplein
+LOCATION:Bibliotheek Permeke\, De Coninckplein 26\, 2060 Antwerpen
+DESCRIPTION:Strip- en boekenmarkt op het De Coninckplein aan bibliotheek Pe
+ rmeke\, elke derde zondag van de maand: nieuwe en tweedehands boeken en st
+ rips. Gratis voor bezoekers\, geen inschrijving nodig.\nWanneer: 10 tot 16
+  uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/strip-en-boekenplein-2027-01-17/\nOfficiële bron: https:
+ //www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district
+ -antwerpen\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/strip-en-
+ boekenplein-2027-01-17/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:district-kal-bb2494f636e0f4ec443f144c-2027-01-21@mijn-publieke-agenda-v
  oor-district.local
 DTSTAMP:20261205T001625Z
@@ -506,6 +601,28 @@ DESCRIPTION:Activiteit in de buurt Schipperskwartier.\nOp de publieke agend
   data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/district-
  kal-f77653bdc54fcd2ccd84e092-2027-02-19/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strip-en-boekenplein-2027-02-21@mijn-publieke-agenda-voor-district.loca
+ l
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270221T100000
+DTEND;TZID=Europe/Brussels:20270221T160000
+SUMMARY:Strip- en boekenplein
+LOCATION:Bibliotheek Permeke\, De Coninckplein 26\, 2060 Antwerpen
+DESCRIPTION:Strip- en boekenmarkt op het De Coninckplein aan bibliotheek Pe
+ rmeke\, elke derde zondag van de maand: nieuwe en tweedehands boeken en st
+ rips. Gratis voor bezoekers\, geen inschrijving nodig.\nWanneer: 10 tot 16
+  uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/strip-en-boekenplein-2027-02-21/\nOfficiële bron: https:
+ //www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district
+ -antwerpen\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/strip-en-
+ boekenplein-2027-02-21/
 CATEGORIES:Overig
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

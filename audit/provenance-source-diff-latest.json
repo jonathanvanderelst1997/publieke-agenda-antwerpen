@@ -4,13 +4,13 @@
   "from": "expanded-agenda-source",
   "to": "provenance-sla-matrix",
   "classificationAsOf": "2026-12-05",
-  "sourceDigest": "dc1ec97b751679a292d9d30eafbd8a510e7f33e5c897700f16e78d94c76e637a",
-  "matrixDigest": "dc1ec97b751679a292d9d30eafbd8a510e7f33e5c897700f16e78d94c76e637a",
+  "sourceDigest": "5e1de47470cd2f718f9278ea085821950f0318befc272a229b7c913c3d740417",
+  "matrixDigest": "5e1de47470cd2f718f9278ea085821950f0318befc272a229b7c913c3d740417",
   "counts": {
     "add": 0,
     "change": 0,
     "remove": 0,
-    "unchanged": 954
+    "unchanged": 962
   },
   "actions": [
     {
@@ -474,6 +474,12 @@
       "action": "unchanged",
       "sourceDigest": "82ffdc6e31586ea8d68d38260a874dbb39b65db6935cd2fe7d20503351fc6598",
       "matrixDigest": "82ffdc6e31586ea8d68d38260a874dbb39b65db6935cd2fe7d20503351fc6598"
+    },
+    {
+      "id": "carnaval-kielpark-2027-02-11",
+      "action": "unchanged",
+      "sourceDigest": "cfb66e61cda86409242b5357f4316b2b5b30e99831dc200d76de0aa82eaae953",
+      "matrixDigest": "cfb66e61cda86409242b5357f4316b2b5b30e99831dc200d76de0aa82eaae953"
     },
     {
       "id": "district-kal-285fec27ae9a144e952eeabf-2027-01-29",
@@ -1076,6 +1082,18 @@
       "matrixDigest": "bcd554f388865100901251421c6deabb8f7e27e6a48c3ab72625e7587adafca0"
     },
     {
+      "id": "inhuldiging-stripproject-suske-en-wiske-2026-12-20",
+      "action": "unchanged",
+      "sourceDigest": "6648c8bd8b325bf17fd37717cc4311a1d5217eb6816838f9b919fd95490a9332",
+      "matrixDigest": "6648c8bd8b325bf17fd37717cc4311a1d5217eb6816838f9b919fd95490a9332"
+    },
+    {
+      "id": "initiatie-veldrijden-sint-annastrand-2026-12-16",
+      "action": "unchanged",
+      "sourceDigest": "eca93f95386e4d63f911723237e7fc7a9250e2e97e1ee14ccce515e5bccd8c1d",
+      "matrixDigest": "eca93f95386e4d63f911723237e7fc7a9250e2e97e1ee14ccce515e5bccd8c1d"
+    },
+    {
       "id": "inschrijven-herfstklaar-zonder-materiaal-2026-09-25",
       "action": "unchanged",
       "sourceDigest": "719abdd186f18c29430affe8ba2a80cdfb2efd172acd03b2dbe2a2c8096b873f",
@@ -1146,6 +1164,12 @@
       "action": "unchanged",
       "sourceDigest": "11b43cdfd19cb12b0251144fc7f95213a7f450aaa7d2cf6a03c5407880db6569",
       "matrixDigest": "11b43cdfd19cb12b0251144fc7f95213a7f450aaa7d2cf6a03c5407880db6569"
+    },
+    {
+      "id": "lezing-gezond-ouder-worden-2027-02-23",
+      "action": "unchanged",
+      "sourceDigest": "50fbb79a4a4fa9640d38f9d5176bccaf1d7127343ad2795f4f754f3c5140e31d",
+      "matrixDigest": "50fbb79a4a4fa9640d38f9d5176bccaf1d7127343ad2795f4f754f3c5140e31d"
     },
     {
       "id": "markt-ma1-2026-12-07",
@@ -5588,6 +5612,24 @@
       "matrixDigest": "ddba92594a9fe35a87fbd107a03b5c3570f4f588e4cbacd17e23d842b759447f"
     },
     {
+      "id": "strip-en-boekenplein-2026-12-20",
+      "action": "unchanged",
+      "sourceDigest": "22544a3f396793e82e348a0b84ae834aa3c0fbe8b42a7c35b2fe8823a57b5143",
+      "matrixDigest": "22544a3f396793e82e348a0b84ae834aa3c0fbe8b42a7c35b2fe8823a57b5143"
+    },
+    {
+      "id": "strip-en-boekenplein-2027-01-17",
+      "action": "unchanged",
+      "sourceDigest": "b15c80c7fc0ad0aff583fb4604e3dccce9f421ebfacb0867af987b3cba37cc3d",
+      "matrixDigest": "b15c80c7fc0ad0aff583fb4604e3dccce9f421ebfacb0867af987b3cba37cc3d"
+    },
+    {
+      "id": "strip-en-boekenplein-2027-02-21",
+      "action": "unchanged",
+      "sourceDigest": "3740231aab8542651cf52931ee5a2e5a4519164629ff9f1d5caff87aecf39e06",
+      "matrixDigest": "3740231aab8542651cf52931ee5a2e5a4519164629ff9f1d5caff87aecf39e06"
+    },
+    {
       "id": "tabletcafe-2026-08-28",
       "action": "unchanged",
       "sourceDigest": "6221671e13f22f4e61440570a59c07bc41c59a52b33b8f09e065d06d608729b0",
@@ -5658,6 +5700,12 @@
       "action": "unchanged",
       "sourceDigest": "e1765b7d0471e31267aa9e5c687a75f99900b17720b690c6065e081f13a20ce0",
       "matrixDigest": "e1765b7d0471e31267aa9e5c687a75f99900b17720b690c6065e081f13a20ce0"
+    },
+    {
+      "id": "vliegend-college-historisch-centrum-2027-01-26",
+      "action": "unchanged",
+      "sourceDigest": "1ed8b55160afda92a130ac837ae0e51255bfecffc36e06e0ad0fb4055539da83",
+      "matrixDigest": "1ed8b55160afda92a130ac837ae0e51255bfecffc36e06e0ad0fb4055539da83"
     },
     {
       "id": "wintermagie-tampicopark-2026-12-11",

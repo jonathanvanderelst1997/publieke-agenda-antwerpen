@@ -93,6 +93,11 @@ function nepSite(asked) {
     if (String(url).includes("oudebadhuis")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Kopcert XL: Bando | Het Oude Badhuis</h1><p>Op vrijdag 4 december 2026, 20:00 uur</p>" };
     if (String(url).includes("wintermagie")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Wintermagie</h1><p>Op vrijdag 11 december 2026 van 19 tot en met 21 uur</p><p>Tampicopark</p>" };
     if (String(url).includes("wintermarkt")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Wintermarkt | BLOC 2030</h1><p>Op dinsdag 15 december 2026 van 14 tot en met 20 uur</p>" };
+    // De pagina's van district Antwerpen (5-12-2026), zoals ze de datum en de kernwoorden schrijven.
+    if (String(url).includes("veldrijden")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Initiaties op het parcours van de WB veldrijden op Linkeroever</h1><p>Kom op woensdag 16 december naar Linkeroever.</p><p>Gratis, inschrijven verplicht via deze link</p>" };
+    if (String(url).includes("vliegend-college")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Vliegend College komt naar de wijken</h1><p>dinsdag 26 januari 20 - 22 uur Zaal Dens Historisch centrum</p>" };
+    if (String(url).includes("carnavalpret")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Carnavalpret tijdens de krokusvakantie</h1><p>donderdag 11 februari in het Kielpark</p>" };
+    if (String(url).includes("gezond-ouder-worden")) return { status: 200, headers: { get: () => null }, text: async () => "<h1>Gezond ouder worden begint bij goed eten</h1><p>dinsdag 23 februari, om 13.30 uur</p><p>Het Stadsmagazijn</p>" };
     return { status: 200, headers: { get: () => null }, text: async () => "<p>Openbare werken</p>" };
   };
 }
@@ -105,6 +110,12 @@ const ALLE_HANDMATIGE_BRONNEN = {
   "oudebadhuis-kopcert-bando": "ok",
   "bloc2030-wintermagie": "ok",
   "bloc2030-wintermarkt": "ok",
+  "district-initiatie-veldrijden-2026": "ok",
+  // De districtskalender schrijft "20/12": de datum is niet woordelijk na te kijken (check: false).
+  "district-kalender-winter-2026": "niet_controleerbaar",
+  "district-vliegend-college-2027": "ok",
+  "district-carnaval-krokusvakantie-2027": "ok",
+  "district-lezing-gezond-ouder-worden-2027": "ok",
   "publiekeruimte-schoolstraat-vanhoenacker": "niet_controleerbaar",
 };
 
