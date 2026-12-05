@@ -219,10 +219,21 @@ gh pr update-branch 11 -R jonathanvanderelst1997/publieke-agenda-antwerpen
 
 Het zijn codewijzigingen: mergen vraagt de toegangscode van de eigenaar.
 
+## Privé-repo en minuten
+
+Sinds 5 december 2026 is de repo privé. Deze workflow en de datatakken
+blijven op runners van GitHub draaien (ubuntu-latest), zodat de verversing ook
+live gaat als de Mac van de eigenaar dicht is. Dat kost minuten, gemeten over
+november 2026: ±900 per maand voor `refresh.yml` en ±350 voor de rest op
+GitHub (`check`, `data-only` en `gitleaks` op de data-PR's; `data-only` en
+`gitleaks` op de codelaan). De codelaan zelf (`check` op een gewone PR en op
+main) draait op de Mac, met het label `mac-ci-vrijgeven` (zie
+`.github/workflows/ci.yml`).
+
 ## Stilval na 60 dagen
 
 In een publieke repo zet GitHub geplande workflows uit na 60 dagen zonder
-activiteit in de repo. Elke gemergde data-PR telt als activiteit, dus zolang
+activiteit in de repo. Wordt de repo ooit weer publiek: elke gemergde data-PR telt als activiteit, dus zolang
 de databaan werkt, gebeurt dat niet. Valt de baan stil, dan valt ook de job
 `freshness` stil, want die is zelf gepland. Daarom kijkt ook de bronwacht van
 Brain naar
@@ -239,4 +250,5 @@ gh workflow enable refresh.yml -R jonathanvanderelst1997/publieke-agenda-antwerp
 - CI starten (`workflow_dispatch` of een ander dispatch-verzoek);
 - mergen, of automatisch mergen aanzetten;
 - geheimen, variabelen of repo-instellingen aanmaken of wijzigen;
-- op een self-hosted runner draaien: alles draait op `ubuntu-latest`.
+- op een self-hosted runner draaien: alles draait op `ubuntu-latest`, ook in de
+  privé-repo (de datalaan mag niet wachten op de Mac).

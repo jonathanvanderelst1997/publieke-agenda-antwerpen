@@ -707,13 +707,13 @@ function oordeelStap(env = process.env) {
   return echt === "0" ? 0 : 1;
 }
 
-// ---------- runners: nooit self-hosted ----------
+// ---------- runners: op GitHub, op één job na ----------
 
-// GitHub-gehoste labels: gratis voor een publieke repo, en een verse machine per job. Al de rest is
+// GitHub-gehoste labels: een verse machine per job (gratis zolang de repo publiek is). Al de rest is
 // self-hosted (zoals de Mac van de eigenaar) of een eigen, betaalde runnergroep.
 export const GEHOST_LABEL = /^(?:ubuntu-slim|(?:ubuntu|windows|macos)-(?:latest|[0-9]+(?:\.[0-9]+)?)(?:-(?:arm|arm64|intel|large|xlarge))?)$/;
 
-const WAAROM = "deze repo is publiek: elke fork kan een PR openen, en die code zou dan op die machine draaien (bv. de Mac van de eigenaar)";
+const WAAROM = "alleen `check` in ci.yml mag op de Mac, en alleen zoals macCheckFouten het toetst: in een publieke repo kan elke fork een PR openen, en de databaan moet ook lopen als de Mac dicht is";
 
 const kaal = (waarde) => waarde.trim().replace(/^(["'])(.*)\1$/, "$2");
 const scalaire = (waarde) => {
@@ -742,23 +742,30 @@ function matrixWaarden(blok, sleutel) {
  * Fouten in de runners van een werkstroom: self-hosted, een eigen label of een runnergroep.
  * GitHub-gehoste labels mogen allemaal (ubuntu-*, macos-*, windows-*), ook vastgezet
  * (ubuntu-24.04) en via ${{ matrix.x }} als de matrix alleen zulke labels heeft.
+ * `overslaan`: jobs die een eigen toets hebben (de job `check` in ci.yml: macCheckFouten).
  */
-export function runnerFouten(tekst) {
+export function runnerFouten(tekst, { overslaan = [] } = {}) {
   const regels = tekst.split(/\r?\n/);
   const fouten = [];
+  const start = regels.indexOf("jobs:");
+  const jobs = [];
+  if (start >= 0) {
+    for (let i = start + 1; i < regels.length; i += 1) {
+      const kop = regels[i].match(/^ {2}([A-Za-z0-9_-]+):\s*$/);
+      if (kop) jobs.push({ naam: kop[1], van: i + 1 });
+      else if (/^\S/.test(regels[i])) break;
+    }
+  }
+  const totVan = (k) => (k + 1 < jobs.length ? jobs[k + 1].van - 1 : regels.length);
+  const overgeslagen = (i) => jobs.some((job, k) => overslaan.includes(job.naam) && i >= job.van - 1 && i < totVan(k));
   regels.forEach((r, i) => {
+    if (overgeslagen(i)) return;
     if (/self-hosted/.test(r.replace(/(^|\s)#.*$/, ""))) fouten.push(`regel ${i + 1}: self-hosted; ${WAAROM}`);
   });
-  const start = regels.indexOf("jobs:");
   if (start < 0) return fouten;
-  const jobs = [];
-  for (let i = start + 1; i < regels.length; i += 1) {
-    const kop = regels[i].match(/^ {2}([A-Za-z0-9_-]+):\s*$/);
-    if (kop) jobs.push({ naam: kop[1], van: i + 1 });
-    else if (/^\S/.test(regels[i])) break;
-  }
   jobs.forEach((job, k) => {
-    const tot = k + 1 < jobs.length ? jobs[k + 1].van - 1 : regels.length;
+    if (overslaan.includes(job.naam)) return;
+    const tot = totVan(k);
     const blok = regels.slice(job.van, tot);
     const i = blok.findIndex((r) => /^ {4}runs-on:/.test(r));
     if (i < 0) return; // een herbruikbare werkstroom (uses:) heeft geen runs-on
@@ -789,6 +796,59 @@ export function runnerFouten(tekst) {
       if (!GEHOST_LABEL.test(label)) fouten.push(`${job.naam}: label "${label}" is geen GitHub-gehoste runner (ubuntu-*, macos-*, windows-*); ${WAAROM}`);
     }
   });
+  return fouten;
+}
+
+// ---------- de ene job op de Mac ----------
+
+/**
+ * De job `check` in ci.yml, letterlijk (05-12-2026, de repo werd privé; uitleg in het commentaar
+ * van die job). Wat dit vastlegt:
+ * - een datatak (data/refresh-*) draait altijd op GitHub, ook in de privé-repo: de datalaan van de
+ *   Gateway merget pas na een groene `check`, en moet ook lopen als de Mac dicht is;
+ * - een publieke repo draait alles op GitHub (een vork krijgt nooit de Mac);
+ * - een PR op de Mac alleen uit deze repo en met het label mac-ci-vrijgeven.
+ */
+export const MAC_CHECK_IF = [
+  "    if: >-",
+  "      ${{ !github.event.repository.private",
+  "          || (github.event_name == 'pull_request' && startsWith(github.head_ref, 'data/refresh-'))",
+  "          || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'Dataverversing '))",
+  "          || (github.event_name == 'pull_request'",
+  "              && github.event.pull_request.head.repo.full_name == github.repository",
+  "              && contains(github.event.pull_request.labels.*.name, 'mac-ci-vrijgeven')) }}",
+];
+export const MAC_CHECK_RUNS_ON = [
+  "    runs-on: >-",
+  "      ${{ (github.event.repository.private",
+  "           && !(github.event_name == 'pull_request' && startsWith(github.head_ref, 'data/refresh-')))",
+  "          && fromJSON('[\"self-hosted\",\"macOS\",\"ARM64\",\"publieke-agenda-mac\"]')",
+  "          || 'ubuntu-latest' }}",
+];
+
+/** Fouten in de job `check` van ci.yml tegen MAC_CHECK_IF en MAC_CHECK_RUNS_ON; [] als alles klopt. */
+export function macCheckFouten(ci) {
+  const regels = ci.split(/\r?\n/);
+  const van = regels.indexOf("  check:");
+  if (van < 0) return ["job check ontbreekt"];
+  let tot = regels.length;
+  for (let i = van + 1; i < regels.length; i += 1) {
+    if (/^ {2}[A-Za-z0-9_-]+:\s*$/.test(regels[i]) || /^\S/.test(regels[i])) { tot = i; break; }
+  }
+  const blok = regels.slice(van + 1, tot).filter((r) => !/^\s*#/.test(r));
+  const fouten = [];
+  const zoek = (verwacht, wat) => {
+    const i = blok.indexOf(verwacht[0]);
+    if (i < 0) { fouten.push(`check: ${wat} ontbreekt of heeft een andere vorm`); return; }
+    const echt = blok.slice(i, i + verwacht.length);
+    if (echt.join("\n") !== verwacht.join("\n")) fouten.push(`check: ${wat} wijkt af van de vaste tekst (scripts/refresh-droog.mjs)`);
+    const volgende = blok[i + verwacht.length];
+    if (volgende !== undefined && /^ {6,}/.test(volgende) && !/^ {4}\S/.test(volgende)) fouten.push(`check: ${wat} loopt verder dan de vaste tekst`);
+  };
+  zoek(MAC_CHECK_IF, "if");
+  zoek(MAC_CHECK_RUNS_ON, "runs-on");
+  if (blok.filter((r) => /^ {4}(if|runs-on):/.test(r)).length !== 2) fouten.push("check: precies één if en één runs-on");
+  if (/secrets\./.test(blok.join("\n"))) fouten.push("check: geen geheimen op de Mac");
   return fouten;
 }
 

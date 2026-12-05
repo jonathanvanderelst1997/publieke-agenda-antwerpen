@@ -15,10 +15,13 @@ import {
   DROGE_JOBS,
   DROOG_GITCONFIG,
   GEHOST_LABEL,
+  MAC_CHECK_IF,
+  MAC_CHECK_RUNS_ON,
   OPGERUIMD,
   databaantoets,
   droogEnv,
   leesWerkstroom,
+  macCheckFouten,
   maakStubs,
   oordeel,
   platformWaarschuwing,
@@ -338,7 +341,7 @@ test("runnerFouten: elk GitHub-gehost label mag, self-hosted en eigen labels nie
 test("ci.yml: de proefjob draait op ubuntu-26.04, mag falen en heeft alleen leesrechten", () => {
   const ci = lees(".github/workflows/ci.yml");
   const blok = jobBlok(ci, "ubuntu-2604-proef");
-  assert.match(blok, /\n {4}runs-on: ubuntu-26\.04\n/);
+  assert.match(blok, /\n {4}if: \$\{\{ !github\.event\.repository\.private \}\}\n {4}runs-on: ubuntu-26\.04\n/, "alleen in een publieke repo");
   assert.match(blok, /\n {4}continue-on-error: true\n/);
   assert.match(blok, /\n {4}permissions:\n {6}contents: read\n/);
   assert.match(blok, /node scripts\/refresh-droog\.mjs gereedschap/);
@@ -354,7 +357,7 @@ test("ci.yml: controle op 24.04 alleen bij een breuk, oordeel, en een alarm-issu
   const ci = lees(".github/workflows/ci.yml");
   const controle = jobBlok(ci, "ubuntu-2404-controle");
   assert.match(controle, /\n {4}runs-on: ubuntu-24\.04\n/);
-  assert.match(controle, /\n {4}if: \$\{\{ !cancelled\(\) && needs\.ubuntu-2604-proef\.outputs\.breuken != '\[\]' \}\}\n/);
+  assert.match(controle, /\n {4}if: \$\{\{ !cancelled\(\) && !github\.event\.repository\.private && needs\.ubuntu-2604-proef\.outputs\.breuken != '\[\]' \}\}\n/);
   assert.match(controle, /\n {4}continue-on-error: true\n/);
   assert.match(controle, /\n {4}permissions:\n {6}contents: read\n/);
   // Dezelfde stappen als de proef, zodat de vergelijking klopt.
@@ -362,14 +365,14 @@ test("ci.yml: controle op 24.04 alleen bij een breuk, oordeel, en een alarm-issu
   assert.deepEqual(stappen(controle), stappen(jobBlok(ci, "ubuntu-2604-proef")));
 
   const oordeelJob = jobBlok(ci, "ubuntu-2604-oordeel");
-  assert.match(oordeelJob, /\n {4}needs: \[ubuntu-2604-proef, ubuntu-2404-controle\]\n {4}if: \$\{\{ !cancelled\(\) \}\}\n/);
+  assert.match(oordeelJob, /\n {4}needs: \[ubuntu-2604-proef, ubuntu-2404-controle\]\n {4}if: \$\{\{ !cancelled\(\) && !github\.event\.repository\.private \}\}\n/);
   assert.match(oordeelJob, /PROEF: \$\{\{ needs\.ubuntu-2604-proef\.outputs\.breuken \}\}/);
   assert.match(oordeelJob, /CONTROLE: \$\{\{ needs\.ubuntu-2404-controle\.outputs\.breuken \}\}/);
   assert.match(oordeelJob, /\n {4}continue-on-error: true\n/);
   assert.match(oordeelJob, /\n {4}permissions:\n {6}contents: read\n {4}outputs:/);
 
   const alarm = jobBlok(ci, "ubuntu-2604-alarm");
-  assert.match(alarm, /\n {4}if: \$\{\{ !cancelled\(\) && github\.event_name == 'push' && github\.ref == 'refs\/heads\/main' && needs\.ubuntu-2604-oordeel\.outputs\.echt != '0' \}\}\n/);
+  assert.match(alarm, /\n {4}if: \$\{\{ !cancelled\(\) && !github\.event\.repository\.private && github\.event_name == 'push' && github\.ref == 'refs\/heads\/main' && needs\.ubuntu-2604-oordeel\.outputs\.echt != '0' \}\}\n/);
   assert.match(alarm, /\n {4}continue-on-error: true\n/);
   assert.match(alarm, /\n {4}permissions:\n {6}issues: write\n {4}steps:/, "alleen issues, geen contents");
   assert.doesNotMatch(alarm, /actions\/checkout|node scripts|npm /, "geen code van de repo met een schrijftoken");
@@ -377,4 +380,31 @@ test("ci.yml: controle op 24.04 alleen bij een breuk, oordeel, en een alarm-issu
   assert.doesNotMatch(alarm.slice(alarm.indexOf("run: |")), /\$\{\{/, "geen expressies in het run-blok");
   assert.match(alarm, /gh issue comment "\$num"/);
   assert.match(alarm, /gh issue create --title "\$title"/);
+});
+
+// De ene job op de Mac (05-12-2026, de repo werd privé): check in ci.yml, met vaste if en runs-on.
+test("ci.yml: check op de Mac alleen in de privé-repo, met het label; een datatak altijd op GitHub", () => {
+  const ci = lees(".github/workflows/ci.yml");
+  assert.deepEqual(macCheckFouten(ci), []);
+  const ifTekst = MAC_CHECK_IF.join("\n");
+  const runsOn = MAC_CHECK_RUNS_ON.join("\n");
+  assert.match(ifTekst, /!github\.event\.repository\.private/, "publiek: altijd draaien, op GitHub");
+  assert.match(ifTekst, /contains\(github\.event\.pull_request\.labels\.\*\.name, 'mac-ci-vrijgeven'\)/, "een PR op de Mac vraagt het label");
+  assert.match(ifTekst, /github\.event\.pull_request\.head\.repo\.full_name == github\.repository/, "nooit een vork");
+  assert.match(runsOn, /!\(github\.event_name == 'pull_request' && startsWith\(github\.head_ref, 'data\/refresh-'\)\)/, "een datatak nooit op de Mac");
+  assert.match(runsOn, /\|\| 'ubuntu-latest' \}\}$/);
+  // De trigger labeled hoort erbij: het label start de run.
+  assert.match(ci, /\n {2}pull_request:\n(?: {4}#.*\n)* {4}types: \[opened, synchronize, reopened, ready_for_review, labeled\]\n/);
+
+  // Wat de toets weigert.
+  const vervang = (a, b) => { assert.ok(ci.includes(a), a); return ci.replace(a, b); };
+  const fout = (tekst, wat) => assert.notDeepEqual(macCheckFouten(tekst), [], wat);
+  fout(vervang("          || 'ubuntu-latest' }}\n    # Op de Mac", "          || 'ubuntu-latest' }}\n    runs-on: ubuntu-latest\n    # Op de Mac"), "twee keer runs-on");
+  fout(vervang("           && !(github.event_name == 'pull_request' && startsWith(github.head_ref, 'data/refresh-')))", "           && true)"), "datatak naar de Mac");
+  fout(vervang("              && contains(github.event.pull_request.labels.*.name, 'mac-ci-vrijgeven')) }}", "              && true) }}"), "zonder label");
+  fout(ci.replace("\n  check:\n", "\n  controle:\n"), "job check ontbreekt");
+  // De andere jobs blijven op GitHub: zonder overslaan ziet runnerFouten de Mac, met overslaan niets.
+  assert.ok(runnerFouten(ci).some((f) => /self-hosted/.test(f)));
+  assert.deepEqual(runnerFouten(ci, { overslaan: ["check"] }), []);
+  assert.notDeepEqual(runnerFouten(ci.replace("  data-only:\n    name: data-only\n    runs-on: ubuntu-latest\n", "  data-only:\n    name: data-only\n    runs-on: [self-hosted, macOS]\n"), { overslaan: ["check"] }), [], "data-only nooit op de Mac");
 });
