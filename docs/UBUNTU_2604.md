@@ -76,9 +76,9 @@ breuk.
 3. **Haal het vastzetten weer weg** zodra het oordeel groen is. Een vast label
    stelt het probleem alleen uit.
 
-Sinds 5 december 2026 is de repo privé, en dan slaan de vier jobs van de proef
-over (elke minuut telt; de overstap naar 26.04 is voorbij, de verversing draait
-er elke dag). Ze draaien weer als de repo ooit publiek wordt. Op de Mac draait
+Is de repo privé, dan slaan de vier jobs van de proef over (elke minuut telt;
+de overstap naar 26.04 is voorbij, de verversing draait er elke dag). Zolang ze
+publiek is (zie docs/DATA_LANE.md, "Privé-repo en minuten"), draaien ze gewoon. Op de Mac draait
 alleen `check` van de codelaan; refresh.yml, de proef en de datalaan nooit.
 
 ## Lokaal

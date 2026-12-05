@@ -221,14 +221,24 @@ Het zijn codewijzigingen: mergen vraagt de toegangscode van de eigenaar.
 
 ## Privé-repo en minuten
 
-Sinds 5 december 2026 is de repo privé. Deze workflow en de datatakken
-blijven op runners van GitHub draaien (ubuntu-latest), zodat de verversing ook
-live gaat als de Mac van de eigenaar dicht is. Dat kost minuten, gemeten over
+De eigenaar wil de repo privé. Op 5 december 2026 stond ze enkele minuten
+privé en ging ze terug naar publiek: het GitHub-token van de Gateway
+(`GITHUB_TOKEN` in Render) heeft geen rechten op Checks en Issues. In een
+publieke repo leest het die toch; in een privé-repo krijgt het 403, en dan kan
+de datalaan geen stoplabel nakijken (issues), geen controles lezen (checks) en
+dus nooit mergen. Eerst moet de eigenaar dat token bijwerken (Checks: lezen,
+Issues: lezen en schrijven); daarna mag de repo privé.
+
+Is ze privé, dan blijven deze workflow en de datatakken op runners van GitHub
+draaien (ubuntu-latest), zodat de verversing ook live gaat als de Mac van de
+eigenaar dicht is. Dat kost minuten, gemeten over
 november 2026: ±900 per maand voor `refresh.yml` en ±350 voor de rest op
 GitHub (`check`, `data-only` en `gitleaks` op de data-PR's; `data-only` en
 `gitleaks` op de codelaan). De codelaan zelf (`check` op een gewone PR en op
-main) draait op de Mac, met het label `mac-ci-vrijgeven` (zie
-`.github/workflows/ci.yml`).
+main) draait dan op de Mac, met het label `mac-ci-vrijgeven` (zie
+`.github/workflows/ci.yml`). Zolang de repo publiek is, draait alles op GitHub
+(gratis) en staat de Mac-runner `publieke-agenda-mac` uit: een self-hosted
+runner dient nooit een publieke repo.
 
 ## Stilval na 60 dagen
 
