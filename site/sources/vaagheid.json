@@ -1,8 +1,8 @@
 {
  "schema": "vaagheid/1",
  "vandaag": "2026-12-05",
- "invoer": "2b2e3d3a2bc12c86",
- "code": "049f0cb30c74bf3f",
+ "invoer": "2555a90fd96f5a44",
+ "code": "07e8647303ad72c8",
  "agenda": {
   "items": 793,
   "vaag": 44,
@@ -688,8 +688,8 @@
  },
  "vergelijking": {
   "vorige": {
-   "invoer": "6b4f6851e46bddc3",
-   "code": "ae7aa221a61e4254"
+   "invoer": "2b2e3d3a2bc12c86",
+   "code": "049f0cb30c74bf3f"
   },
   "agenda": {
    "ok": true,
@@ -698,12 +698,12 @@
   },
   "eventpaginas": {
    "ok": true,
-   "stijging": -0.1,
+   "stijging": 0,
    "gestegen": []
   },
   "straten": {
    "ok": true,
-   "stijging": 0.3,
+   "stijging": 0,
    "gestegen": []
   },
   "buiten": {

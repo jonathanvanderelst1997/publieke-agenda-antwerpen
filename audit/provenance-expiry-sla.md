@@ -1,6 +1,6 @@
 # Bronprovenance- en verval-SLA-matrix
 
-Status: lokale audit, niet gepubliceerd. Classificatie op 2026-12-05; geverifieerde bronsnapshot 2026-12-04T23:11:42.129Z.
+Status: lokale audit, niet gepubliceerd. Classificatie op 2026-12-05; geverifieerde bronsnapshot 2026-12-05T00:16:25.300Z.
 
 - Bronitems: 954
 - Fail-closed lokale kandidaat: 795

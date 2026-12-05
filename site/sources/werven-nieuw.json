@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-04T23:11:42.153Z",
+  "observedAt": "2026-12-05T00:16:25.315Z",
   "van": "2026-11-29",
   "tot": "2026-12-05",
   "bron": {
     "label": "Bron: GIPOD (Digitaal Vlaanderen)",
     "url": "https://metadata.vlaanderen.be/srv/api/records/2b4b3bb7-cadc-41a0-b5ae-796a84a20b52"
   },
-  "aantalNieuw": 340,
+  "aantalNieuw": 341,
   "aantalBegint": 247,
   "nieuw": [
     {
@@ -601,6 +601,17 @@
       "eersteKeer": "2026-11-29"
     },
     {
+      "id": "work:21096426",
+      "titel": "Wegenwerken – Kastelweg",
+      "straten": [
+        "Kastelweg"
+      ],
+      "begin": "2026-12-03T06:00:00Z",
+      "einde": "2026-12-08T16:00:00Z",
+      "status": "In uitvoering",
+      "eersteKeer": "2026-12-05"
+    },
+    {
       "id": "work:21094548",
       "titel": "Werken aan de waterleiding",
       "straten": [],
@@ -827,9 +838,9 @@
     },
     {
       "id": "work:20723597",
-      "titel": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai 102–104",
+      "titel": "Nieuwe aansluiting op het telecomnet – Kempischdok-Westkaai",
       "straten": [
-        "Kempischdok-Westkaai 102–104"
+        "Kempischdok-Westkaai"
       ],
       "begin": "2026-12-04T00:00:00Z",
       "einde": "2026-12-04T21:59:00Z",
@@ -1075,7 +1086,7 @@
       ],
       "begin": "2026-12-05T06:00:00Z",
       "einde": "2027-01-31T15:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-12-04"
     },
     {
@@ -1086,7 +1097,7 @@
       ],
       "begin": "2026-12-05T08:00:00Z",
       "einde": "2026-12-05T14:00:00Z",
-      "status": "Concreet gepland",
+      "status": "In uitvoering",
       "eersteKeer": "2026-12-03"
     },
     {

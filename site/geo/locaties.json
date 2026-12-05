@@ -815,15 +815,15 @@
    "postcode": "2000",
    "checkedOn": "2026-11-02"
   },
-  "steenplein ernest van dijckkaai grote markt en 8 andere straten": {
+  "suikerrui grote markt handschoenmarkt en 8 andere straten": {
    "point": [
-    4.39671,
-    51.22179
+    4.39795,
+    51.22106
    ],
    "precision": "straat",
-   "street": "Steenplein",
+   "street": "Suikerrui",
    "postcode": "2000",
-   "checkedOn": "2026-11-28"
+   "checkedOn": "2026-12-05"
   },
   "teniersplaats appelmansstraat breydelstraat en 6 andere straten": {
    "point": [
