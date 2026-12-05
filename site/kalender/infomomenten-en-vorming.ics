@@ -35,6 +35,31 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:vliegend-college-historisch-centrum-2027-01-26@mijn-publieke-agenda-voo
+ r-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270126T200000
+DTEND;TZID=Europe/Brussels:20270126T220000
+SUMMARY:Vliegend College Historisch centrum
+LOCATION:Zaal Dens\, Hofstraat 17\, 2000 Antwerpen
+DESCRIPTION:Het districtscollege komt naar de wijk Historisch centrum: eers
+ t uitleg over gerealiseerde projecten\, dan antwoorden op de vragen die be
+ woners en handelaars vooraf indienden\, en daarna een gesprek met de distr
+ ictsschepenen. Gratis\; inschrijven is nodig\, via het formulier op de pag
+ ina van het district (online vanaf een maand vooraf\, inschrijven kan tot 
+ een dag vooraf). Een vraag dien je tot 14 dagen vooraf in.\nWanneer: 20 to
+ t 22 uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-distric
+ t.onrender.com/event/vliegend-college-historisch-centrum-2027-01-26/\nOffi
+ ciële bron: https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/ni
+ euws/vliegend-college-komt-naar-de-wijken\nBron: district Antwerpen – br
+ on stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/vliegend-
+ college-historisch-centrum-2027-01-26/
+CATEGORIES:Infomomenten & vorming
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:district-kal-327c531476eb595818018c0b-2027-02-26@mijn-publieke-agenda-v
  oor-district.local
 DTSTAMP:20261205T001625Z

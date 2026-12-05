@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "uitleg": "Vaste plekken die een bron alleen bij naam of zonder huisnummer noemt (eBesluit: de zalen van de districtsraad en de raadscommissies; een lezing van vóór de huisnummerregel), met het adres dat een officiële pagina noemt: de eigenaar van de plek, het district of de open data van de stad. lib/vaste-adressen.mjs zet het adres bij elk bronitem en elk handmatig item (site/agenda.js) waarvan de locatie met zo'n naam begint en nog geen huisnummer heeft.",
-  "bijgewerkt": "2026-11-25",
+  "bijgewerkt": "2026-12-05",
   "plekken": [
     {
       "naam": "Provinciehuis Antwerpen",
@@ -63,6 +63,32 @@
       ],
       "adres": "Columbiastraat 110, 2030 Antwerpen",
       "bron": "https://bloc2030.antwerpen.be/wintermarkt"
+    },
+    {
+      "naam": "Zaal Dens",
+      "herken": [
+        "Zaal Dens"
+      ],
+      "adres": "Hofstraat 17, 2000 Antwerpen",
+      "bron": "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/nieuws/vliegend-college-komt-naar-de-wijken"
+    },
+    {
+      "naam": "Het Stadsmagazijn",
+      "herken": [
+        "Het Stadsmagazijn",
+        "Stadsmagazijn"
+      ],
+      "adres": "Keistraat 5, 2000 Antwerpen",
+      "bron": "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/senioren/gezond-ouder-worden-begint-bij-goed-eten-ontdek-wat-je-lichaam-nodig-heeft"
+    },
+    {
+      "naam": "IJssalon The Plage",
+      "herken": [
+        "IJssalon The Plage",
+        "The Plage"
+      ],
+      "adres": "Gloriantlaan 1, 2050 Antwerpen",
+      "bron": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen"
     }
   ]
 }

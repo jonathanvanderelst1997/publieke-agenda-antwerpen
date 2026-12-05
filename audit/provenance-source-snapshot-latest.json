@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "state": "local-provenance-snapshot-not-published",
   "classificationAsOf": "2026-12-05",
-  "sourceItemCount": 954,
-  "sourceDigest": "dc1ec97b751679a292d9d30eafbd8a510e7f33e5c897700f16e78d94c76e637a",
+  "sourceItemCount": 962,
+  "sourceDigest": "5e1de47470cd2f718f9278ea085821950f0318befc272a229b7c913c3d740417",
   "items": [
     {
       "id": "15-van-het-galgenweel-2026-07-05",
@@ -1005,6 +1005,19 @@
       "sourceHost": "www.cafekamyon.be",
       "sourceRetrievedAt": null,
       "verificationState": "date_elapsed_only"
+    },
+    {
+      "id": "carnaval-kielpark-2027-02-11",
+      "title": "Carnaval in het Kielpark",
+      "eventDate": "2027-02-11",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-carnaval-krokusvakantie-2027",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/nieuws/carnavalpret-tijdens-de-krokusvakantie-op-linkeroever-en-in-het-kielpark",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
     },
     {
       "id": "district-kal-285fec27ae9a144e952eeabf-2027-01-29",
@@ -2307,6 +2320,32 @@
       "verificationState": "date_elapsed_only"
     },
     {
+      "id": "inhuldiging-stripproject-suske-en-wiske-2026-12-20",
+      "title": "Inhuldiging stripproject Suske & Wiske",
+      "eventDate": "2026-12-20",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-kalender-winter-2026",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
+    },
+    {
+      "id": "initiatie-veldrijden-sint-annastrand-2026-12-16",
+      "title": "Initiatie veldrijden op het wereldbekerparcours",
+      "eventDate": "2026-12-16",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-initiatie-veldrijden-2026",
+      "sourcePublisher": "District Antwerpen (met Jespo)",
+      "canonicalSourceUrl": "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/sport/initiaties-op-het-parcours-van-de-wb-veldrijden-op-linkeroever-1",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
+    },
+    {
       "id": "inschrijven-herfstklaar-zonder-materiaal-2026-09-25",
       "title": "Inschrijven Herfstklaar",
       "eventDate": "2026-09-25",
@@ -2460,6 +2499,19 @@
       "canonicalSourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
       "sourceHost": "www.antwerpen.be",
       "sourceRetrievedAt": "2026-09-16T12:46:42Z",
+      "verificationState": "verified"
+    },
+    {
+      "id": "lezing-gezond-ouder-worden-2027-02-23",
+      "title": "Lezing: Gezond ouder worden, goed eten",
+      "eventDate": "2027-02-23",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-lezing-gezond-ouder-worden-2027",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/senioren/gezond-ouder-worden-begint-bij-goed-eten-ontdek-wat-je-lichaam-nodig-heeft",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
       "verificationState": "verified"
     },
     {
@@ -12083,6 +12135,45 @@
       "verificationState": "verified"
     },
     {
+      "id": "strip-en-boekenplein-2026-12-20",
+      "title": "Strip- en boekenplein",
+      "eventDate": "2026-12-20",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-kalender-winter-2026",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
+    },
+    {
+      "id": "strip-en-boekenplein-2027-01-17",
+      "title": "Strip- en boekenplein",
+      "eventDate": "2027-01-17",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-kalender-winter-2026",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
+    },
+    {
+      "id": "strip-en-boekenplein-2027-02-21",
+      "title": "Strip- en boekenplein",
+      "eventDate": "2027-02-21",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-kalender-winter-2026",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
+    },
+    {
       "id": "tabletcafe-2026-08-28",
       "title": "Tabletcafé",
       "eventDate": "2026-08-28",
@@ -12237,6 +12328,19 @@
       "sourceHost": "minigolfbeatrijs.be",
       "sourceRetrievedAt": null,
       "verificationState": "date_elapsed_only"
+    },
+    {
+      "id": "vliegend-college-historisch-centrum-2027-01-26",
+      "title": "Vliegend College Historisch centrum",
+      "eventDate": "2027-01-26",
+      "classification": "future",
+      "classificationAsOf": "2026-12-05",
+      "sourceId": "district-vliegend-college-2027",
+      "sourcePublisher": "District Antwerpen",
+      "canonicalSourceUrl": "https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/nieuws/vliegend-college-komt-naar-de-wijken",
+      "sourceHost": "www.antwerpen.be",
+      "sourceRetrievedAt": "2026-12-05T15:00:00Z",
+      "verificationState": "verified"
     },
     {
       "id": "wintermagie-tampicopark-2026-12-11",

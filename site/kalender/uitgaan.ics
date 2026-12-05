@@ -1746,4 +1746,51 @@ CATEGORIES:Stoet & processie
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-kielpark-2027-02-11@mijn-publieke-agenda-voor-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270211T100000
+DTEND;TZID=Europe/Brussels:20270211T160000
+SUMMARY:Carnaval in het Kielpark
+LOCATION:Kielpark\, 2020 Antwerpen
+DESCRIPTION:Carnaval in de krokusvakantie voor kinderen van 3 tot 12 jaar: 
+ knutselen\, grime\, een clown\, een photobooth en de opblaasbioscoop van J
+ eugdfilmfestival Antwerpen. Gratis\, vooraf inschrijven is niet nodig.\nWa
+ nneer: 10 tot 16 uur\nOp de publieke agenda: https://mijn-publieke-agenda-
+ voor-district.onrender.com/event/carnaval-kielpark-2027-02-11/\nOfficiële
+  bron: https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/nieuws/c
+ arnavalpret-tijdens-de-krokusvakantie-op-linkeroever-en-in-het-kielpark\nB
+ ron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis open data 
+ licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/carnaval-
+ kielpark-2027-02-11/
+CATEGORIES:Stoet & processie
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lezing-gezond-ouder-worden-2027-02-23@mijn-publieke-agenda-voor-distric
+ t.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270223T133000
+DURATION:PT1H
+SUMMARY:Lezing: Gezond ouder worden\, goed eten
+LOCATION:Het Stadsmagazijn\, Keistraat 5\, 2000 Antwerpen
+DESCRIPTION:Een voedingsdeskundige legt uit hoe je spijsvertering en stofwi
+ sseling veranderen als je ouder wordt\, met praktische tips voor evenwicht
+ ige maaltijden\, een stabiele bloedsuiker en voldoende beweging. Gratis\; 
+ inschrijven is verplicht\, per e-mail bij district Antwerpen (het adres st
+ aat op de pagina van het district). Kan je toch niet komen\, meld het dan\
+ , zodat iemand van de wachtlijst je plaats krijgt.\nWanneer: 13.30 uur\nOp
+  de publieke agenda: https://mijn-publieke-agenda-voor-district.onrender.c
+ om/event/lezing-gezond-ouder-worden-2027-02-23/\nOfficiële bron: https://
+ www.antwerpen.be/nl/overzicht/district-antwerpen-1/senioren/gezond-ouder-w
+ orden-begint-bij-goed-eten-ontdek-wat-je-lichaam-nodig-heeft\nBron: distri
+ ct Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/lezing-ge
+ zond-ouder-worden-2027-02-23/
+CATEGORIES:Cultuur
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

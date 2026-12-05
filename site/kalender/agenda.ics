@@ -2042,6 +2042,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:initiatie-veldrijden-sint-annastrand-2026-12-16@mijn-publieke-agenda-vo
+ or-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20261216T133000
+DTEND;TZID=Europe/Brussels:20261216T150000
+SUMMARY:Initiatie veldrijden op het wereldbekerparcours
+LOCATION:IJssalon The Plage aan het Sint-Annastrand\, Linkeroever\, Glorian
+ tlaan 1\, 2050 Antwerpen
+DESCRIPTION:Gratis initiatie van district Antwerpen en Jespo op het parcour
+ s van de wereldbeker veldrijden van zaterdag 19 december aan het Sint-Anna
+ strand. Voor iedereen vanaf 10 jaar (geboren in 2016 of vroeger)\, in drie
+  leeftijdsgroepen\; jongere kinderen alleen met echte ervaring op een moun
+ tainbike. Breng een crossfiets of mountainbike met versnellingen mee (lene
+ n kan bij de uitleendienst van Sporting A) en een helm: die is verplicht. 
+ Inschrijven is verplicht\, via het formulier op de pagina van het district
+ . Aanmelden ter plaatse bij het tentje van het district aan ijssalon The P
+ lage.\nWanneer: 13.30 tot 15 uur\; aanmelden van 13 tot 13.30 uur\nOp de p
+ ublieke agenda: https://mijn-publieke-agenda-voor-district.onrender.com/ev
+ ent/initiatie-veldrijden-sint-annastrand-2026-12-16/\nOfficiële bron: htt
+ ps://www.antwerpen.be/nl/overzicht/district-antwerpen-1/sport/initiaties-o
+ p-het-parcours-van-de-wb-veldrijden-op-linkeroever-1\nBron: district Antwe
+ rpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/initiatie
+ -veldrijden-sint-annastrand-2026-12-16/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asign-ev-et2026005967-2026-12-17@mijn-publieke-agenda-voor-district.loc
  al
 DTSTAMP:20261205T001625Z
@@ -2266,6 +2295,50 @@ DESCRIPTION:Koopzondag in het toeristische stadscentrum volgens de lijst va
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/koopzonda
  g-2026-12-20/
 CATEGORIES:Koopzondag
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strip-en-boekenplein-2026-12-20@mijn-publieke-agenda-voor-district.loca
+ l
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20261220T100000
+DTEND;TZID=Europe/Brussels:20261220T160000
+SUMMARY:Strip- en boekenplein
+LOCATION:Bibliotheek Permeke\, De Coninckplein 26\, 2060 Antwerpen
+DESCRIPTION:Strip- en boekenmarkt op het De Coninckplein aan bibliotheek Pe
+ rmeke\, elke derde zondag van de maand: nieuwe en tweedehands boeken en st
+ rips. Gratis voor bezoekers\, geen inschrijving nodig.\nWanneer: 10 tot 16
+  uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/strip-en-boekenplein-2026-12-20/\nOfficiële bron: https:
+ //www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district
+ -antwerpen\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/strip-en-
+ boekenplein-2026-12-20/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inhuldiging-stripproject-suske-en-wiske-2026-12-20@mijn-publieke-agenda
+ -voor-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20261220T133000
+DTEND;TZID=Europe/Brussels:20261220T153000
+SUMMARY:Inhuldiging stripproject Suske & Wiske
+LOCATION:Willy Vandersteenplein\, 2060 Antwerpen
+DESCRIPTION:Feestelijke onthulling van de nieuwe panelen met striptekeninge
+ n van kinderen uit de buurt\, geïnspireerd door Suske & Wiske\, met een t
+ raktatie. Gratis\; volgens de districtskalender hoef je niet in te schrijv
+ en.\nWanneer: 13.30 tot 15.30 uur\nOp de publieke agenda: https://mijn-pub
+ lieke-agenda-voor-district.onrender.com/event/inhuldiging-stripproject-sus
+ ke-en-wiske-2026-12-20/\nOfficiële bron: https://www.antwerpen.be/info/5e
+ fb0477b118f7b19c627b69/wat-beleef-je-in-district-antwerpen\nBron: district
+  Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/inhuldigi
+ ng-stripproject-suske-en-wiske-2026-12-20/
+CATEGORIES:Overig
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2869,6 +2942,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:strip-en-boekenplein-2027-01-17@mijn-publieke-agenda-voor-district.loca
+ l
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270117T100000
+DTEND;TZID=Europe/Brussels:20270117T160000
+SUMMARY:Strip- en boekenplein
+LOCATION:Bibliotheek Permeke\, De Coninckplein 26\, 2060 Antwerpen
+DESCRIPTION:Strip- en boekenmarkt op het De Coninckplein aan bibliotheek Pe
+ rmeke\, elke derde zondag van de maand: nieuwe en tweedehands boeken en st
+ rips. Gratis voor bezoekers\, geen inschrijving nodig.\nWanneer: 10 tot 16
+  uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/strip-en-boekenplein-2027-01-17/\nOfficiële bron: https:
+ //www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district
+ -antwerpen\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/strip-en-
+ boekenplein-2027-01-17/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:district-vergadering-ebesluit-26-0803-8363-2671@mijn-publieke-agenda-vo
  or-district.local
 DTSTAMP:20261205T001625Z
@@ -2988,6 +3083,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:vliegend-college-historisch-centrum-2027-01-26@mijn-publieke-agenda-voo
+ r-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270126T200000
+DTEND;TZID=Europe/Brussels:20270126T220000
+SUMMARY:Vliegend College Historisch centrum
+LOCATION:Zaal Dens\, Hofstraat 17\, 2000 Antwerpen
+DESCRIPTION:Het districtscollege komt naar de wijk Historisch centrum: eers
+ t uitleg over gerealiseerde projecten\, dan antwoorden op de vragen die be
+ woners en handelaars vooraf indienden\, en daarna een gesprek met de distr
+ ictsschepenen. Gratis\; inschrijven is nodig\, via het formulier op de pag
+ ina van het district (online vanaf een maand vooraf\, inschrijven kan tot 
+ een dag vooraf). Een vraag dien je tot 14 dagen vooraf in.\nWanneer: 20 to
+ t 22 uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-distric
+ t.onrender.com/event/vliegend-college-historisch-centrum-2027-01-26/\nOffi
+ ciële bron: https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/ni
+ euws/vliegend-college-komt-naar-de-wijken\nBron: district Antwerpen – br
+ on stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/vliegend-
+ college-historisch-centrum-2027-01-26/
+CATEGORIES:Infomomenten & vorming
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:district-kal-285fec27ae9a144e952eeabf-2027-01-29@mijn-publieke-agenda-v
  oor-district.local
 DTSTAMP:20261205T001625Z
@@ -3072,6 +3192,28 @@ DESCRIPTION:Wanneer: 10 tot 16 uur\nOp de publieke agenda: https://mijn-pub
   Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/district-
  kal-faa1cc60ade149642605126c-2027-02-08/
+CATEGORIES:Stoet & processie
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-kielpark-2027-02-11@mijn-publieke-agenda-voor-district.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270211T100000
+DTEND;TZID=Europe/Brussels:20270211T160000
+SUMMARY:Carnaval in het Kielpark
+LOCATION:Kielpark\, 2020 Antwerpen
+DESCRIPTION:Carnaval in de krokusvakantie voor kinderen van 3 tot 12 jaar: 
+ knutselen\, grime\, een clown\, een photobooth en de opblaasbioscoop van J
+ eugdfilmfestival Antwerpen. Gratis\, vooraf inschrijven is niet nodig.\nWa
+ nneer: 10 tot 16 uur\nOp de publieke agenda: https://mijn-publieke-agenda-
+ voor-district.onrender.com/event/carnaval-kielpark-2027-02-11/\nOfficiële
+  bron: https://www.antwerpen.be/nl/overzicht/district-antwerpen-1/nieuws/c
+ arnavalpret-tijdens-de-krokusvakantie-op-linkeroever-en-in-het-kielpark\nB
+ ron: district Antwerpen – bron stad Antwerpen (Vlaamse gratis open data 
+ licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/carnaval-
+ kielpark-2027-02-11/
 CATEGORIES:Stoet & processie
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3164,6 +3306,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:strip-en-boekenplein-2027-02-21@mijn-publieke-agenda-voor-district.loca
+ l
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270221T100000
+DTEND;TZID=Europe/Brussels:20270221T160000
+SUMMARY:Strip- en boekenplein
+LOCATION:Bibliotheek Permeke\, De Coninckplein 26\, 2060 Antwerpen
+DESCRIPTION:Strip- en boekenmarkt op het De Coninckplein aan bibliotheek Pe
+ rmeke\, elke derde zondag van de maand: nieuwe en tweedehands boeken en st
+ rips. Gratis voor bezoekers\, geen inschrijving nodig.\nWanneer: 10 tot 16
+  uur\nOp de publieke agenda: https://mijn-publieke-agenda-voor-district.on
+ render.com/event/strip-en-boekenplein-2027-02-21/\nOfficiële bron: https:
+ //www.antwerpen.be/info/5efb0477b118f7b19c627b69/wat-beleef-je-in-district
+ -antwerpen\nBron: district Antwerpen – bron stad Antwerpen (Vlaamse grat
+ is open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/strip-en-
+ boekenplein-2027-02-21/
+CATEGORIES:Overig
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:district-vergadering-ebesluit-26-0803-6167-5172@mijn-publieke-agenda-vo
  or-district.local
 DTSTAMP:20261205T001625Z
@@ -3181,6 +3345,31 @@ DESCRIPTION:Openbare districtsvergadering volgens de officiële eBesluit-ka
 URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/district-
  vergadering-ebesluit-26-0803-6167-5172/
 CATEGORIES:Raad & commissies
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lezing-gezond-ouder-worden-2027-02-23@mijn-publieke-agenda-voor-distric
+ t.local
+DTSTAMP:20261205T001625Z
+DTSTART;TZID=Europe/Brussels:20270223T133000
+DURATION:PT1H
+SUMMARY:Lezing: Gezond ouder worden\, goed eten
+LOCATION:Het Stadsmagazijn\, Keistraat 5\, 2000 Antwerpen
+DESCRIPTION:Een voedingsdeskundige legt uit hoe je spijsvertering en stofwi
+ sseling veranderen als je ouder wordt\, met praktische tips voor evenwicht
+ ige maaltijden\, een stabiele bloedsuiker en voldoende beweging. Gratis\; 
+ inschrijven is verplicht\, per e-mail bij district Antwerpen (het adres st
+ aat op de pagina van het district). Kan je toch niet komen\, meld het dan\
+ , zodat iemand van de wachtlijst je plaats krijgt.\nWanneer: 13.30 uur\nOp
+  de publieke agenda: https://mijn-publieke-agenda-voor-district.onrender.c
+ om/event/lezing-gezond-ouder-worden-2027-02-23/\nOfficiële bron: https://
+ www.antwerpen.be/nl/overzicht/district-antwerpen-1/senioren/gezond-ouder-w
+ orden-begint-bij-goed-eten-ontdek-wat-je-lichaam-nodig-heeft\nBron: distri
+ ct Antwerpen – bron stad Antwerpen (Vlaamse gratis open data licentie)
+URL:https://mijn-publieke-agenda-voor-district.onrender.com/event/lezing-ge
+ zond-ouder-worden-2027-02-23/
+CATEGORIES:Cultuur
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
