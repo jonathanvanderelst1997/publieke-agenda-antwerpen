@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="De Burgerbegroting van district Antwerpen: wat het is, wanneer je je idee kan indienen, hoe het verloopt en waar je de officiële informatie vindt." />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="robots" content="index,follow" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="nl_BE" />
+    <meta property="og:title" content="Burgerbegroting | Mijn publieke agenda voor District Antwerpen" />
+    <meta property="og:description" content="Inwoners van district Antwerpen beslissen samen over 2,2 miljoen euro. Je idee indienen kan van 1 februari tot en met 14 maart 2027." />
+    <meta property="og:url" content="https://mijn-publieke-agenda-voor-district.onrender.com/burgerbegroting/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="canonical" href="https://mijn-publieke-agenda-voor-district.onrender.com/burgerbegroting/" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Donker/licht: dezelfde keuze als op de agenda (site/index.html).
+      try {
+        const savedTheme = window.localStorage.getItem("agenda-thema");
+        if (savedTheme === "dark" || savedTheme === "light") document.documentElement.dataset.theme = savedTheme;
+      } catch {
+        /* Zonder opslag volgt de pagina gewoon het toestel. */
+      }
+    </script>
+    <title>Burgerbegroting | Mijn publieke agenda voor District Antwerpen</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/agenda-uitgaan.css" />
+    <link rel="stylesheet" href="/burgerbegroting.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Ga naar de Burgerbegroting</a>
+    <!--
+      Rubriek Burgerbegroting (wens van de eigenaar, 1 en 5 december 2026). Alleen feiten uit openbare bronnen van de
+      stad of het district, elk met de bron erbij; niets van een partij en geen politiek. De stand bovenaan
+      (data-bb-stand) rekent site/burgerbegroting.js uit de twee dagen hieronder; zonder JavaScript blijft de vaste zin.
+      tests/burgerbegroting.test.mjs keurt de pagina.
+    -->
+    <main id="main-content" class="bb-pagina">
+      <a class="bb-terug" href="/">← Terug naar de publieke agenda</a>
+
+      <header class="bb-kop">
+        <p class="bb-kicker">Rubriek</p>
+        <h1>Burgerbegroting</h1>
+        <p class="bb-lead">
+          Inwoners van district Antwerpen beslissen samen over <strong>2,2 miljoen euro</strong>. Bewoners bedenken
+          ideeën en kiezen zelf welke ideeën uitgevoerd worden.
+        </p>
+      </header>
+
+      <section class="bb-stand cat-calls" aria-labelledby="bb-stand-titel" data-bb-open="2027-02-01" data-bb-sluit="2027-03-14">
+        <p class="bb-stand-label" data-bb-label>Volgende ronde</p>
+        <h2 id="bb-stand-titel">Dien je idee in voor de Burgerbegroting</h2>
+        <p class="bb-stand-dagen">Van maandag 1 februari tot en met zondag 14 maart 2027.</p>
+        <p class="bb-stand-teller" data-bb-stand aria-live="polite"></p>
+        <a class="bb-knop" href="https://burgerbegroting.be/" target="_blank" rel="noreferrer">Naar burgerbegroting.be<span aria-hidden="true"> ↗</span></a>
+        <p class="bb-bron">
+          Bron: de districtskalender van district Antwerpen („Dien je idee in voor de Burgerbegroting!”, ma 1/2 tot en met
+          zo 14/3), nagekeken op 28 november en 1 december 2026.
+        </p>
+      </section>
+
+      <section class="bb-blok" aria-labelledby="bb-stappen-titel">
+        <h2 id="bb-stappen-titel">Zo werkt het, in vier stappen</h2>
+        <ol class="bb-stappen">
+          <li><strong>Ideeën voorstellen.</strong> Bewoners stellen ideeën voor en selecteren samen welke verder uitgewerkt worden.</li>
+          <li><strong>Ideeën uitwerken.</strong> Indieners en district werken de geselecteerde ideeën helemaal uit.</li>
+          <li><strong>Kiezen.</strong> Bewoners kiezen de ideeën die zij het belangrijkst vinden.</li>
+          <li><strong>Uitvoeren.</strong> Bewoners, verenigingen en het district voeren de gekozen projecten uit.</li>
+        </ol>
+        <p class="bb-noot">
+          Meedoen kan zonder voorwaarden: aan één stap of aan alle stappen, online of ter plaatse. Een idee moet passen
+          binnen wat het district mag doen; de regels staan in het
+          <a href="https://burgerbegroting.be/afsprakenkader-burgerbegroting" target="_blank" rel="noreferrer">afsprakenkader<span aria-hidden="true"> ↗</span></a>.
+        </p>
+      </section>
+
+      <section class="bb-blok" aria-labelledby="bb-soorten-titel">
+        <h2 id="bb-soorten-titel">Wie voert het idee uit?</h2>
+        <p class="bb-noot">Afhankelijk van wie het idee uitvoert, valt het in een van drie soorten.</p>
+        <ul class="bb-soorten">
+          <li class="bb-soort">
+            <h3>Bewoners</h3>
+            <p>Bewoners of feitelijke verenigingen voeren hun idee zelf uit en krijgen er budget voor.</p>
+            <dl>
+              <div><dt>Per project</dt><dd>hoogstens 7.500 euro</dd></div>
+              <div><dt>Duur</dt><dd>hoogstens 1 jaar</dd></div>
+              <div><dt>Samen</dt><dd>100.000 euro</dd></div>
+            </dl>
+          </li>
+          <li class="bb-soort">
+            <h3>Verenigingen</h3>
+            <p>Verenigingen, zoals vzw's, voeren een voorgesteld idee uit en krijgen er het nodige budget voor.</p>
+            <dl>
+              <div><dt>Per project</dt><dd>hoogstens 150.000 euro</dd></div>
+              <div><dt>Duur</dt><dd>hoogstens 2 jaar</dd></div>
+              <div><dt>Samen</dt><dd>1.000.000 euro</dd></div>
+            </dl>
+          </li>
+          <li class="bb-soort">
+            <h3>Het district</h3>
+            <p>Het district voert ideeën van bewoners uit, of zoekt een geschikte partner om dat te doen.</p>
+            <dl>
+              <div><dt>Per project</dt><dd>hoogstens 500.000 euro</dd></div>
+              <div><dt>Duur</dt><dd>hoogstens 3 jaar</dd></div>
+              <div><dt>Samen</dt><dd>1.100.000 euro</dd></div>
+            </dl>
+          </li>
+        </ul>
+      </section>
+
+      <section class="bb-blok" aria-labelledby="bb-vorige-titel">
+        <h2 id="bb-vorige-titel">Zo liep de vorige ronde (2026)</h2>
+        <p class="bb-noot">
+          Ter vergelijking. De dagen van de volgende stappen in 2027 staan nog niet vast; ze komen op burgerbegroting.be.
+        </p>
+        <ol class="bb-tijdlijn">
+          <li><span class="bb-tijd">tot 2 april</span> Ideeën indienen en selecteren</li>
+          <li><span class="bb-tijd">3 april tot 30 juni</span> Ideeën uitwerken</li>
+          <li><span class="bb-tijd">3 tot 25 september</span> Ideeënfinale online, en live op 27 september</li>
+          <li><span class="bb-tijd">vanaf 1 januari 2027</span> Ideeën uitvoeren, tot eind 2027, 2028 of 2029</li>
+        </ol>
+      </section>
+
+      <section class="bb-blok" aria-labelledby="bb-projecten-titel">
+        <h2 id="bb-projecten-titel">Projecten van vroeger</h2>
+        <p class="bb-noot">De gekozen projecten per jaar, zoals de officiële site ze toont.</p>
+        <ul class="bb-jaren">
+          <li><a href="https://2025-2026.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2026</a></li>
+          <li><a href="https://2024-2025.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2025</a></li>
+          <li><a href="https://2023-2024.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2024</a></li>
+          <li><a href="https://2022-2023.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2023</a></li>
+          <li><a href="https://2021-2022.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2022</a></li>
+          <li><a href="https://2020-2021.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2021</a></li>
+          <li><a href="https://2019-2020.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2020</a></li>
+          <li><a href="https://2018-2019.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2019</a></li>
+          <li><a href="https://2017-2018.burgerbegroting.be/topics" target="_blank" rel="noreferrer">2018</a></li>
+        </ul>
+        <p class="bb-noot">
+          <a href="https://10jaar.burgerbegroting.be/" target="_blank" rel="noreferrer">Alle projecten op een kaart<span aria-hidden="true"> ↗</span></a>
+        </p>
+      </section>
+
+      <footer class="bb-voet">
+        <h2>Bronnen</h2>
+        <ul>
+          <li>
+            <a href="https://burgerbegroting.be/wat-is-de-burgerbegroting" target="_blank" rel="noreferrer">Wat is de Burgerbegroting?</a>
+            (burgerbegroting.be, nagekeken op 5 december 2026): het bedrag, de vier stappen en de drie soorten projecten.
+          </li>
+          <li>
+            <a href="https://burgerbegroting.be/" target="_blank" rel="noreferrer">burgerbegroting.be</a>
+            (nagekeken op 5 december 2026): de stappen van de ronde 2026 en de projecten van vroeger.
+          </li>
+          <li>
+            De districtskalender van district Antwerpen op antwerpen.be (nagekeken op 28 november en 1 december 2026): de
+            dagen om je idee in te dienen voor 2027.
+          </li>
+        </ul>
+        <p>
+          Vragen over de Burgerbegroting? Kijk bij
+          <a href="https://burgerbegroting.be/contact" target="_blank" rel="noreferrer">contact op burgerbegroting.be</a>.
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="/burgerbegroting.js"></script>
+  </body>
+</html>

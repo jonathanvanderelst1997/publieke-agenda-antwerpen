@@ -108,6 +108,24 @@ staat niet in de agenda maar in de rubriek "Nieuws" op de startpagina, net onder
 - Een bericht met een fout komt er nooit op: geen https-bronlink, geen geldige dag, een onbekend veld, meer dan twee
   zinnen, te lang of een e-mailadres. `tests/nieuws.test.mjs` keurt het bestand, ook op partijpolitiek
   (`lib/politiek.mjs`): niets van een partij en geen politiek.
+- Een bericht mag met `rubriek` naar een eigen rubriek op deze site wijzen; alleen een rubriek uit de vaste lijst
+  `RUBRIEKEN` in `site/nieuws.js` telt (nu `/burgerbegroting/`).
+
+## Rubriek Burgerbegroting (`/burgerbegroting/`)
+
+Wens van de eigenaar (1 en 5 december 2026): een eigen pagina over de Burgerbegroting van district Antwerpen
+(`site/burgerbegroting/index.html`, `site/burgerbegroting.css`, `site/burgerbegroting.js`), bereikbaar vanuit de kop
+van de startpagina (naast Verleden), vanuit het bericht in Nieuws en via de sitemap.
+
+- Alleen feiten uit openbare bronnen, met de bron en de dag van nazicht op de pagina zelf: burgerbegroting.be (het
+  bedrag, de vier stappen, de drie soorten projecten, de stappen van de ronde 2026, de projecten van vroeger) en de
+  districtskalender van district Antwerpen (de dagen om een idee in te dienen voor 2027). Niets van een partij en geen
+  politiek.
+- De stand bovenaan (`data-bb-open`, `data-bb-sluit`) zegt hoeveel dagen het nog duurt, hoeveel dagen het nog open is
+  of dat het voorbij is ("vandaag" in `Europe/Brussels`). Zonder JavaScript blijft de vaste zin met de dagen staan.
+- Een volgende ronde: de twee dagen in `data-bb-open` en `data-bb-sluit`, de zin met de dagen, de bron, en het bericht
+  in `site/nieuws.json`. `tests/burgerbegroting.test.mjs` keurt de pagina (bronlinks alleen https op
+  burgerbegroting.be, zonder querystring; de cijfers tellen op tot 2,2 miljoen euro; de dagen gelijk met Nieuws).
 
 ## Weergave: zoek op plek (straat, wijk of postcode)
 

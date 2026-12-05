@@ -246,6 +246,8 @@ const sitemapUrls = [
   "https://mijn-publieke-agenda-voor-district.onrender.com/",
   "https://mijn-publieke-agenda-voor-district.onrender.com/verleden/",
   "https://mijn-publieke-agenda-voor-district.onrender.com/kalender/",
+  // De rubriek Burgerbegroting (site/burgerbegroting/index.html).
+  "https://mijn-publieke-agenda-voor-district.onrender.com/burgerbegroting/",
   ...[...actuelePaginas.map((item) => item.id), ...archiefPaginas].map((id) =>
     `https://mijn-publieke-agenda-voor-district.onrender.com/event/${encodeURIComponent(id)}/`
   ),
